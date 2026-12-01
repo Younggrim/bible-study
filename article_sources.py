@@ -306,6 +306,22 @@ DROP_ARTICLE_URLS = {
         "product announcement, not teaching",
     "https://www.crossway.org/articles/podcast-a-closer-look-at-the-new-cross-reference-system-for-the-esv-drayton-benner/":
         "a podcast episode page about a product",
+    "https://www.crossway.org/articles/how-the-fall-of-jerusalem-fueled-the-spread-of-christianity/":
+        "church history, and there is no page for it to sit on",
+    "https://www.crossway.org/articles/a-devotion-for-talking-about-christs-righteousness-with-your-kids/":
+        "a companion piece for a product, not teaching",
+    "https://www.crossway.org/articles/crossway-black-friday-weekend-special-50-off-all-heirloom-bibles/":
+        "promotional, a Black Friday sale",
+    "https://www.crossway.org/articles/november-and-december-2026-new-releases/":
+        "promotional, a list of new books",
+    "https://www.crossway.org/articles/podcast-the-life-and-legacy-of-eric-liddell-champ-thornton/":
+        "a podcast episode page, not a written article",
+    "https://www.crossway.org/articles/what-do-evangelicals-find-appealing-about-roman-catholicism-and-eastern-orthodoxy/":
+        "no page for it to sit on",
+    "https://www.crossway.org/articles/why-secular-ideologies-can-never-measure-up-to-the-christian-worldview/":
+        "cultural commentary, and there is no page for it to sit on",
+    "https://www.gotquestions.org/Bible-vs-Torah.html":
+        "no clear page for a comparison of the Bible and the Torah to sit on",
 }
 
 LINK = ('<a href="{url}" target="_blank" rel="noopener" '
@@ -439,6 +455,11 @@ CHAPTER_ARTICLES = {
         ("Crossway", CW + "where-the-story-of-jesus-begins/",
          "How the creation account sets up the whole story of Jesus, read "
          "alongside John 1."),
+    ],
+    ("genesis", 2): [
+        ("Crossway", CW + "how-creations-design-invites-us-to-worship/",
+         "How the rhythm of the creation week and the shape of the garden "
+         "were meant to lead to worship."),
     ],
     ("genesis", 3): [
         ("Crossway", CW + "how-jesus-fulfilled-a-prophecy-from-genesis-3/",
@@ -917,6 +938,11 @@ CHAPTER_ARTICLES = {
         ("GotQuestions.org", GQ + "2-Peter-3-8-thousand-years-day.html",
          "'A day is like a thousand years' -- what the comparison is for."),
     ],
+    ("2timothy", 3): [
+        ("Crossway", CW + "11-things-the-word-of-god-does-in-your-life/",
+         "What Scripture actually does in a believer's life, from making wise "
+         "to salvation to exposing the heart."),
+    ],
     ("2thessalonians", 3): [
         ("GotQuestions.org", GQ + "2-Thessalonians-3-10-no-work-eat.html",
          "'If anyone is not willing to work, let him not eat' in its setting."),
@@ -989,6 +1015,11 @@ BOOK_ARTICLES = {
         ("Crossway", CW + "how-the-book-of-ruth-points-us-to-christ/",
          "On the whole book: how Boaz's kindness and his role as "
          "kinsman-redeemer foreshadow Christ."),
+    ],
+    "ephesians": [
+        ("Crossway", CW + "ephesians-shows-us-how-to-walk/",
+         "On the whole letter: how it moves from what God has done in Christ "
+         "to how believers are called to walk."),
     ],
     "romans": [
         ("Crossway", CW + "why-romans-is-the-greatest-letter-ever-written/",
