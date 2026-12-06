@@ -413,3 +413,30 @@ BIOS.update({
     "darius_980": ("Darius the Mede", "The ruler who received Babylon after Belshazzar, was tricked into signing the decree that sent Daniel to the lions, and rejoiced when Daniel survived. Historians debate who he was."),
     "gabriel_1261": ("Gabriel", "The angel who explained Daniel's visions and the seventy weeks, and centuries later announced the births of John the Baptist and Jesus."),
 })
+
+# Batch 6: Hosea to Malachi.
+BIOS.update({
+    "hosea_1555": ("Hosea", "A prophet to the northern kingdom in its last decades, told to marry Gomer, who was unfaithful to him, and to take her back: a living picture of God's love for faithless Israel. Paul quotes him on God calling 'not my people' his people."),
+    "beeri_433": ("Beeri", "Father of the prophet Hosea."),
+    "gomer_1329": ("Gomer", "Hosea's wife, who left him for other lovers; God told Hosea to buy her back and love her, as the Lord loves Israel."),
+    "jezreel_1613": ("Jezreel, Hosea's son", "Hosea's first son, named for the valley where Jehu shed blood, a sign of judgment on Jehu's house; later the name ('God sows') becomes a promise."),
+    "lo-ruhamah_1829": ("Lo-ruhamah", "Hosea's daughter, named 'No Mercy' as a sign to Israel. God promised to rename her 'Mercy.'"),
+    "lo-ammi_1827": ("Lo-ammi", "Hosea's second son, named 'Not My People.' God promised that in the place where it was said 'You are not my people,' they would be called 'children of the living God' (Romans 9:26)."),
+    "joel_1660": ("Joel", "A prophet who saw a locust plague as a warning of the day of the Lord and called the people to rend their hearts, not their garments. He promised God would pour out his Spirit on all flesh; Peter said it was fulfilled at Pentecost."),
+    "pethuel_2323": ("Pethuel", "Father of the prophet Joel."),
+    "amos_238": ("Amos", "A shepherd and fig farmer from Tekoa in Judah, sent to preach against the rich, comfortable northern kingdom under Jeroboam II: 'Let justice roll down like waters.' The priest of Bethel ordered him to go home."),
+    "amaziah_217": ("Amaziah, priest of Bethel", "The priest of the king's sanctuary at Bethel who reported Amos to Jeroboam II and told him to go prophesy in Judah (Amos 7)."),
+    "obadiah_2226": ("Obadiah", "The prophet of the Bible's shortest book, announcing judgment on Edom for gloating over Jerusalem's fall."),
+    "jonah_1689": ("Jonah", "A prophet from Gath-hepher who ran from God's call to preach to Nineveh, was swallowed by a great fish, and was spat out alive. When Nineveh repented, he sulked that God was merciful. Jesus called his three days in the fish 'the sign of Jonah.'"),
+    "amittai_219": ("Amittai", "Father of the prophet Jonah."),
+    "micah_2053": ("Micah", "A prophet from the village of Moresheth in Judah's foothills, contemporary with Isaiah. He foretold the ruler from Bethlehem and summed up God's requirement: 'do justice, love kindness, and walk humbly with your God.'"),
+    "nahum_2145": ("Nahum", "A prophet from Elkosh who announced Nineveh's fall, about 150 years after Jonah. It fell in 612 BC."),
+    "habakkuk_1334": ("Habakkuk", "A prophet who argued with God about injustice and about God using the cruel Babylonians, and waited on his watchtower for an answer: 'the righteous shall live by his faith.' He ends rejoicing in God even if the fig tree does not blossom."),
+    "zephaniah_3040": ("Zephaniah", "A prophet of royal descent in King Josiah's day who announced the great day of the Lord, and promised that the Lord would rejoice over his people with singing."),
+    "cushi_966": ("Cushi", "Father of the prophet Zephaniah."),
+    "hizkiah_1535": ("Hezekiah (Zephaniah's ancestor)", "Zephaniah's great-great-grandfather, probably King Hezekiah, making the prophet a member of the royal family."),
+    "berechiah_475": ("Berechiah", "Father of the prophet Zechariah."),
+    "iddo_1595": ("Iddo", "Grandfather of the prophet Zechariah, head of a priestly family that returned from exile."),
+    "josedech_815": ("Jehozadak", "Father of Jeshua the high priest, taken into exile to Babylon."),
+    "malachi_1899": ("Malachi", "The last of the Old Testament prophets ('my messenger'), who confronted priests offering blemished sacrifices and people robbing God in tithes, and promised the messenger who would prepare the way and Elijah's return before the day of the Lord."),
+})

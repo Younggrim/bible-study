@@ -228,6 +228,16 @@ NOTES = {
     "uz_1190": ("Uz", "Job's homeland, probably in Edom or northern Arabia, east of Israel.", "Edom or northern Arabia"),
     "syene_1120": ("Syene", "Egypt's southern frontier town at the first cataract of the Nile; 'from Migdol to Syene' meant all of Egypt.", "Aswan, Egypt"),
     "migdol_799": ("Migdol", "A fortress on Egypt's northeastern frontier; Israel camped near one at the exodus, and Jewish refugees later settled there.", "northern Sinai"),
+
+    # ---------------- Hosea to Malachi ----------------
+    "mount_of_esau_835": ("Mount Esau", "Obadiah's name for Edom's mountain stronghold, proud in its rocky heights, set against Mount Zion.", "southern Jordan"),
+    "beth-aven_191": ("Beth-aven", "'House of wickedness,' Hosea's mocking name for Bethel ('house of God') after Jeroboam set up a golden calf there.", "near Bethel, West Bank"),
+    "valley_of_jehoshaphat_1209": ("Valley of Jehoshaphat", "'The Lord judges.' Joel's name for the valley where God will gather the nations for judgment; tradition places it in the Kidron Valley.", "Kidron Valley, Jerusalem (traditional)"),
+    "bethlehem_ephrathah_220": ("Bethlehem Ephrathah", "Micah's name for Bethlehem, 'too little to be among the clans of Judah,' from which a ruler would come whose origin is from of old. Matthew quotes it at Jesus' birth.", "Bethlehem, West Bank"),
+    "moresheth_819": ("Moresheth-gath", "The prophet Micah's home village in Judah's foothills near Gath.", "Tell el-Judeideh, Israel"),
+    "elkosh_371": ("Elkosh", "Home of the prophet Nahum; its location is unknown.", "unknown"),
+    "caphtor_275": ("Caphtor", "Probably Crete, where the Philistines came from; Amos says God brought them up from Caphtor as he brought Israel up from Egypt.", "Crete (probably)"),
+    "hadad-rimmon_501": ("Hadad-rimmon", "A place in the Megiddo plain where Judah mourned the death of Josiah; Zechariah compares it to the mourning for 'him whom they have pierced.'", "Jezreel Valley"),
     "bethany_187": ("Bethany beyond the Jordan", "The place across the Jordan where John was baptizing when he pointed out Jesus, a different Bethany from Lazarus' village. Its site is uncertain; one tradition puts it opposite Jericho.", "east bank of the Jordan (uncertain)"),
     "ephraim_401": ("Ephraim (town)", "A town near the wilderness where Jesus withdrew with his disciples after raising Lazarus, probably about 12 miles north of Jerusalem.", "probably Taybeh, West Bank"),
 }
