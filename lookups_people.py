@@ -1,5 +1,9 @@
 """People entries for the pop-ups (build_lookups.py). Bios live in lookups_bios_nt.py."""
-from lookups_bios_nt import BIOS
+from lookups_bios_nt import BIOS as _NT
+from lookups_bios_ot import BIOS as _OT
+
+# Old Testament entries win, so a figure like Rachel reads the same in both Testaments.
+BIOS = {**_NT, **_OT}
 
 GENEALOGY_LINE = "Named in {who} genealogy of Jesus ({ref}). Nothing else is recorded about {pron}."
 FAMILY = [("father", ("Father", "Father")), ("mother", ("Mother", "Mother")), ("partners", ("Husband", "Wife")),
@@ -25,12 +29,7 @@ def bio_of(slug, people, ref_label):
         return None
     if slug in BIOS:
         return BIOS[slug]
-    p = people[slug]
-    vs = p["verses"]
-    if vs and all(_in_genealogy(v) for v in vs):
-        who = "Matthew's" if vs[0].startswith("40") else "Luke's"
-        pron = "her" if p.get("gender") == "Female" else "him"
-        return (p["name"], GENEALOGY_LINE.format(who=who, ref=ref_label(vs[0]), pron=pron))
+    # Only people with a story are underlined: names found only in a list or genealogy stay plain text.
     return None
 
 
