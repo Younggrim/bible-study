@@ -196,6 +196,21 @@ NOTES = {
     "cherith_286": ("Brook Cherith", "A ravine east of the Jordan where Elijah hid during the drought and ravens brought him bread and meat morning and evening.", "east of the Jordan (uncertain)"),
     "ophel_910": ("Ophel", "The fortified hill between the City of David and the Temple Mount.", "Jerusalem"),
     "gebal_449": ("Gebal (Byblos)", "An ancient Phoenician port whose skilled stonecutters helped prepare stone for Solomon's temple. 'Bible' comes from its Greek name.", "Byblos, Lebanon"),
+
+    # ---------------- Ezra to Song of Solomon ----------------
+    "river_244": ("Beyond the River", "The Persian province west of the Euphrates, covering Syria, Phoenicia and Judah; its governors appear throughout Ezra and Nehemiah.", "Syria, Lebanon, Israel"),
+    "ono_909": ("Plain of Ono", "A valley near Lod where Sanballat invited Nehemiah to meet, planning to harm him. Nehemiah replied, 'I am doing a great work and I cannot come down.'", "near Kiryat Ono, Israel"),
+    "dung_gate_346": ("Dung Gate", "A gate at the south end of Jerusalem leading to the Hinnom Valley, where refuse was taken out. Nehemiah inspected it by night.", "Jerusalem"),
+    "water_gate_1230": ("Water Gate", "A gate on the east side of Jerusalem near the Gihon Spring. The square before it is where Ezra read the law from morning to midday while the people wept.", "Jerusalem"),
+    "ahava_34": ("Ahava", "A canal in Babylonia where Ezra gathered the returning exiles and proclaimed a fast, too ashamed to ask the king for soldiers after saying God would protect them.", "Babylonia (unknown)"),
+    "gate_of_the_fountain_428": ("Fountain Gate", "A gate near the Pool of Siloam at the south end of Jerusalem, rebuilt in Nehemiah's day.", "Jerusalem"),
+    "gate_of_the_valley_1195": ("Valley Gate", "The gate on Jerusalem's west side from which Nehemiah set out at night to inspect the ruined walls.", "Jerusalem"),
+    "fish_gate_426": ("Fish Gate", "A gate in Jerusalem's north wall where Tyrian merchants sold fish, rebuilt in Nehemiah's day.", "Jerusalem"),
+    "tower_1177": ("Tower of Hananel", "A tower on Jerusalem's north wall near the Sheep Gate; Jeremiah and Zechariah use it to mark the bounds of the rebuilt city.", "Jerusalem"),
+    "broad_wall_258": ("The Broad Wall", "A thick section of Jerusalem's wall; a 23-foot-wide stretch from Hezekiah's day has been excavated in the Jewish Quarter.", "Jewish Quarter, Jerusalem"),
+    "india_597": ("India", "The eastern edge of Ahasuerus' empire, which ran 'from India to Cush,' 127 provinces.", "Indus Valley, Pakistan"),
+    "kedar_674": ("Kedar", "An Arabian desert tribe descended from Ishmael, known for black goat-hair tents: 'I am very dark, but lovely, like the tents of Kedar.'", "northern Arabia"),
+    "rahab_969": ("Rahab (the monster)", "A poetic name for the sea monster of chaos, used for Egypt; God 'crushed Rahab like a carcass' (Psalm 89). Not Rahab of Jericho.", ""),
     "bethany_187": ("Bethany beyond the Jordan", "The place across the Jordan where John was baptizing when he pointed out Jesus, a different Bethany from Lazarus' village. Its site is uncertain; one tradition puts it opposite Jericho.", "east bank of the Jordan (uncertain)"),
     "ephraim_401": ("Ephraim (town)", "A town near the wilderness where Jesus withdrew with his disciples after raising Lazarus, probably about 12 miles north of Jerusalem.", "probably Taybeh, West Bank"),
 }
