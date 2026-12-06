@@ -28,7 +28,7 @@ Output, one file per chapter (only chapters with something to show):
 
     python3 build_lookups.py --check   # report only
     python3 build_lookups.py           # write
-    python3 build_lookups.py --nt      # New Testament only (the default while the OT bios are written)
+    Old Testament books are included once their bios are written: see OT_READY.
 """
 import glob
 import html
@@ -63,6 +63,29 @@ NAMES = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Joshua", "
          "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians", "1 Timothy", "2 Timothy", "Titus", "Philemon",
          "Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude", "Revelation"]
 TRANSLATIONS = ["BSB", "KJV", "ASV", "NET", "WEB"]
+
+# Old Testament books whose people have been written up (lookups_bios_ot.py), in the order of the
+# 2027 chronological plan. Add a book here when its batch of bios is done.
+OT_READY = {"genesis", "exodus", "leviticus", "numbers", "deuteronomy", "job"}
+
+TRIBES = {"reuben_2429", "simeon_2741", "levi_1820", "judah_1751", "dan_973", "naphtali_2149", "gad_1262", "asher_337",
+          "issachar_645", "zebulun_3002", "benjamin_463", "ephraim_1206", "manasseh_1928", "joseph_1710"}
+
+PHARAOHS = {"pharaoh_2328", "pharaoh_2329", "pharaoh_2330", "pharaoh_2331"}
+
+
+def pick_pharaoh(vid, slug):
+    """The dataset tags several Pharaohs on the same verses; choose by where the verse is."""
+    if slug not in PHARAOHS:
+        return slug
+    b, c = int(vid[:2]), int(vid[2:5])
+    if b == 1:
+        return "pharaoh_2328" if c < 37 else "pharaoh_2329"
+    if b == 2 and c <= 2:
+        return "pharaoh_2330"
+    if b == 44:
+        return "pharaoh_2329"     # Acts 7:10-13, Joseph's Pharaoh; 7:21 is the Exodus one, close enough
+    return "pharaoh_2331"
 
 # Linked so often a box on every mention would be noise, and a two-line card cannot do them justice.
 SKIP_PEOPLE = lookups_people.SKIP
@@ -121,6 +144,10 @@ OTHER_NAMES = {
     "claudius_947": ["Claudius"], "michael_2068": ["Michael"], "satan_2476": ["Satan", "Devil", "Beelzebul", "Beelzebub"],
     "pharaoh_2331": ["Pharaoh"], "pharaoh_2329": ["Pharaoh"], "diana_1008": ["Artemis", "Diana"],
     "baal_573": ["Baal"], "candace_916": ["Candace"], "junia_1764": ["Junia", "Junias"],
+    "jethro_2431": ["Jethro", "Reuel", "Raguel"], "moab_2103": ["Moab", "Moabites", "Moabite"],
+    "midian_2075": ["Midian", "Midianites", "Midianite"], "amalek_197": ["Amalek", "Amalekites", "Amalekite"],
+    "bezaleel_490": ["Bezalel", "Bezaleel"], "aholiab_170": ["Oholiab", "Aholiab"], "hoglah_1548": ["Hoglah"],
+    "eliphaz_1145": ["Eliphaz"], "potiphar_2368": ["Potiphar"],
 }
 
 
@@ -220,7 +247,6 @@ def overlap(ot, nt):
 
 def main():
     check = "--check" in sys.argv
-    nt_only = "--all" not in sys.argv
     with open(os.path.join(ROOT, "lookups_theographic.json"), encoding="utf-8") as f:
         TG = json.load(f)
     people, places, verses = TG["people"], TG["places"], TG["verses"]
@@ -228,14 +254,16 @@ def main():
 
     by_page = defaultdict(dict)
     for vid, (pp, pl) in verses.items():
-        if nt_only and int(vid[:2]) < 40:
+        if int(vid[:2]) < 40 and SLUGS[int(vid[:2]) - 1] not in OT_READY:
             continue
+        pp = [pick_pharaoh(vid, s) for s in pp]
+        pp = [s for i, s in enumerate(pp) if s and s not in pp[:i]]
         by_page[page_of(vid)][int(vid[5:])] = (pp, pl)
 
     os.makedirs(OUT, exist_ok=True)
     stats = defaultdict(int)
     missing_bio, unmatched, weak = set(), [], []
-    pages = [s + str(c) for s in SLUGS[(39 if nt_only else 0):]
+    pages = [s + str(c) for s in SLUGS if s in OT_READY or SLUGS.index(s) >= 39
              for c in range(1, 200) if os.path.exists(os.path.join(DOCS, "%s%d.html" % (s, c)))]
     for page in pages:
         texts = read_texts(page)
@@ -282,6 +310,23 @@ def main():
             if row:
                 vmap[str(v)] = row
 
+        # Outside Genesis the twelve tribes are named in long lists (Numbers 1, 2, 7, 26; Revelation 7):
+        # underline each tribe's father only the first time in the chapter.
+        if not page.startswith("genesis"):
+            seen_tribe = set()
+            for v in sorted(vmap, key=int):
+                keep = []
+                for r in vmap[v]:
+                    if r[1] in TRIBES:
+                        if r[1] in seen_tribe:
+                            continue
+                        seen_tribe.add(r[1])
+                    keep.append(r)
+                if keep:
+                    vmap[v] = keep
+                else:
+                    del vmap[v]
+
         # Family members get an entry too, so their chip on a card opens them.
         for key in [k for k in entries if k.startswith("p:")]:
             for f in entries[key]["f"]:
@@ -292,7 +337,10 @@ def main():
 
         alltext = " || ".join(texts.values())
         terms = []
+        is_ot = SLUGS.index(re.match(r"(\d?[a-z]+?)\d+$", page).group(1)) < 39
         for kind, tid, t in lookups_terms.all_terms():
+            if is_ot and t.get("nt"):
+                continue
             if any(found(f, alltext, t.get("case", False)) for f in t["forms"]):
                 terms.append([kind, tid, t["forms"], bool(t.get("case", False))])
                 entries[kind + ":" + tid] = lookups_terms.entry(kind, tid, t)
