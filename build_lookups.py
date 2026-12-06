@@ -67,12 +67,19 @@ TRANSLATIONS = ["BSB", "KJV", "ASV", "NET", "WEB"]
 # Old Testament books whose people have been written up (lookups_bios_ot.py), in the order of the
 # 2027 chronological plan. Add a book here when its batch of bios is done.
 OT_READY = {"genesis", "exodus", "leviticus", "numbers", "deuteronomy", "job",
-            "joshua", "judges", "ruth", "1samuel", "2samuel"}
+            "joshua", "judges", "ruth", "1samuel", "2samuel", "1kings", "2kings", "1chronicles", "2chronicles"}
+
+# Chapters that are mostly genealogies, censuses or rosters.
+LIST_CHAPTERS = ({"genesis5", "genesis10", "genesis11", "genesis36", "genesis46", "exodus6", "numbers1", "numbers2", "numbers3",
+                  "numbers7", "numbers13", "numbers26", "numbers33", "numbers34", "matthew1", "luke3"}
+                 | {"1chronicles%d" % c for c in list(range(1, 10)) + list(range(11, 13)) + list(range(23, 28))}
+                 | {"joshua%d" % c for c in range(12, 22)}
+                 | {"ezra2", "ezra8", "ezra10", "nehemiah3", "nehemiah7", "nehemiah10", "nehemiah11", "nehemiah12"})
 
 TRIBES = {"reuben_2429", "simeon_2741", "levi_1820", "judah_1751", "dan_973", "naphtali_2149", "gad_1262", "asher_337",
           "issachar_645", "zebulun_3002", "benjamin_463", "ephraim_1206", "manasseh_1928", "joseph_1710"}
 
-PHARAOHS = {"pharaoh_2328", "pharaoh_2329", "pharaoh_2330", "pharaoh_2331"}
+PHARAOHS = {"pharaoh_2328", "pharaoh_2329", "pharaoh_2330", "pharaoh_2331", "pharaoh_2332"}
 
 
 def pick_pharaoh(vid, slug):
@@ -84,6 +91,8 @@ def pick_pharaoh(vid, slug):
         return "pharaoh_2328" if c < 37 else "pharaoh_2329"
     if b == 2 and c <= 2:
         return "pharaoh_2330"
+    if b in (11, 14) and c <= 11:
+        return "pharaoh_2332"     # Solomon's father-in-law (1 Kings 3-11, 2 Chronicles 8)
     if b == 44:
         return "pharaoh_2329"     # Acts 7:10-13, Joseph's Pharaoh; 7:21 is the Exodus one, close enough
     return "pharaoh_2331"
@@ -152,6 +161,15 @@ OTHER_NAMES = {
     "ornan_289": ["Araunah", "Ornan"], "ish-bosheth_622": ["Ish-bosheth", "Ishbosheth", "Ish-Bosheth"],
     "hadarezer_1340": ["Hadadezer", "Hadarezer"], "the_giant_in_gath_2848": ["giants", "giant", "Rapha"],
     "cushi_964": ["Cushite", "Cushi"], "anak_252": ["Anak", "Anakim", "Anakites"],
+    "uzziah_375": ["Uzziah", "Azariah", "Ozias"], "jehoiachin_791": ["Jehoiachin", "Jeconiah", "Coniah", "Jechonias"],
+    "joash_1632": ["Joash", "Jehoash"], "joash_1633": ["Joash", "Jehoash"], "joram_804": ["Joram", "Jehoram"],
+    "jehoram_803": ["Jehoram", "Joram"], "abijah_38": ["Abijah", "Abijam", "Abia"],
+    "tilgath-pilneser_2376": ["Tiglath-pileser", "Tilgath-pilneser", "Tiglath-pilneser", "Tiglath-Pileser", "Pul"],
+    "pharaoh-nechoh_2337": ["Neco", "Necho", "Nechoh", "Pharaoh Neco", "Pharaoh Necho", "Pharaoh-nechoh"],
+    "queen_of_sheba_2379": ["queen of Sheba", "Queen of Sheba"], "ben-hadad_452": ["Ben-hadad", "Ben-Hadad", "Benhadad"],
+    "rabshakeh_2384": ["Rabshakeh", "Rab-shakeh", "field commander"], "ornan_289": ["Araunah", "Ornan"],
+    "baal-zebub_579": ["Baal-zebub", "Baalzebub", "Baal-Zebub"], "merodach-baladan_483": ["Merodach-baladan", "Berodach-baladan", "Merodach-Baladan"],
+    "evil-merodach_1233": ["Evil-merodach", "Evil-Merodach"], "maachah_1841": ["Maacah", "Maachah"], "huldah_1567": ["Huldah"],
 }
 
 
@@ -313,6 +331,17 @@ def main():
                 stats["l"] += 1
             if row:
                 vmap[str(v)] = row
+
+        # Genealogy and roster chapters: each person and place underlined once in the chapter.
+        if page in LIST_CHAPTERS:
+            seen_any = set()
+            for v in sorted(vmap, key=int):
+                keep = [r for r in vmap[v] if r[1] not in seen_any]
+                seen_any.update(r[1] for r in keep)
+                if keep:
+                    vmap[v] = keep
+                else:
+                    del vmap[v]
 
         # Outside Genesis the twelve tribes are named in long lists (Numbers 1, 2, 7, 26; Revelation 7):
         # underline each tribe's father only the first time in the chapter.
