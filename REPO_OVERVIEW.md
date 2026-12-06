@@ -279,3 +279,15 @@ chapters that had no Commentary tab at all, the Psalms and the twelve Minor Prop
   collision.
 - `psalms131.html` mentions Spurgeon in both. That is quoted prose in the
   summary, not a commentary reference, and it stays.
+
+## Tap-to-open notes in the Scripture text (lookups)
+
+Names of people and places, groups and titles, money/measures/customs and feasts
+in the English Scripture text are underlined and open a card when tapped; an "OT"
+mark after a verse opens the Old Testament passage it quotes. New Testament only
+for now.
+
+- `docs/site/lookups.js` marks the text and draws the card (loaded on chapter pages by `add_study_scripts.py`)
+- `build_lookups.py` writes `docs/bible/LOOK/<page>.json`
+- data: `lookups_bios_nt.py` (people), `lookups_places.py` (+ `mapgeo_places.py`), `lookups_terms.py`, `lookups_quotes.py`
+- `lookups_theographic.json` (from `extract_theographic.py`, Theographic Bible Metadata, CC BY-SA 4.0) decides which person or place a name means, verse by verse

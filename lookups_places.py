@@ -1,0 +1,129 @@
+"""Place entries for the pop-ups (build_lookups.py).
+
+Most notes come from mapgeo_places.py, the gazetteer behind the Map & Geography
+tab, so a place reads the same in both. Places the gazetteer does not have get a
+note here, keyed by Theographic slug. Written with AI help, geography first, in
+the gazetteer's style.
+"""
+
+# Theographic slug -> gazetteer key, where matching by name would pick the wrong place.
+GAZ_KEY = {
+    "antioch_69": "pisidian_antioch", "antioch_68": "antioch", "philadelphia_941": "philadelphia_asia",
+    "golgotha_487": "calvary", "sea_of_tiberias_1034": "sea_of_galilee", "jordan_653": "jordan_river",
+    "mount_sinai_855": "sinai", "salamis_1016": "salamis_cyprus", "caesarea_266": "caesarea",
+}
+# Same name as a gazetteer place, but a different place.
+NOT_GAZ = {"bethany_187", "ephraim_401"}
+
+# Spellings to match beyond the dataset's own names, by Theographic slug.
+EXTRA_FORMS = {
+    "coos_308": ["Cos", "Coos", "Kos"], "phenice_945": ["Phoenix", "Phenice"], "clauda_280": ["Cauda", "Clauda"],
+    "adria_30": ["Adriatic", "Adria"], "appii_forum_427": ["Forum of Appius", "Appii forum", "Appius"],
+    "mitylene_808": ["Mitylene", "Mytilene"], "magadan_753": ["Magadan", "Magdala"],
+    "skull_1154": ["Place of a Skull", "Place of the Skull", "The Skull", "Skull"],
+    "place_1153": ["Place of a Skull", "Place of the Skull"],
+    "pavement_1155": ["The Stone Pavement", "Stone Pavement", "Pavement"],
+    "straight_1112": ["Straight"], "beautiful_gate_163": ["Beautiful Gate", "Beautiful"],
+    "solomons_portico_1109": ["Solomon’s Portico", "Solomon's Portico", "Solomon’s Colonnade", "Solomon's Colonnade", "Solomon’s porch", "Solomon's porch"],
+    "akeldama_43": ["Akeldama", "Aceldama", "Hakeldama"], "bethesda_205": ["Bethesda", "Bethzatha", "Bethsaida"],
+    "areopagus_87": ["Areopagus", "Mars Hill", "Mars’ hill", "Mars' hill"],
+    "lasea_717": ["Lasea", "Lasaea"], "ituraea_604": ["Ituraea", "Iturea"],
+}
+SKIP = {"south_1110", "gog_484", "magog_754", "holy_place_575"}
+
+# Theographic slug -> (name, note, modern)
+NOTES = {
+    "sodom_1107": ("Sodom", "A city near the south end of the Dead Sea, destroyed with Gomorrah for its wickedness in Abraham's day. Jesus and the apostles use it as the byword for judgment, and say some will fare worse than Sodom. Its exact site is debated.", "south end of the Dead Sea (disputed)"),
+    "gomorrah_489": ("Gomorrah", "Sodom's sister city by the Dead Sea, destroyed with it by fire from heaven. The two names together stand for complete judgment.", "south end of the Dead Sea (disputed)"),
+    "cyrene_317": ("Cyrene", "A Greek city on the North African coast with a large Jewish community. Simon who carried Jesus' cross came from here, and men of Cyrene first preached to Gentiles in Antioch.", "Shahhat, Libya"),
+    "pamphylia_918": ("Pamphylia", "A coastal plain on the south coast of Asia Minor between the Taurus Mountains and the sea. Perga was its city; John Mark left Paul here on the first journey.", "Antalya region, Turkey"),
+    "italy_601": ("Italy", "The Roman heartland. Cornelius served in the 'Italian Cohort,' Aquila and Priscilla came from Italy, and Paul sailed for Italy as a prisoner.", "Italy"),
+    "gennesaret_458": ("Gennesaret", "A small, fertile plain on the northwest shore of the Sea of Galilee, between Capernaum and Magdala. Crowds brought their sick to Jesus here. Luke calls the lake itself 'the lake of Gennesaret.'", "Ginosar plain, Israel"),
+    "arimathea_90": ("Arimathea", "Home town of Joseph, who buried Jesus in his own tomb. Usually placed in the hills about 20 miles northwest of Jerusalem.", "probably Rentis, West Bank"),
+    "siloam_1096": ("Siloam", "A pool at the southern tip of old Jerusalem, fed by Hezekiah's tunnel. Jesus sent the man born blind to wash here; the stepped pool has been excavated.", "Silwan, Jerusalem"),
+    "pontus_956": ("Pontus", "A Roman province along the south shore of the Black Sea. Jews from Pontus heard Peter at Pentecost, Aquila was born there, and 1 Peter is addressed to believers there.", "northern Turkey"),
+    "phrygia_946": ("Phrygia", "An inland region of western Asia Minor, crossed by Paul on his second and third journeys. Colossae, Laodicea and Hierapolis lay in it.", "west-central Turkey"),
+    "lydda_741": ("Lydda", "A town on the coastal plain about 11 miles southeast of Joppa, where Peter healed Aeneas.", "Lod, Israel"),
+    "areopagus_87": ("Areopagus (Mars Hill)", "A rocky hill below the Acropolis in Athens, and the name of the council that met there. Paul spoke to it about 'the unknown god.'", "Athens, Greece"),
+    "alexandria_46": ("Alexandria", "Egypt's great port on the Nile Delta, founded by Alexander, with the largest Jewish community outside Judea. Apollos came from here, and grain ships from Alexandria carried Paul toward Rome.", "Alexandria, Egypt"),
+    "naphtali_1284": ("Naphtali", "Tribal land west of the Sea of Galilee. Isaiah said this region in darkness would see a great light, fulfilled when Jesus made Capernaum his base.", "Upper Galilee, Israel"),
+    "zebulun_1289": ("Zebulun", "Tribal land in lower Galilee, including Nazareth's hills. Matthew quotes Isaiah's promise of light to 'the land of Zebulun.'", "Lower Galilee, Israel"),
+    "akeldama_43": ("Akeldama", "'Field of Blood,' a plot south of Jerusalem bought with Judas' betrayal money to bury foreigners. Traditionally placed in the Hinnom Valley.", "Hinnom Valley, Jerusalem"),
+    "cappadocia_276": ("Cappadocia", "A high inland plateau in central Asia Minor. Jews from here heard Peter at Pentecost, and 1 Peter is addressed to believers here.", "central Turkey"),
+    "beautiful_gate_163": ("Beautiful Gate", "A temple gate, probably the ornate bronze Nicanor Gate on the east side of the courts, where Peter and John healed a man lame from birth (Acts 3).", "Temple Mount, Jerusalem"),
+    "solomons_portico_1109": ("Solomon's Portico", "A long covered colonnade along the east side of the temple courts. Jesus walked here at the Feast of Dedication, and the first believers met here.", "Temple Mount, Jerusalem"),
+    "pisidia_952": ("Pisidia", "A mountainous region of southern Asia Minor north of Pamphylia. Paul crossed it to reach Antioch on the first journey.", "Isparta region, Turkey"),
+    "mysia_865": ("Mysia", "A region in the northwest corner of Asia Minor. Paul passed through it to Troas after the Spirit stopped him going into Bithynia.", "northwest Turkey"),
+    "bithynia_250": ("Bithynia", "A province on the south shore of the Black Sea and Sea of Marmara. The Spirit kept Paul from going there; later 1 Peter was sent to believers there.", "northwest Turkey"),
+    "assos_110": ("Assos", "A port on the coast south of Troas. Paul walked there overland while his companions sailed, and joined the ship there.", "Behramkale, Turkey"),
+    "spain_1111": ("Spain", "The western end of the known world. Paul hoped to visit Rome on his way to preach in Spain (Romans 15).", "Spain"),
+    "arabia_80": ("Arabia", "In Galatians, the Nabatean kingdom east and south of Judea, where Paul went after his conversion. Paul also places Mount Sinai 'in Arabia.'", "Jordan / NW Saudi Arabia"),
+    "magadan_753": ("Magadan", "The place on the Sea of Galilee where Jesus landed after feeding the four thousand, probably the same as Magdala on the west shore.", "near Migdal, Israel"),
+    "dalmanutha_320": ("Dalmanutha", "Mark's name for the place Matthew calls Magadan, on the west shore of the Sea of Galilee. Its exact site is unknown.", "west shore of the Sea of Galilee"),
+    "trachonitis_1181": ("Trachonitis", "A rugged lava-field region south of Damascus, part of Philip the tetrarch's territory (Luke 3:1).", "southern Syria"),
+    "abilene_12": ("Abilene", "A small district in the Anti-Lebanon mountains northwest of Damascus, ruled by Lysanias (Luke 3:1).", "near Suk Wadi Barada, Syria"),
+    "ituraea_604": ("Ituraea", "A region north of Galilee around Mount Hermon, part of Philip the tetrarch's territory (Luke 3:1).", "southern Lebanon / Golan"),
+    "skull_1154": ("Golgotha, the Place of a Skull", "The place outside Jerusalem's wall where Jesus was crucified, near a road and a garden tomb. 'Golgotha' is Aramaic for skull; 'Calvary' comes from the Latin.", "Jerusalem (Church of the Holy Sepulchre, by tradition)"),
+    "place_1153": ("Golgotha, the Place of a Skull", "The place outside Jerusalem's wall where Jesus was crucified, near a road and a garden tomb. 'Golgotha' is Aramaic for skull; 'Calvary' comes from the Latin.", "Jerusalem (Church of the Holy Sepulchre, by tradition)"),
+    "emmaus_382": ("Emmaus", "A village about seven miles (60 stadia) from Jerusalem where the risen Jesus was recognized in the breaking of bread. Several sites claim it; none is certain.", "uncertain, west of Jerusalem"),
+    "aenon_33": ("Aenon near Salim", "A place with 'plenty of water' where John baptized after Jesus' ministry began. Its name means springs; probably in the Jordan Valley south of Beth-shan.", "Jordan Valley (uncertain)"),
+    "salim_1019": ("Salim", "A town near Aenon where John baptized (John 3:23). Its location is uncertain.", "Jordan Valley (uncertain)"),
+    "sychar_1119": ("Sychar", "A Samaritan town beside Jacob's well at the foot of Mount Gerizim, where Jesus met the woman at the well.", "near Nablus, West Bank"),
+    "sheep_gate_1070": ("Sheep Gate", "A gate in Jerusalem's north wall near the temple, through which sheep for sacrifice were brought. The pool of Bethesda was beside it.", "Jerusalem, near St. Stephen's Gate"),
+    "bethesda_205": ("Pool of Bethesda", "A pool with five colonnades by the Sheep Gate in Jerusalem, where the sick waited for the water to stir. Jesus healed a man who had been ill 38 years. Its twin pools have been excavated.", "near St. Anne's Church, Jerusalem"),
+    "pavement_1155": ("The Stone Pavement (Gabbatha)", "The paved court where Pilate sat on the judgment seat and handed Jesus over, probably at Herod's palace in the upper city.", "Jerusalem"),
+    "gabbatha_430": ("Gabbatha", "The Aramaic name of the Stone Pavement where Pilate passed sentence on Jesus (John 19:13).", "Jerusalem"),
+    "libya_730": ("Libya", "The North African coast west of Egypt around Cyrene. Jews from here were at Pentecost (Acts 2:10).", "eastern Libya"),
+    "straight_1112": ("Straight Street", "The main east-west street of Damascus, where the blinded Saul waited at Judas' house. A street on the same line still runs through the old city.", "Straight Street, Damascus"),
+    "seleucia_1045": ("Seleucia", "The seaport of Syrian Antioch, 16 miles away at the mouth of the Orontes. Paul and Barnabas set sail from here on the first journey.", "near Samandağ, Turkey"),
+    "lycaonia_739": ("Lycaonia", "A high, dry inland region of Asia Minor with its own language. Lystra and Derbe were its towns, where crowds shouted in Lycaonian that the gods had come down.", "Konya region, Turkey"),
+    "samothrace_1025": ("Samothrace", "A mountainous island in the northern Aegean where Paul's ship stopped overnight on the way to Europe.", "Samothraki, Greece"),
+    "neapolis_880": ("Neapolis", "The port of Philippi, where Paul first set foot in Europe.", "Kavala, Greece"),
+    "amphipolis_59": ("Amphipolis", "A city on the Via Egnatia that Paul passed through between Philippi and Thessalonica.", "Amfipoli, Greece"),
+    "apollonia_76": ("Apollonia", "A town on the Via Egnatia between Amphipolis and Thessalonica, on Paul's route.", "near Apollonia, Greece"),
+    "mitylene_808": ("Mitylene", "The main city of the island of Lesbos, where Paul's ship anchored on his last trip to Jerusalem.", "Mytilene, Lesbos, Greece"),
+    "samos_1024": ("Samos", "An island just off the coast of Asia Minor, passed on Paul's voyage to Miletus.", "Samos, Greece"),
+    "chios_296": ("Chios", "An Aegean island off the coast of Asia Minor, passed on Paul's voyage to Jerusalem.", "Chios, Greece"),
+    "trogyllium_1278": ("Trogyllium", "A promontory opposite Samos where some manuscripts say Paul's ship stopped (Acts 20:15).", "Dilek Peninsula, Turkey"),
+    "coos_308": ("Cos", "An island off the southwest coast of Asia Minor, a stop on Paul's voyage to Jerusalem.", "Kos, Greece"),
+    "patara_924": ("Patara", "A port on the south coast of Lycia where Paul changed to a ship bound for Phoenicia.", "near Gelemiş, Turkey"),
+    "ptolemais_959": ("Ptolemais", "A port on the coast north of Mount Carmel, where Paul stayed a day with believers.", "Acre (Akko), Israel"),
+    "antipatris_70": ("Antipatris", "A town built by Herod on the road from Jerusalem to Caesarea. The soldiers taking Paul to Felix stopped here overnight.", "Tel Afek, Israel"),
+    "adramyttium_29": ("Adramyttium", "A port in Mysia; Paul began his voyage to Rome on a ship from here.", "Edremit, Turkey"),
+    "myra_864": ("Myra", "A port in Lycia where the centurion moved Paul onto an Alexandrian grain ship bound for Italy.", "Demre, Turkey"),
+    "lycia_740": ("Lycia", "A mountainous coastal region of southwest Asia Minor, with the ports of Patara and Myra.", "southwest Turkey"),
+    "salmone_1020": ("Salmone", "The cape at the eastern tip of Crete, rounded by Paul's ship against the wind.", "Cape Sideros, Crete"),
+    "fair_havens_424": ("Fair Havens", "A small bay on Crete's south coast. Paul advised wintering there; the captain sailed on and was caught by the storm.", "Kaloi Limenes, Crete"),
+    "lasea_717": ("Lasea", "A town near Fair Havens on Crete's south coast (Acts 27:8).", "south coast of Crete"),
+    "phenice_945": ("Phoenix", "A harbor on Crete's south coast where the sailors hoped to winter before the storm drove them off.", "near Loutro, Crete"),
+    "clauda_280": ("Cauda", "A small island south of Crete; in its shelter the crew secured the ship's boat and braced the hull.", "Gavdos, Greece"),
+    "syrtis_1123": ("Syrtis", "Dangerous sandbanks off the coast of Libya that the sailors feared the storm would drive them onto.", "Gulf of Sidra, Libya"),
+    "adria_30": ("Adriatic Sea", "In Paul's day the name covered the open sea between Greece, Italy and Africa, where the ship drifted fourteen nights before Malta.", "central Mediterranean"),
+    "rhegium_999": ("Rhegium", "A port at the toe of Italy on the Strait of Messina, a stop on Paul's voyage to Rome.", "Reggio Calabria, Italy"),
+    "appii_forum_427": ("Forum of Appius", "A market town on the Appian Way 43 miles from Rome, where believers came out to meet Paul.", "near Borgo Faiti, Italy"),
+    "three_taverns_1159": ("Three Taverns", "A stop on the Appian Way about 33 miles from Rome, where more believers met Paul and he took courage.", "near Cisterna, Italy"),
+    "illyricum_595": ("Illyricum", "A Roman province on the east coast of the Adriatic. Paul says he preached the gospel from Jerusalem as far as Illyricum.", "Croatia / Albania"),
+    "dalmatia_321": ("Dalmatia", "The southern part of Illyricum on the Adriatic coast, where Titus had gone (2 Timothy 4:10).", "Croatian coast"),
+    "nicopolis_894": ("Nicopolis", "Probably the city on Greece's west coast where Paul planned to spend a winter and asked Titus to meet him.", "near Preveza, Greece"),
+    "bethany_187": ("Bethany beyond the Jordan", "The place across the Jordan where John was baptizing when he pointed out Jesus, a different Bethany from Lazarus' village. Its site is uncertain; one tradition puts it opposite Jericho.", "east bank of the Jordan (uncertain)"),
+    "ephraim_401": ("Ephraim (town)", "A town near the wilderness where Jesus withdrew with his disciples after raising Lazarus, probably about 12 miles north of Jerusalem.", "probably Taybeh, West Bank"),
+}
+
+
+def entry(key, p, g):
+    if key in SKIP:
+        return None
+    lat, lon = p.get("lat"), p.get("lon")
+    if key in NOTES:
+        name, note, modern = NOTES[key]
+        kind = (p.get("kind") or "").lower()
+    elif g:
+        name, note, modern = g["name"], g["note"], g.get("modern", "")
+        lat, lon, kind = g["lat"], g["lon"], g.get("kind", "")
+    else:
+        return None
+    try:
+        ll = [round(float(lat), 4), round(float(lon), 4)]
+    except (TypeError, ValueError):
+        ll = None
+    return {"n": name, "b": note, "m": modern, "ll": ll, "k": kind}
