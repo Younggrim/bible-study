@@ -211,6 +211,23 @@ NOTES = {
     "india_597": ("India", "The eastern edge of Ahasuerus' empire, which ran 'from India to Cush,' 127 provinces.", "Indus Valley, Pakistan"),
     "kedar_674": ("Kedar", "An Arabian desert tribe descended from Ishmael, known for black goat-hair tents: 'I am very dark, but lovely, like the tents of Kedar.'", "northern Arabia"),
     "rahab_969": ("Rahab (the monster)", "A poetic name for the sea monster of chaos, used for Egypt; God 'crushed Rahab like a carcass' (Psalm 89). Not Rahab of Jericho.", ""),
+
+    # ---------------- Isaiah to Daniel ----------------
+    "chebar_283": ("Kebar Canal", "A canal near Nippur in Babylonia where the exiles lived and Ezekiel saw the heavens opened and the glory of God on a throne above wheels within wheels.", "near Nippur, Iraq"),
+    "topheth_1176": ("Topheth", "The place in the Valley of Hinnom where children were burned as offerings. Jeremiah said it would be renamed the Valley of Slaughter, so full of the dead there would be no room to bury.", "Hinnom Valley, Jerusalem"),
+    "tahpanhes_1133": ("Tahpanhes", "A fortress town in Egypt's eastern Delta where the remnant took Jeremiah after Gedaliah's murder; there he buried stones at Pharaoh's palace as a sign Nebuchadnezzar would come.", "Tell Defenneh, Egypt"),
+    "pathros_925": ("Pathros", "Upper (southern) Egypt, where Jewish refugees settled after Jerusalem fell and went on burning incense to the queen of heaven.", "southern Egypt"),
+    "thebes_1156": ("Thebes", "The great capital of Upper Egypt (No-Amon), whose fall to Assyria in 663 BC Nahum held up as a warning to Nineveh.", "Luxor, Egypt"),
+    "carchemish_277": ("Carchemish", "A city on the Euphrates where Nebuchadnezzar crushed Pharaoh Neco's army in 605 BC, making Babylon master of the region.", "Jarablus, Syria / Turkey border"),
+    "bozrah_256": ("Bozrah", "The chief city of Edom. Isaiah pictures the Lord coming from Bozrah in garments stained crimson from treading the winepress of judgment.", "Buseirah, Jordan"),
+    "teman_1150": ("Teman", "A region or town in Edom famous for its wise men; Job's friend Eliphaz was a Temanite.", "southern Jordan"),
+    "dedan_329": ("Dedan", "An Arabian trading people and oasis, named in the prophets' oracles against the nations.", "Al-Ula, Saudi Arabia"),
+    "tema_1149": ("Tema", "An oasis in northern Arabia on the caravan route; the last Babylonian king, Nabonidus, lived there for ten years while Belshazzar ruled Babylon.", "Tayma, Saudi Arabia"),
+    "ariel_89": ("Ariel", "Isaiah's name for Jerusalem ('altar hearth' or 'lion of God'), the city of David that God would besiege and then rescue (Isaiah 29).", "Jerusalem"),
+    "gate_of_benjamin_175": ("Benjamin Gate", "A gate in Jerusalem's north wall, where Jeremiah was arrested as a deserter and where King Zedekiah sat when Ebed-melech came to plead for him.", "Jerusalem"),
+    "uz_1190": ("Uz", "Job's homeland, probably in Edom or northern Arabia, east of Israel.", "Edom or northern Arabia"),
+    "syene_1120": ("Syene", "Egypt's southern frontier town at the first cataract of the Nile; 'from Migdol to Syene' meant all of Egypt.", "Aswan, Egypt"),
+    "migdol_799": ("Migdol", "A fortress on Egypt's northeastern frontier; Israel camped near one at the exodus, and Jewish refugees later settled there.", "northern Sinai"),
     "bethany_187": ("Bethany beyond the Jordan", "The place across the Jordan where John was baptizing when he pointed out Jesus, a different Bethany from Lazarus' village. Its site is uncertain; one tradition puts it opposite Jericho.", "east bank of the Jordan (uncertain)"),
     "ephraim_401": ("Ephraim (town)", "A town near the wilderness where Jesus withdrew with his disciples after raising Lazarus, probably about 12 miles north of Jerusalem.", "probably Taybeh, West Bank"),
 }
