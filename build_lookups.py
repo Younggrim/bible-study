@@ -66,7 +66,8 @@ TRANSLATIONS = ["BSB", "KJV", "ASV", "NET", "WEB"]
 
 # Old Testament books whose people have been written up (lookups_bios_ot.py), in the order of the
 # 2027 chronological plan. Add a book here when its batch of bios is done.
-OT_READY = {"genesis", "exodus", "leviticus", "numbers", "deuteronomy", "job"}
+OT_READY = {"genesis", "exodus", "leviticus", "numbers", "deuteronomy", "job",
+            "joshua", "judges", "ruth", "1samuel", "2samuel"}
 
 TRIBES = {"reuben_2429", "simeon_2741", "levi_1820", "judah_1751", "dan_973", "naphtali_2149", "gad_1262", "asher_337",
           "issachar_645", "zebulun_3002", "benjamin_463", "ephraim_1206", "manasseh_1928", "joseph_1710"}
@@ -148,6 +149,9 @@ OTHER_NAMES = {
     "midian_2075": ["Midian", "Midianites", "Midianite"], "amalek_197": ["Amalek", "Amalekites", "Amalekite"],
     "bezaleel_490": ["Bezalel", "Bezaleel"], "aholiab_170": ["Oholiab", "Aholiab"], "hoglah_1548": ["Hoglah"],
     "eliphaz_1145": ["Eliphaz"], "potiphar_2368": ["Potiphar"],
+    "ornan_289": ["Araunah", "Ornan"], "ish-bosheth_622": ["Ish-bosheth", "Ishbosheth", "Ish-Bosheth"],
+    "hadarezer_1340": ["Hadadezer", "Hadarezer"], "the_giant_in_gath_2848": ["giants", "giant", "Rapha"],
+    "cushi_964": ["Cushite", "Cushi"], "anak_252": ["Anak", "Anakim", "Anakites"],
 }
 
 
