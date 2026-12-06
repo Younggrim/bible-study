@@ -38,6 +38,7 @@ import re
 import sys
 from collections import defaultdict
 
+import lookups_links
 import lookups_people
 import lookups_places
 import lookups_quotes
@@ -285,6 +286,20 @@ def overlap(ot, nt):
     return len(a & b) / max(1, len(a))
 
 
+def check_links():
+    """Every study-page link must point at a section that exists."""
+    bad = []
+    for table in (lookups_links.PEOPLE, lookups_links.TERMS, lookups_links.PLACES, lookups_links.QUOTES):
+        for hrefs in table.values():
+            for h in hrefs:
+                page, _, anchor = h.partition("#")
+                path = os.path.join(DOCS, page + ".html")
+                if not os.path.exists(path) or (anchor and 'id="%s"' % anchor not in open(path, encoding="utf-8").read()):
+                    bad.append(h)
+    if bad:
+        sys.exit("broken study-page links: %s" % sorted(set(bad)))
+
+
 def main():
     check = "--check" in sys.argv
     with open(os.path.join(ROOT, "lookups_theographic.json"), encoding="utf-8") as f:
@@ -403,6 +418,8 @@ def main():
             out = []
             for oref in olist:
                 q = lookups_quotes.resolve(oref, read_texts)
+                if q and oref in lookups_links.QUOTES:
+                    q.append(lookups_links.resolve(lookups_links.QUOTES[oref]))
                 if q:
                     nt = " ".join(texts.get(x, "").split(" || ")[0] for x in range(v, v + 4))
                     score = overlap(q[3], nt)
@@ -416,6 +433,11 @@ def main():
 
         if not (vmap or terms or quotes):
             continue
+        for key, e in entries.items():
+            kind, _, ident = key.partition(":")
+            table = {"p": lookups_links.PEOPLE, "l": lookups_links.PLACES}.get(kind, lookups_links.TERMS)
+            if ident in table:
+                e["s"] = lookups_links.resolve(table[ident])
         data = {"v": vmap, "t": terms, "q": quotes, "e": entries}
         if not check:
             with open(os.path.join(OUT, page + ".json"), "w", encoding="utf-8") as f:
@@ -423,8 +445,9 @@ def main():
         stats["pages"] += 1
 
     print(dict(stats))
+    check_links()
     if missing_bio:
-        print("people with no bio yet:", len(missing_bio), sorted(missing_bio)[:40])
+        print("names left plain (no story, or no bio yet):", len(missing_bio))
     print("people tagged but no spelling found in the verse:", len(unmatched))
     print("OT quotes to check (few shared words):", len(weak))
     for w_ in weak:
