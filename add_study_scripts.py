@@ -7,7 +7,8 @@ site/script.js tag:
                                 (chapters studied, streaks), plans-data.js and
                                 plans.js (reading plans), translations.js
                                 (other-language Bibles), i18n.js (labels);
-                                chapter pages also get audio.js (Listen)
+                                chapter pages also get audio.js (Listen) and
+                                lookups.js (tap a name, place or term)
     plans.html                  account.js, progress.js, plans-data.js,
                                 plans.js, i18n.js (the app's Plans tab)
     notes.html                  account.js, i18n.js
@@ -34,9 +35,9 @@ import sys
 DOCS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
 CHAPTER = re.compile(r"^(\d?[a-z]+?)(\d+)\.html$")
 SCRIPT_JS = re.compile(r'(<script src="site/script\.js(?:\?v=[^"]*)?"></script>)')
-OURS = re.compile(r'\n?[ \t]*<script src="site/(?:account|study|progress|plans-data|plans|translations|original|friends-strip|chapter-notes|i18n|audio|search)\.js(?:\?v=[^"]*)?"></script>')
+OURS = re.compile(r'\n?[ \t]*<script src="site/(?:account|study|progress|plans-data|plans|translations|original|friends-strip|chapter-notes|i18n|audio|lookups|search)\.js(?:\?v=[^"]*)?"></script>')
 FULL = ["account", "study", "progress", "plans-data", "plans", "translations", "original", "friends-strip", "chapter-notes", "i18n"]
-STAMPED = {"account", "study", "progress", "plans-data", "plans", "translations", "original", "friends-strip", "chapter-notes", "i18n", "audio", "search"}
+STAMPED = {"account", "study", "progress", "plans-data", "plans", "translations", "original", "friends-strip", "chapter-notes", "i18n", "audio", "lookups", "search"}
 
 
 def main():
@@ -53,7 +54,7 @@ def main():
         if not m:
             continue
         if CHAPTER.match(name) and 'class="scripture-container"' in text:
-            want = FULL + ["audio"]         # after translations.js, whose switchTranslation() it wraps
+            want = FULL + ["audio", "lookups"]   # audio after translations.js, whose switchTranslation() it wraps; lookups: tap-to-open names (build_lookups.py)
         elif name == "index.html":
             want = FULL
         elif name == "plans.html":
