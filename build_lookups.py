@@ -68,7 +68,8 @@ TRANSLATIONS = ["BSB", "KJV", "ASV", "NET", "WEB"]
 # 2027 chronological plan. Add a book here when its batch of bios is done.
 OT_READY = {"genesis", "exodus", "leviticus", "numbers", "deuteronomy", "job",
             "joshua", "judges", "ruth", "1samuel", "2samuel", "1kings", "2kings", "1chronicles", "2chronicles",
-            "ezra", "nehemiah", "esther", "psalms", "proverbs", "ecclesiastes", "songofsolomon"}
+            "ezra", "nehemiah", "esther", "psalms", "proverbs", "ecclesiastes", "songofsolomon",
+            "isaiah", "jeremiah", "lamentations", "ezekiel", "daniel"}
 
 # Chapters that are mostly genealogies, censuses or rosters.
 LIST_CHAPTERS = ({"genesis5", "genesis10", "genesis11", "genesis36", "genesis46", "exodus6", "numbers1", "numbers2", "numbers3",
@@ -76,6 +77,9 @@ LIST_CHAPTERS = ({"genesis5", "genesis10", "genesis11", "genesis36", "genesis46"
                  | {"1chronicles%d" % c for c in list(range(1, 10)) + list(range(11, 13)) + list(range(23, 28))}
                  | {"joshua%d" % c for c in range(12, 22)}
                  | {"ezra2", "ezra8", "ezra10", "nehemiah3", "nehemiah7", "nehemiah10", "nehemiah11", "nehemiah12"})
+
+# Where the dataset leaves someone out but always names them alongside another: add them.
+ALSO_TAG = {"shadrach_1398": ["azariah_545"], "meshach_2092": ["azariah_545"]}
 
 TRIBES = {"reuben_2429", "simeon_2741", "levi_1820", "judah_1751", "dan_973", "naphtali_2149", "gad_1262", "asher_337",
           "issachar_645", "zebulun_3002", "benjamin_463", "ephraim_1206", "manasseh_1928", "joseph_1710"}
@@ -176,6 +180,11 @@ OTHER_NAMES = {
     "joshua_893": ["Jeshua", "Joshua"], "ahasuerus_117": ["Ahasuerus", "Xerxes"], "tatnai_2831": ["Tattenai", "Tatnai"],
     "shethar-boznai_2674": ["Shethar-bozenai", "Shethar-boznai"], "hatach_1452": ["Hathach", "Hatach"],
     "bigthana_495": ["Bigthan", "Bigthana", "Bigthanа"], "esther_1343": ["Esther", "Hadassah"],
+    "shadrach_1398": ["Shadrach", "Hananiah"], "meshach_2092": ["Meshach", "Mishael"], "azariah_545": ["Abednego", "Azariah", "Abed-nego"],
+    "nebuzar-adan_2169": ["Nebuzaradan", "Nebuzar-adan", "Nebuzar-Adan"], "pashur_2285": ["Pashhur", "Pashur"],
+    "hanameel_1369": ["Hanamel", "Hanameel"], "aholah_169": ["Oholah", "Aholah"], "aholibah_171": ["Oholibah", "Aholibah"],
+    "pharaoh_2336": ["Pharaoh Hophra", "Hophra", "Pharaoh"], "pharaoh_2333": ["Pharaoh"], "melzar_1994": ["steward", "Melzar"],
+    "jeremiah_853": ["Jeremiah", "Jeremias"], "ebed-melech_1029": ["Ebed-melech", "Ebedmelech", "Ebed-Melech"],
 }
 
 
@@ -285,6 +294,7 @@ def main():
         if int(vid[:2]) < 40 and SLUGS[int(vid[:2]) - 1] not in OT_READY:
             continue
         pp = [pick_pharaoh(vid, s) for s in pp]
+        pp = pp + [x for s in pp for x in ALSO_TAG.get(s, [])]
         pp = [s for i, s in enumerate(pp) if s and s not in pp[:i]]
         by_page[page_of(vid)][int(vid[5:])] = (pp, pl)
 
