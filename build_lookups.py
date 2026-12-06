@@ -67,7 +67,8 @@ TRANSLATIONS = ["BSB", "KJV", "ASV", "NET", "WEB"]
 # Old Testament books whose people have been written up (lookups_bios_ot.py), in the order of the
 # 2027 chronological plan. Add a book here when its batch of bios is done.
 OT_READY = {"genesis", "exodus", "leviticus", "numbers", "deuteronomy", "job",
-            "joshua", "judges", "ruth", "1samuel", "2samuel", "1kings", "2kings", "1chronicles", "2chronicles"}
+            "joshua", "judges", "ruth", "1samuel", "2samuel", "1kings", "2kings", "1chronicles", "2chronicles",
+            "ezra", "nehemiah", "esther", "psalms", "proverbs", "ecclesiastes", "songofsolomon"}
 
 # Chapters that are mostly genealogies, censuses or rosters.
 LIST_CHAPTERS = ({"genesis5", "genesis10", "genesis11", "genesis36", "genesis46", "exodus6", "numbers1", "numbers2", "numbers3",
@@ -93,6 +94,8 @@ def pick_pharaoh(vid, slug):
         return "pharaoh_2330"
     if b in (11, 14) and c <= 11:
         return "pharaoh_2332"     # Solomon's father-in-law (1 Kings 3-11, 2 Chronicles 8)
+    if 19 <= b <= 39:
+        return None               # poetry and prophets: a Pharaoh in a figure of speech or an unnamed later king
     if b == 44:
         return "pharaoh_2329"     # Acts 7:10-13, Joseph's Pharaoh; 7:21 is the Exodus one, close enough
     return "pharaoh_2331"
@@ -170,6 +173,9 @@ OTHER_NAMES = {
     "rabshakeh_2384": ["Rabshakeh", "Rab-shakeh", "field commander"], "ornan_289": ["Araunah", "Ornan"],
     "baal-zebub_579": ["Baal-zebub", "Baalzebub", "Baal-Zebub"], "merodach-baladan_483": ["Merodach-baladan", "Berodach-baladan", "Merodach-Baladan"],
     "evil-merodach_1233": ["Evil-merodach", "Evil-Merodach"], "maachah_1841": ["Maacah", "Maachah"], "huldah_1567": ["Huldah"],
+    "joshua_893": ["Jeshua", "Joshua"], "ahasuerus_117": ["Ahasuerus", "Xerxes"], "tatnai_2831": ["Tattenai", "Tatnai"],
+    "shethar-boznai_2674": ["Shethar-bozenai", "Shethar-boznai"], "hatach_1452": ["Hathach", "Hatach"],
+    "bigthana_495": ["Bigthan", "Bigthana", "Bigthanа"], "esther_1343": ["Esther", "Hadassah"],
 }
 
 
