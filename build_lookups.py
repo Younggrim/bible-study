@@ -69,7 +69,9 @@ TRANSLATIONS = ["BSB", "KJV", "ASV", "NET", "WEB"]
 OT_READY = {"genesis", "exodus", "leviticus", "numbers", "deuteronomy", "job",
             "joshua", "judges", "ruth", "1samuel", "2samuel", "1kings", "2kings", "1chronicles", "2chronicles",
             "ezra", "nehemiah", "esther", "psalms", "proverbs", "ecclesiastes", "songofsolomon",
-            "isaiah", "jeremiah", "lamentations", "ezekiel", "daniel"}
+            "isaiah", "jeremiah", "lamentations", "ezekiel", "daniel",
+            "hosea", "joel", "amos", "obadiah", "jonah", "micah", "nahum", "habakkuk", "zephaniah", "haggai",
+            "zechariah", "malachi"}
 
 # Chapters that are mostly genealogies, censuses or rosters.
 LIST_CHAPTERS = ({"genesis5", "genesis10", "genesis11", "genesis36", "genesis46", "exodus6", "numbers1", "numbers2", "numbers3",
@@ -184,7 +186,8 @@ OTHER_NAMES = {
     "nebuzar-adan_2169": ["Nebuzaradan", "Nebuzar-adan", "Nebuzar-Adan"], "pashur_2285": ["Pashhur", "Pashur"],
     "hanameel_1369": ["Hanamel", "Hanameel"], "aholah_169": ["Oholah", "Aholah"], "aholibah_171": ["Oholibah", "Aholibah"],
     "pharaoh_2336": ["Pharaoh Hophra", "Hophra", "Pharaoh"], "pharaoh_2333": ["Pharaoh"], "melzar_1994": ["steward", "Melzar"],
-    "jeremiah_853": ["Jeremiah", "Jeremias"], "ebed-melech_1029": ["Ebed-melech", "Ebedmelech", "Ebed-Melech"],
+    "jeremiah_853": ["Jeremiah", "Jeremias"],
+    "josedech_815": ["Jehozadak", "Josedech", "Jozadak"], "hizkiah_1535": ["Hezekiah", "Hizkiah"], "ebed-melech_1029": ["Ebed-melech", "Ebedmelech", "Ebed-Melech"],
 }
 
 

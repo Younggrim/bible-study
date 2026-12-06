@@ -284,10 +284,11 @@ chapters that had no Commentary tab at all, the Psalms and the twelve Minor Prop
 
 Names of people and places, groups and titles, money/measures/customs and feasts
 in the English Scripture text are underlined and open a card when tapped; an "OT"
-mark after a verse opens the Old Testament passage it quotes. New Testament only
-for now.
+mark after a verse opens the Old Testament passage it quotes. Whole Bible (Dec 2026).
+Only people and places with a story are underlined; list and genealogy names stay plain,
+and roster chapters (LIST_CHAPTERS in build_lookups.py) underline each name once.
 
 - `docs/site/lookups.js` marks the text and draws the card (loaded on chapter pages by `add_study_scripts.py`)
 - `build_lookups.py` writes `docs/bible/LOOK/<page>.json`
-- data: `lookups_bios_nt.py` (people), `lookups_places.py` (+ `mapgeo_places.py`), `lookups_terms.py`, `lookups_quotes.py`
+- data: `lookups_bios_nt.py` and `lookups_bios_ot.py` (people), `lookups_places.py` (+ `mapgeo_places.py`), `lookups_terms.py`, `lookups_quotes.py`
 - `lookups_theographic.json` (from `extract_theographic.py`, Theographic Bible Metadata, CC BY-SA 4.0) decides which person or place a name means, verse by verse
