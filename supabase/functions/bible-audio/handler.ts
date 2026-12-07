@@ -59,18 +59,41 @@ const OT_BOOKS = 39;
 
    `iso` is checked against what Bible Brain reports for the Bible, so an ID
    that turns out to be another language is refused at run time rather than
-   played. Every ID below is a candidate until confirmed with a real key:
+   played. Every ID below was confirmed against Bible Brain with the real key (Dec 2026);
    run `python3 find_bible_brain_audio.py` and correct this table from its
    output. Translations it finds that are missing here can be added the same
    way. Codes are the site's (docs/site/translations.js).                     */
 export const BIBLE_BRAIN: Record<string, { bible: string; iso: string }> = {
+  // English
   KJV: { bible: "ENGKJV", iso: "eng" },
-  WEB: { bible: "ENGWEB", iso: "eng" },
-  FRA: { bible: "FRALSG", iso: "fra" },
+  WEB: { bible: "ENGWWH", iso: "eng" },   // both testaments (ENGWEB is NT only)
+  BSB: { bible: "ENGBER", iso: "eng" },
+  // Africa (Biblica Open Contemporary texts, matching recordings)
+  HAU: { bible: "HAUDPI", iso: "hau" },
+  YOR: { bible: "YORDPI", iso: "yor" },
+  IBO: { bible: "IBOBIB", iso: "ibo" },
+  // South Asia
+  URD: { bible: "URDERA", iso: "urd" },   // Urdu Geo Version, Arabic script
+  HIN: { bible: "HINDPI", iso: "hin" },   // Indian Revised Version
+  BEN: { bible: "BENDPI", iso: "ben" },
+  TAM: { bible: "TAMDPI", iso: "tam" },
+  TEL: { bible: "TELDPI", iso: "tel" },
+  MAL: { bible: "MALDPI", iso: "mal" },
+  MAR: { bible: "MARDPI", iso: "mar" },
+  GUJ: { bible: "GUJDPI", iso: "guj" },
+  KAN: { bible: "KANDPI", iso: "kan" },
+  ORI: { bible: "ORYDPI", iso: "ory" },
+  ASM: { bible: "ASMDPI", iso: "asm" },
+  PAN: { bible: "PANDPI", iso: "pan" },
+  NEP: { bible: "NPIDPI", iso: "npi" },   // NT only
+  // World
+  FRA: { bible: "FRNTLS", iso: "fra" },   // Louis Segond 1910 (Tresorsonore)
   ARA: { bible: "ARBVDV", iso: "arb" },
-  ZHS: { bible: "CHNUNV", iso: "cmn" },
-  ZHT: { bible: "CHNUNV", iso: "cmn" },
-  HIN: { bible: "HINIRV", iso: "hin" },
+  ZHS: { bible: "CMNUN1", iso: "cmn" },
+  ZHT: { bible: "CMNUNV", iso: "cmn" },
+  VIE: { bible: "VIECPDF", iso: "vie" },  // Cadman 1925/1934, NT only
+  // No same-translation recording on Bible Brain (checked Dec 2026):
+  // RV09 Spanish 1909, SWA, TWI, TWA, POR, FAS, TGL, HAT, ASV, NET.
 };
 
 const ESV_CREDIT =
@@ -220,7 +243,15 @@ async function fcbh(env: Env, f: Fetch, trans: string, usfm: string, chapter: nu
       .filter((t: number[]) => t[0] > 0 && isFinite(t[1]))
       .sort((a: number[], b: number[]) => a[1] - b[1]);
     const row = (Array.isArray(rights) ? rights : (rights && rights.data) || []).find((r: any) => r && r.id === fs.id);
-    const copyright = (row && row.copyright && row.copyright.copyright) || "";
+    let copyright = (row && row.copyright && row.copyright.copyright) || "";
+    // Bible Brain's terms require the copyright to be shown. When the Bible's
+    // list has no row for this fileset, ask the fileset's own endpoint.
+    if (!copyright) {
+      const own = await remembered(`copyright:${fs.id}`, () => bb(f, key, `/bibles/filesets/${fs.id}/copyright`)).catch(() => null);
+      const c = own && (own.data || own);
+      const rec = Array.isArray(c) ? c[0] : c;
+      copyright = (rec && rec.copyright && (typeof rec.copyright === "string" ? rec.copyright : rec.copyright.copyright)) || "";
+    }
 
     return {
       source: "fcbh",

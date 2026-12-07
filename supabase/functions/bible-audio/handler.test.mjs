@@ -71,7 +71,7 @@ test("no Bible Brain key: none without calling anything", async () => {
 });
 
 test("translation with no Bible Brain match: none", async () => {
-  const [, out] = await body(await handle(req("t=BSB&page=john3"), env({ BIBLE_BRAIN_KEY: "k" }), fakeFetch([])));
+  const [, out] = await body(await handle(req("t=RV09&page=john3"), env({ BIBLE_BRAIN_KEY: "k" }), fakeFetch([])));
   assert.equal(out.reason, "no-bible-brain-match");
 });
 
@@ -105,7 +105,7 @@ test("Bible Brain: falls back to drama, skips HLS, refuses another language", as
     { id: "ENGWEBN2DA", type: "audio_drama", size: "NT" },
   ] } } };
   let f = fakeFetch([
-    ["/bibles/ENGWEB?", ok(filesets)],
+    ["/bibles/ENGWWH?", ok(filesets)],
     ["/bibles/filesets/ENGWEBN1DA/", ok({ data: [{ path: "https://cdn/x.m3u8" }] })],
     ["/bibles/filesets/ENGWEBN2DA/", ok({ data: [{ path: "https://cdn/x.mp3" }] })],
   ]);
@@ -114,7 +114,7 @@ test("Bible Brain: falls back to drama, skips HLS, refuses another language", as
   assert.equal(out.drama, true);
   assert.deepEqual(out.timings, []);
 
-  f = fakeFetch([["/bibles/FRALSG?", ok({ data: { iso: "deu", filesets: {} } })]]);
+  f = fakeFetch([["/bibles/FRNTLS?", ok({ data: { iso: "deu", filesets: {} } })]]);
   [, out] = await body(await handle(req("t=FRA&page=mark1"), env({ BIBLE_BRAIN_KEY: "k" }), f));
   assert.equal(out.reason, "bible-brain-language-mismatch");
 });
