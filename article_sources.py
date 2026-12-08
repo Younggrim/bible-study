@@ -465,6 +465,9 @@ CHAPTER_ARTICLES = {
         ("Crossway", CW + "how-jesus-fulfilled-a-prophecy-from-genesis-3/",
          "How the promise made to the serpent in this chapter is read as the "
          "first announcement of the gospel."),
+        ("Crossway", CW + "genesis-315-helps-you-see-jesus-throughout-all-of-the-bible/",
+         "How the promise of a serpent-crushing offspring runs as a thread "
+         "from Genesis to Revelation."),
     ],
     ("genesis", 18): [
         ("GotQuestions.org", GQ + "three-men-Genesis-18.html",
@@ -485,6 +488,11 @@ CHAPTER_ARTICLES = {
         ("Crossway", CW + "why-was-the-tabernacle-so-intricate-exodus-2531/",
          "Why the instructions for the tabernacle run to seven chapters of "
          "detail rather than a summary."),
+    ],
+    ("exodus", 34): [
+        ("Crossway", CW + "run-to-the-god-of-abundant-mercy/",
+         "God's own description of his name in verses 6 and 7, and what it "
+         "means to run to that mercy."),
     ],
     ("leviticus", 11): [
         ("Crossway", CW + "why-were-there-such-strict-dietary-laws-in-the-old-testament-leviticus-11/",
@@ -1172,6 +1180,8 @@ TOPIC_ARTICLES = {
          "Humility as Scripture defines it, which is not self-contempt."),
         ("GotQuestions Blog", GQB + "pride-sin.html",
          "On pride as the sin underneath the other ones."),
+        ("Crossway", CW + "a-checklist-to-diagnose-your-pride/",
+         "A list of questions for spotting pride in yourself."),
     ],
     "suffering.html": [
         ("GotQuestions.org", GQ + "Bible-suffering.html",
@@ -1337,6 +1347,9 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "how-should-we-think-about-meditation-and-mindfulness/",
          "How meditating on God's word differs from mindfulness techniques "
          "aimed at clearing the mind."),
+        ("Crossway", CW + "do-not-limit-your-engagement-with-scripture-to-your-quiet-time/",
+         "On taking Scripture into the whole day, not only a set time of "
+         "devotion."),
     ],
     "ten-commandments.html": [
         ("GotQuestions.org", GQ + "Ten-Commandments.html",
