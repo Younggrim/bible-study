@@ -413,6 +413,13 @@ def main():
                 entries[kind + ":" + tid] = lookups_terms.entry(kind, tid, t)
                 stats[kind] += 1
 
+        # Verse-level coin overrides: listed ahead of the chapter-wide terms, so they win the match.
+        for v, rows in lookups_terms.VERSE_TERMS.get(page, {}).items():
+            for kind, tid, forms in rows:
+                t = lookups_terms.MEASURES[tid]
+                vmap.setdefault(str(v), []).insert(0, [kind, tid, list(forms)])
+                entries[kind + ":" + tid] = lookups_terms.entry(kind, tid, t)
+
         quotes = {}
         for v, olist in lookups_quotes.QUOTES.get(page, {}).items():
             out = []

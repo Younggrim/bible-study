@@ -105,7 +105,10 @@ MEASURES = {
         "b": "The smallest Jewish coin. The widow put two into the temple treasury, all she had to live on, and Jesus said she gave more than all the rich.",
         "x": "Two lepta made a quadrans, 1/64 of a day's wage."},
     "quadrans": {"nt": True, "n": "Quadrans (penny)", "forms": ["quadrans", "farthing", "farthings", "last penny"],
-        "b": "A small Roman copper coin, a quarter of an as. 'Not one will fall to the ground' of two sparrows sold for one.", "x": "1/64 of a denarius."},
+        "b": "The smallest Roman coin, a quarter of an as. Jesus warns of paying the debt down to the last one, and the widow's two lepta together made one.", "x": "1/64 of a denarius."},
+    "assarion": {"nt": True, "n": "As (assarion)", "forms": ["assarion coin", "assarion", "assaria coins", "assaria"],
+        "b": "A small Roman bronze coin, the as, the base unit the other Roman coins were counted in. Two sparrows sold for one, five for two, yet not one is forgotten by God.",
+        "x": "1/16 of a denarius, about half an hour's wage. Worth four quadrans."},
     "shekel": {"n": "Shekel", "forms": ["shekel", "shekels", "stater", "piece of money", "four-drachma coin", "two-drachma tax", "two-drachma", "drachma", "drachmas", "tribute money"],
         "b": "The standard weight of silver, about 0.4 oz (11 g), used to price everything from land to slaves before coins existed. By Jesus' day it was also a coin; the yearly temple tax was half a shekel (the 'two-drachma tax'), and Peter found a shekel in a fish's mouth to pay it for himself and Jesus.",
         "x": "A shekel (stater) was about four days' wages."},
@@ -191,6 +194,16 @@ FEASTS = {
         "b": "The first and best of the harvest, offered to God as a pledge that the whole harvest belonged to him. Paul calls the risen Christ the firstfruits of those who have died."},
     "feast_general": {"nt": True, "n": "The feast", "forms": ["the Feast", "a feast of the Jews", "feast of the Jews"],
         "b": "Three times a year every Jewish man was to appear before the Lord: Passover, Pentecost and Booths. Jerusalem swelled with pilgrims, and John's Gospel is built around Jesus' visits at these feasts."},
+}
+
+
+# Verses where a common coin word ("penny", "farthing") means a different coin than it
+# usually does, keyed by page and verse. These win over the chapter-wide match.
+VERSE_TERMS = {
+    "matthew10": {29: [("m", "assarion", ["assarion coin", "penny", "farthing"])]},
+    "luke12": {6: [("m", "assarion", ["assaria coins", "pennies", "farthings", "pence"])],
+               59: [("m", "lepton", ["very last penny", "very last mite", "very last cent"])]},
+    "mark12": {42: [("m", "quadrans", ["quadrans coin", "farthing", "penny"])]},
 }
 
 
