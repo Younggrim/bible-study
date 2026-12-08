@@ -14,7 +14,7 @@ PAGES = {
     "judges-of-israel": "Judges of Israel", "types-of-christ": "Types of Christ",
     "prayers-in-the-bible": "Prayers in the Bible", "miracles-of-jesus": "Miracles of Jesus",
     "parables-of-jesus": "Parables of Jesus", "prophecy-and-fulfillment": "Prophecy and Fulfillment",
-    "covenants": "Covenants",
+    "covenants": "Covenants", "the-prophets": "The Prophets",
 }
 
 PEOPLE = {
@@ -31,8 +31,8 @@ PEOPLE = {
     "moses_2108": ["men-of-the-bible#moses", "types-of-christ#moses", "prayers-in-the-bible#moses-intercession", "covenants#mosaic-covenant"],
     "david_994": ["men-of-the-bible#david", "kings-of-israel#david", "types-of-christ#david-shepherd-king", "prayers-in-the-bible#david-repentance", "covenants#davidic-covenant"],
     "joseph_1710": ["men-of-the-bible#joseph", "types-of-christ#joseph"],
-    "daniel_975": ["men-of-the-bible#daniel", "prayers-in-the-bible#daniel"],
-    "elijah_1131": ["men-of-the-bible#elijah"], "paul_2479": ["men-of-the-bible#paul"],
+    "daniel_975": ["men-of-the-bible#daniel", "prayers-in-the-bible#daniel", "the-prophets#daniel"],
+    "elijah_1131": ["men-of-the-bible#elijah", "the-prophets#elijah"], "paul_2479": ["men-of-the-bible#paul"],
     "joshua_1727": ["men-of-the-bible#joshua"],
     "gideon_1314": ["men-of-the-bible#gideon", "judges-of-israel#gideon"],
     "ruth_2450": ["women-of-the-bible#ruth"], "esther_1343": ["women-of-the-bible#esther"],
@@ -52,10 +52,16 @@ PEOPLE = {
     "jephthah_839": ["judges-of-israel#jephthah"], "samson_2468": ["judges-of-israel#samson"],
     # Types of Christ, prayers, miracles
     "melchisedec_1991": ["types-of-christ#melchizedek"], "isaac_616": ["types-of-christ#isaac"],
-    "jonah_1689": ["types-of-christ#jonah"], "jabez_675": ["prayers-in-the-bible#jabez"],
+    "jonah_1689": ["types-of-christ#jonah", "the-prophets#jonah"], "jabez_675": ["prayers-in-the-bible#jabez"],
     "stephen_2802": ["prayers-in-the-bible#stephen"], "lazarus_1812": ["miracles-of-jesus#raising-lazarus"],
     "jairus_711": ["miracles-of-jesus#jairus-daughter"], "noah_2210": ["covenants#noahic-covenant"],
     "adam_78": ["covenants#adamic-covenant"],
+    # The Prophets
+    "elisha_1153": ["the-prophets#elisha"], "isaiah_617": ["the-prophets#isaiah"], "jeremiah_853": ["the-prophets#jeremiah"],
+    "ezekiel_1237": ["the-prophets#ezekiel"], "hosea_1555": ["the-prophets#hosea"], "joel_1660": ["the-prophets#joel"],
+    "amos_238": ["the-prophets#amos"], "obadiah_2226": ["the-prophets#obadiah"], "micah_2053": ["the-prophets#micah"],
+    "nahum_2145": ["the-prophets#nahum"], "habakkuk_1334": ["the-prophets#habakkuk"], "zephaniah_3040": ["the-prophets#zephaniah"],
+    "haggai_1349": ["the-prophets#haggai"], "zechariah_3016": ["the-prophets#zechariah"], "malachi_1899": ["the-prophets#malachi"],
 }
 
 TERMS = {
@@ -72,8 +78,8 @@ PLACES = {
 
 # OT passage quoted in the NT -> study pages about that prophecy
 QUOTES = {
-    "Isaiah 7:14": ["prophecy-and-fulfillment#virgin-birth"], "Micah 5:2": ["prophecy-and-fulfillment#bethlehem"],
-    "Zechariah 9:9": ["prophecy-and-fulfillment#triumphal-entry"], "Psalms 41:9": ["prophecy-and-fulfillment#betrayed"],
+    "Isaiah 7:14": ["prophecy-and-fulfillment#virgin-birth"], "Micah 5:2": ["prophecy-and-fulfillment#bethlehem", "the-prophets#micah"],
+    "Zechariah 9:9": ["prophecy-and-fulfillment#triumphal-entry", "the-prophets#zechariah"], "Psalms 41:9": ["prophecy-and-fulfillment#betrayed"],
     "Zechariah 11:12-13": ["prophecy-and-fulfillment#betrayed"], "Psalms 22:1": ["prophecy-and-fulfillment#crucifixion"],
     "Psalms 22:18": ["prophecy-and-fulfillment#crucifixion"], "Zechariah 12:10": ["prophecy-and-fulfillment#pierced"],
     "Psalms 16:10": ["prophecy-and-fulfillment#resurrection"], "Psalms 16:8-11": ["prophecy-and-fulfillment#resurrection"],
@@ -84,6 +90,13 @@ QUOTES = {
     "Jeremiah 31:33": ["prophecy-and-fulfillment#new-covenant"], "Jeremiah 31:34": ["prophecy-and-fulfillment#new-covenant"],
     "Genesis 12:3": ["covenants#abrahamic-covenant"], "Genesis 22:18": ["covenants#abrahamic-covenant"],
     "2 Samuel 7:14": ["covenants#davidic-covenant"], "Exodus 12:46": ["types-of-christ#passover-lamb"],
+    # The Prophets
+    "Isaiah 6:9-10": ["the-prophets#isaiah"], "Isaiah 6:9": ["the-prophets#isaiah"], "Isaiah 40:3": ["the-prophets#isaiah"],
+    "Isaiah 40:3-5": ["the-prophets#isaiah"], "Hosea 11:1": ["the-prophets#hosea"], "Hosea 6:6": ["the-prophets#hosea"],
+    "Hosea 1:10": ["the-prophets#hosea"], "Hosea 2:23": ["the-prophets#hosea"], "Joel 2:28-32": ["the-prophets#joel"],
+    "Joel 2:32": ["the-prophets#joel"], "Amos 9:11-12": ["the-prophets#amos"], "Amos 5:25-27": ["the-prophets#amos"],
+    "Habakkuk 2:4": ["the-prophets#habakkuk"], "Habakkuk 2:3-4": ["the-prophets#habakkuk"], "Habakkuk 1:5": ["the-prophets#habakkuk"],
+    "Haggai 2:6": ["the-prophets#haggai"], "Malachi 3:1": ["the-prophets#malachi"], "Malachi 1:2-3": ["the-prophets#malachi"],
 }
 
 

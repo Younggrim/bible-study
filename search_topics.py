@@ -155,16 +155,16 @@ Story | Solomon Dedicates the Temple | building the temple, Solomon's prayer | 1
 Story | The Queen of Sheba | | 1 Kings 10:1-13 |
 Story | The Kingdom Divides | Rehoboam and Jeroboam, ten tribes | 1 Kings 12:1-33 | kings-of-israel.html#rehoboam
 Story | Elijah Fed by Ravens | brook Cherith | 1 Kings 17:1-7 | men-of-the-bible.html#elijah
-Story | Elijah and the Widow of Zarephath | flour and oil that did not run out | 1 Kings 17:8-24 |
+Story | Elijah and the Widow of Zarephath | flour and oil that did not run out | 1 Kings 17:8-24 | the-prophets.html#elijah
 Story | Elijah on Mount Carmel | prophets of Baal, fire from heaven | 1 Kings 18:16-46 | men-of-the-bible.html#elijah
-Story | The Still Small Voice | Elijah at Horeb, gentle whisper, Elijah under the broom tree | 1 Kings 19:1-18 |
+Story | The Still Small Voice | Elijah at Horeb, gentle whisper, Elijah under the broom tree | 1 Kings 19:1-18 | the-prophets.html#elijah
 Story | Naboth's Vineyard | Ahab and Jezebel | 1 Kings 21:1-29 | kings-of-israel.html#ahab
-Story | Elijah Taken Up in a Whirlwind | chariot of fire, Elisha's double portion | 2 Kings 2:1-14 |
-Story | Elisha and the Widow's Oil | jars of oil | 2 Kings 4:1-7 |
-Story | Elisha and the Shunammite's Son | Shunammite woman | 2 Kings 4:8-37 |
-Story | Naaman Healed of Leprosy | wash in the Jordan seven times | 2 Kings 5:1-27 |
-Story | The Floating Axe Head | | 2 Kings 6:1-7 |
-Story | Horses and Chariots of Fire | open his eyes, those with us are more | 2 Kings 6:8-23 |
+Story | Elijah Taken Up in a Whirlwind | chariot of fire, Elisha's double portion | 2 Kings 2:1-14 | the-prophets.html#elijah
+Story | Elisha and the Widow's Oil | jars of oil | 2 Kings 4:1-7 | the-prophets.html#elisha
+Story | Elisha and the Shunammite's Son | Shunammite woman | 2 Kings 4:8-37 | the-prophets.html#elisha
+Story | Naaman Healed of Leprosy | wash in the Jordan seven times | 2 Kings 5:1-27 | the-prophets.html#elisha
+Story | The Floating Axe Head | | 2 Kings 6:1-7 | the-prophets.html#elisha
+Story | Horses and Chariots of Fire | open his eyes, those with us are more | 2 Kings 6:8-23 | the-prophets.html#elisha
 Story | Hezekiah and Sennacherib | Assyrian army, angel of the Lord struck the camp | 2 Kings 18:13-19:37; Isaiah 36:1-37:38 | kings-of-israel.html#hezekiah
 Story | Hezekiah's Illness | fifteen years added, shadow on the sundial | 2 Kings 20:1-11; Isaiah 38:1-22 |
 Story | Josiah Finds the Book of the Law | Josiah's reforms | 2 Kings 22:1-23:30 | kings-of-israel.html#josiah
@@ -180,20 +180,20 @@ Story | Haman's Downfall | Haman hanged on his own gallows | Esther 7:1-10 |
 Story | Purim | | Esther 9:1-32 |
 Story | Job's Suffering | Satan tests Job, the Lord gave and the Lord has taken away | Job 1:1-2:13 | suffering.html
 Story | God Answers Job from the Whirlwind | where were you when I laid the foundations | Job 38:1-42:17 |
-Story | Isaiah's Call | here am I send me, holy holy holy, coal on his lips | Isaiah 6:1-13 |
-Story | Jeremiah's Call | before I formed you in the womb | Jeremiah 1:1-19 |
-Story | The Potter and the Clay | potter's house | Jeremiah 18:1-12 |
-Story | The Valley of Dry Bones | dry bones live | Ezekiel 37:1-14 |
+Story | Isaiah's Call | here am I send me, holy holy holy, coal on his lips | Isaiah 6:1-13 | the-prophets.html#isaiah
+Story | Jeremiah's Call | before I formed you in the womb | Jeremiah 1:1-19 | the-prophets.html#jeremiah
+Story | The Potter and the Clay | potter's house | Jeremiah 18:1-12 | the-prophets.html#jeremiah
+Story | The Valley of Dry Bones | dry bones live | Ezekiel 37:1-14 | the-prophets.html#ezekiel
 Story | Daniel Refuses the King's Food | vegetables and water, Daniel's diet | Daniel 1:1-21 | men-of-the-bible.html#daniel
-Story | Nebuchadnezzar's Dream of the Statue | statue of gold silver bronze iron and clay | Daniel 2:1-49 |
+Story | Nebuchadnezzar's Dream of the Statue | statue of gold silver bronze iron and clay | Daniel 2:1-49 | the-prophets.html#daniel
 Story | The Fiery Furnace | Shadrach Meshach and Abednego, fourth man in the fire | Daniel 3:1-30 |
 Story | Nebuchadnezzar's Madness | king eats grass like an ox | Daniel 4:1-37 |
-Story | The Handwriting on the Wall | Belshazzar's feast, mene mene tekel | Daniel 5:1-31 |
+Story | The Handwriting on the Wall | Belshazzar's feast, mene mene tekel | Daniel 5:1-31 | the-prophets.html#daniel
 Story | Daniel in the Lions' Den | lions den | Daniel 6:1-28 | men-of-the-bible.html#daniel
 Story | Daniel's Seventy Weeks | seventy sevens | Daniel 9:20-27 | prayers-in-the-bible.html#daniel
-Story | Hosea and Gomer | unfaithful wife, Hosea buys back his wife | Hosea 1:1-3:5 |
+Story | Hosea and Gomer | unfaithful wife, Hosea buys back his wife | Hosea 1:1-3:5 | the-prophets.html#hosea
 Story | Jonah and the Big Fish | Jonah and the whale, Jonah runs from God | Jonah 1:1-2:10 | types-of-christ.html#jonah
-Story | Jonah and Nineveh | Jonah's anger, the vine | Jonah 3:1-4:11 |
+Story | Jonah and Nineveh | Jonah's anger, the vine | Jonah 3:1-4:11 | the-prophets.html#jonah
 
 Story | The Genealogy of Jesus | family tree of Jesus | Matthew 1:1-17; Luke 3:23-38 |
 Story | The Annunciation | angel Gabriel visits Mary, let it be to me | Luke 1:26-38 | women-of-the-bible.html#mary-mother
