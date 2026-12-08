@@ -72,6 +72,7 @@ PAGE_DESCRIPTIONS = {
     "ten-commandments.html": "A study of the Ten Commandments: what each commandment means and how Jesus fulfilled and deepened the law.",
     "the-12-apostles.html": "The twelve apostles of Jesus: who they were, how they were called, and what tradition says became of them.",
     "the-gospel.html": "The gospel explained from Scripture: God's holiness, human sin, Christ's death and resurrection, and salvation by faith.",
+    "the-prophets.html": "The prophets of the Bible, from Elijah and Elisha through Isaiah, Jeremiah, Ezekiel and Daniel to the twelve Minor Prophets: who they were, what they preached, and how they point to Christ.",
     "the-trinity.html": "What the Bible teaches about the Trinity: one God in three persons, Father, Son and Holy Spirit.",
     "unforgiveness-and-bitterness.html": "What the Bible says about unforgiveness and bitterness, and how the forgiveness of God makes forgiving others possible.",
     "women-of-the-bible.html": "Studies of women of the Bible, from Sarah, Ruth and Esther to Mary and Priscilla: courage, faith and devotion.",
