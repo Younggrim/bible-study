@@ -322,6 +322,40 @@ DROP_ARTICLE_URLS = {
         "cultural commentary, and there is no page for it to sit on",
     "https://www.gotquestions.org/Bible-vs-Torah.html":
         "no clear page for a comparison of the Bible and the Torah to sit on",
+    "https://www.crossway.org/articles/offer-the-good-news-of-the-gospel-without-promising-solutions-to-all-of-lifes-problems/":
+        "evangelism advice with no passage at its centre",
+    "https://www.crossway.org/articles/what-is-the-purpose-of-heaven/":
+        "another excerpt promoting the same heaven book",
+    "https://www.crossway.org/articles/three-pivotal-moments-on-the-way-to-zion-for-christian-and-myself/":
+        "Pilgrim's Progress promotion",
+    "https://www.crossway.org/articles/how-christians-can-navigate-an-increasingly-polarized-culture/":
+        "cultural commentary, and there is no page for it to sit on",
+    "https://www.crossway.org/articles/a-parents-guide-to-christmas-books/":
+        "book promotion",
+    "https://www.crossway.org/articles/coming-soon-the-beholding-christ-podcast-with-nancy-guthrie/":
+        "podcast announcement",
+    "https://www.crossway.org/articles/introducing-the-concise-bible-commentary-from-the-gospel-coalition/":
+        "product announcement",
+    "https://www.crossway.org/articles/introducing-thomas-terry-as-a-new-esv-audio-bible-voice/":
+        "product announcement",
+    "https://www.crossway.org/articles/worshipping-in-the-already-and-not-yet/":
+        "worship-book excerpt; Romans 8 is quoted but is not its subject",
+    "https://www.crossway.org/articles/what-is-the-communion-of-saints/":
+        "no page for it to sit on (revisit if a church page is added)",
+    "https://www.crossway.org/articles/the-march-of-redemptive-history-to-christmas/":
+        "Advent devotional excerpt with no passage",
+    "https://www.crossway.org/articles/the-importance-of-history-for-the-christian-doesnt-end-at-the-resurrection/":
+        "church history, no passage",
+    "https://www.crossway.org/articles/how-to-truly-eat-drink-and-be-merry-this-christmas-season/":
+        "seasonal piece; Ecclesiastes is only touched in passing",
+    "https://www.crossway.org/articles/3-reasons-why-you-and-your-kids-should-know-john-bunyan/":
+        "Bunyan promotion",
+    "https://www.crossway.org/articles/podcast-apologetics-at-the-christmas-table-michael-kruger/":
+        "a podcast episode page, not a written article",
+    "https://www.crossway.org/articles/the-uniqueness-of-the-concise-bible-commentary/":
+        "product promotion",
+    "https://www.crossway.org/articles/making-an-esv-bible-a-behind-the-scenes-interview-about-bible-design-and-production/":
+        "Bible production interview, not teaching",
 }
 
 LINK = ('<a href="{url}" target="_blank" rel="noopener" '
@@ -498,6 +532,10 @@ CHAPTER_ARTICLES = {
         ("Crossway", CW + "why-were-there-such-strict-dietary-laws-in-the-old-testament-leviticus-11/",
          "What the clean and unclean food laws were for, and why they read so "
          "strangely now."),
+    ],
+    ("leviticus", 23): [
+        ("Crossway", CW + "what-were-the-israelite-feasts-and-why-did-they-matter-leviticus-23/",
+         "The appointed feasts one by one, and what each pointed toward."),
     ],
     ("numbers", 31): [
         ("GotQuestions.org", GQ + "Numbers-31-17-Midianites.html",
@@ -873,6 +911,11 @@ CHAPTER_ARTICLES = {
         ("Crossway", CW + "taking-a-closer-look-at-2-corinthians-1811/",
          "Why Paul admits he was burdened beyond his strength, and what that "
          "does to the idea that God never gives us more than we can handle."),
+    ],
+    ("2corinthians", 4): [
+        ("Crossway", CW + "taking-a-closer-look-at-2-corinthians-417/",
+         "Why Paul could call real suffering a \"light momentary affliction\" "
+         "beside the glory it is preparing."),
     ],
     ("galatians", 3): [
         ("GotQuestions.org", GQ + "neither-Jew-nor-Greek-Galatians-3-28.html",
