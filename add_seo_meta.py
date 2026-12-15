@@ -66,6 +66,7 @@ PAGE_DESCRIPTIONS = {
     "pride.html": "What the Bible says about pride, why Scripture calls it the root of so much sin, and the way of humility.",
     "promises-of-god.html": "The promises of God in Scripture: His presence, provision, forgiveness, strength and hope, kept across every generation.",
     "prophecy-and-fulfillment.html": "Old Testament prophecies fulfilled in Jesus: His birth, ministry, death and resurrection foretold centuries before.",
+    "shame-and-guilt.html": "What the Bible says about shame and guilt: true guilt versus condemning shame, conviction versus condemnation, and how the cross of Christ covers both.",
     "spiritual-disciplines.html": "The spiritual disciplines: prayer, Bible reading, fasting, worship, solitude, service and more, and how they help believers grow.",
     "suffering.html": "What the Bible says about suffering, why God allows it, and how Scripture sustains faith and hope through it.",
     "temptation.html": "What the Bible says about temptation, how Jesus resisted it, and the way of escape God provides.",

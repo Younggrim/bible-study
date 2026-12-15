@@ -33,6 +33,7 @@ E = {
     "loneliness": '<path d="M40 9A23 23 0 1 0 55 41A19 19 0 0 1 40 9Z"/><path d="M46 12V20"/><path d="M42 16H50"/><path d="M54 26V32"/><path d="M51 29H57"/>',
     "lust-and-sexual-sin": '<path d="M32 8C39 16 39 28 32 38C25 28 25 16 32 8Z"/><path d="M32 38C23 36 15 29 13 19C23 19 30 26 32 38Z"/><path d="M32 38C41 36 49 29 51 19C41 19 34 26 32 38Z"/><path d="M32 38V57"/><path d="M32 52C26 52 22 49 20 44"/>',
     "pride": '<circle cx="32" cy="23" r="17"/><circle cx="32" cy="23" r="12.5"/><path d="M32 40V50"/><path d="M26 50H38V57H26Z"/><path d="M24 19A9 9 0 0 1 30 14"/>',
+    "shame-and-guilt": '<path d="M22 10L32 15L42 10L54 20L47 27L44 24V56H20V24L17 27L10 20Z"/><path d="M32 29V47"/><path d="M25.5 35H38.5"/>',
     "suffering": '<path d="M32 6C34 17 47 22 47 37C47 47 40 56 32 56C24 56 17 47 17 37C17 29 23 25 25 17C28 21 30 20 32 6Z"/><path d="M32 56C26 56 24 50 27 45C29 42 32 39 32 36C34 40 39 42 39 48C39 52 36 56 32 56Z"/>',
     "temptation": '<path d="M32 22C26 16 14 20 14 34C14 46 22 56 28 56C30 56 31 55 32 55C33 55 34 56 36 56C42 56 50 46 50 34C50 20 38 16 32 22Z"/><path d="M32 22C32 16 34 12 38 9"/><path d="M38 9C42 7 47 9 48 14C43 16 40 14 38 9Z"/>',
     "unforgiveness-and-bitterness": '<circle cx="21" cy="21" r="10"/><circle cx="21" cy="21" r="3"/><path d="M28 28L54 54"/><path d="M43 43L49 37"/><path d="M49 49L54 44"/>',
