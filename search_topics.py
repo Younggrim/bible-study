@@ -280,6 +280,7 @@ Story | Paul's Shipwreck | storm at sea, Malta, snake bite | Acts 27:1-28:10 |
 
 Teaching | The Romans Road | all have sinned, the wages of sin is death, how to be saved | Romans 3:23; Romans 6:23; Romans 5:8; Romans 10:9-10 | the-gospel.html
 Teaching | Justified by Faith | no one is righteous, righteousness of God through faith | Romans 3:21-26; Romans 5:1-11 | the-gospel.html
+Teaching | No Condemnation in Christ | there is therefore now no condemnation, shame and guilt | Romans 8:1-4 | shame-and-guilt.html
 Teaching | Nothing Can Separate Us from God's Love | more than conquerors, if God is for us | Romans 8:31-39 |
 Teaching | All Things Work Together for Good | Romans 8:28 | Romans 8:28-30 | promises-of-god.html
 Teaching | A Living Sacrifice | renew your mind, be transformed, do not be conformed | Romans 12:1-2 |
