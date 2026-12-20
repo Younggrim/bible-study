@@ -2,7 +2,7 @@
 // Runs handler.ts against a fake fetch: no keys and no network needed.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { handle, parsePage, esvName, rankFilesets } from "./handler.ts";
+import { handle, parsePage, esvName, esvQuery, rankFilesets } from "./handler.ts";
 
 const ORIGIN = "https://bible.macdwellings.com";
 const env = (vars) => ({ get: (k) => vars[k] });
@@ -22,8 +22,8 @@ function fakeFetch(routes) {
 const ok = (data) => () => new Response(JSON.stringify(data), { status: 200, headers: { "Content-Type": "application/json" } });
 
 test("pages and ESV names", () => {
-  assert.deepEqual(parsePage("john3"), { slug: "john", usfm: "JHN", chapter: 3, ot: false });
-  assert.deepEqual(parsePage("1samuel2"), { slug: "1samuel", usfm: "1SA", chapter: 2, ot: true });
+  assert.deepEqual(parsePage("john3"), { slug: "john", usfm: "JHN", chapter: 3, ot: false, chapters: 21 });
+  assert.deepEqual(parsePage("1samuel2"), { slug: "1samuel", usfm: "1SA", chapter: 2, ot: true, chapters: 31 });
   assert.equal(parsePage("john22"), null);
   assert.equal(parsePage("../etc"), null);
   assert.equal(esvName("songofsolomon"), "Song of Solomon");
@@ -126,4 +126,15 @@ test("rankFilesets ordering", () => {
     { id: "B1DA", type: "audio", size: "C" },
   ], false).map((f) => f.id);
   assert.deepEqual(ids, ["B1DA", "A1DA", "A2DA"]);
+});
+
+test("ESV: one-chapter books are asked for whole, not as verse 1", async () => {
+  assert.equal(esvQuery("john", 3, 21), "John 3");
+  for (const [slug, name] of [["obadiah", "Obadiah"], ["philemon", "Philemon"], ["2john", "2 John"], ["3john", "3 John"], ["jude", "Jude"]]) {
+    assert.equal(esvQuery(slug, 1, parsePage(slug + "1").chapters), name);
+  }
+  let asked = "";
+  const f = fakeFetch([["api.esv.org/v3/passage/audio", (u) => { asked = String(u); return new Response(null, { status: 302, headers: { Location: "https://audio.esv.org/x.mp3" } }); }]]);
+  await handle(req("t=ESV&page=2john1"), env({ ESV_API_TOKEN: "k" }), f);
+  assert.equal(new URL(asked).searchParams.get("q"), "2 John");
 });

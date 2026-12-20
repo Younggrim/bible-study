@@ -100,13 +100,13 @@ const ESV_CREDIT =
   "Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), " +
   "© 2001 by Crossway, a publishing ministry of Good News Publishers. ESV audio used by permission. All rights reserved.";
 
-export function parsePage(page: string | null): { slug: string; usfm: string; chapter: number; ot: boolean } | null {
+export function parsePage(page: string | null): { slug: string; usfm: string; chapter: number; ot: boolean; chapters: number } | null {
   const m = /^(\d?[a-z]+?)(\d{1,3})$/.exec(page || "");
   if (!m) return null;
   const i = BOOKS.findIndex((b) => b[0] === m[1]);
   const chapter = parseInt(m[2], 10);
   if (i < 0 || chapter < 1 || chapter > BOOKS[i][2]) return null;
-  return { slug: m[1], usfm: BOOKS[i][1], chapter, ot: i < OT_BOOKS };
+  return { slug: m[1], usfm: BOOKS[i][1], chapter, ot: i < OT_BOOKS, chapters: BOOKS[i][2] };
 }
 
 // "1samuel" -> "1 Samuel", "songofsolomon" -> "Song of Solomon"
@@ -159,10 +159,16 @@ function allowed(req: Request): boolean {
 
 /* ---------- ESV ---------- */
 
-async function esv(env: Env, f: Fetch, slug: string, chapter: number) {
+// The ESV API reads "2 John 1" as verse 1 of a one-chapter book (Obadiah,
+// Philemon, 2 John, 3 John, Jude), so those are asked for by book name alone.
+export function esvQuery(slug: string, chapter: number, chapters: number): string {
+  return chapters === 1 ? esvName(slug) : `${esvName(slug)} ${chapter}`;
+}
+
+async function esv(env: Env, f: Fetch, slug: string, chapter: number, chapters: number) {
   const token = env.get("ESV_API_TOKEN");
   if (!token) return { source: "none", reason: "esv-not-configured" };
-  const q = `${esvName(slug)} ${chapter}`;
+  const q = esvQuery(slug, chapter, chapters);
   const url = `https://api.esv.org/v3/passage/audio/?q=${encodeURIComponent(q)}`;
   // The endpoint answers with a redirect to the MP3. Read the redirect target
   // rather than following it, so the browser streams the MP3 itself and this
@@ -294,7 +300,7 @@ export async function handle(req: Request, env: Env, f: Fetch = fetch): Promise<
 
   try {
     const out = trans === "ESV"
-      ? await esv(env, f, where.slug, where.chapter)
+      ? await esv(env, f, where.slug, where.chapter, where.chapters)
       : await fcbh(env, f, trans, where.usfm, where.chapter, where.ot);
     return json(req, out, 200, maxAge(out));
   } catch (e) {

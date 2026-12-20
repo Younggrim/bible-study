@@ -335,7 +335,7 @@
         if (found[key]) return Promise.resolve(found[key]);
         var ctrl = 'AbortController' in window ? new AbortController() : null;
         var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 8000);
-        return fetch(FUNCTION_URL + '?t=' + encodeURIComponent(code) + '&page=' + encodeURIComponent(pg), ctrl ? { signal: ctrl.signal } : {})
+        return fetch(FUNCTION_URL + '?t=' + encodeURIComponent(code) + '&page=' + encodeURIComponent(pg) + '&v=2', ctrl ? { signal: ctrl.signal } : {})
             .then(function (r) { return r.ok ? r.json() : { source: 'none' }; })
             .catch(function () { return { source: 'none', transient: true }; })
             .then(function (answer) {
