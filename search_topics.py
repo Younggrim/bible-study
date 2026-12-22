@@ -121,10 +121,10 @@ Story | The Day of Atonement | scapegoat, Yom Kippur | Leviticus 16:1-34 | types
 Story | The Priestly Blessing | the Lord bless you and keep you | Numbers 6:22-27 | tabernacle-and-temple.html#the-priesthood
 Story | The Twelve Spies | Joshua and Caleb, giants in the land, forty years in the wilderness | Numbers 13:1-14:45 | exodus-and-wilderness.html#spies-and-unbelief
 Story | The Bronze Serpent | snake on a pole, fiery serpents | Numbers 21:4-9 | types-of-christ.html#bronze-serpent
-Story | Balaam's Donkey | talking donkey | Numbers 22:21-35 |
+Story | Balaam's Donkey | talking donkey | Numbers 22:21-35 | exodus-and-wilderness.html#balaam
 Story | The Shema | hear O Israel, love the Lord your God with all your heart | Deuteronomy 6:4-9 | exodus-and-wilderness.html#edge-of-the-land
 Story | Rahab and the Spies | scarlet cord | Joshua 2:1-24 | women-of-the-bible.html#rahab
-Story | Crossing the Jordan | memorial stones, twelve stones | Joshua 3:1-4:24 |
+Story | Crossing the Jordan | memorial stones, twelve stones | Joshua 3:1-4:24 | joshua-and-the-promised-land.html#crossing-the-jordan
 Story | The Walls of Jericho | Joshua fought the battle of Jericho, walls fall down | Joshua 6:1-27 | men-of-the-bible.html#joshua
 Story | The Sun Stands Still | Joshua's long day | Joshua 10:1-15 | men-of-the-bible.html#joshua
 Story | Choose This Day Whom You Will Serve | as for me and my house | Joshua 24:14-15 | men-of-the-bible.html#joshua
@@ -135,16 +135,16 @@ Story | Samson and Delilah | Samson's hair, Samson's strength | Judges 16:1-31 |
 Story | Ruth and Naomi | where you go I will go, your people will be my people | Ruth 1:1-22 | women-of-the-bible.html#ruth
 Story | Ruth and Boaz | kinsman redeemer, gleaning in the fields | Ruth 2:1-4:22 | women-of-the-bible.html#ruth
 Story | Hannah's Prayer for a Son | birth of Samuel | 1 Samuel 1:1-2:11 | prayers-in-the-bible.html#hannah
-Story | God Calls Samuel | speak Lord for your servant is listening | 1 Samuel 3:1-21 |
+Story | God Calls Samuel | speak Lord for your servant is listening | 1 Samuel 3:1-21 | samuel-saul-and-david.html#god-calls-samuel
 Story | Israel Asks for a King | give us a king | 1 Samuel 8:1-22 | kings-of-israel.html#saul
 Story | Samuel Anoints David | man looks on the outward appearance, the Lord looks on the heart | 1 Samuel 16:1-13 | men-of-the-bible.html#david
 Story | David and Goliath | giant, sling and stone, Philistine | 1 Samuel 17:1-58 | men-of-the-bible.html#david
 Story | David and Jonathan | covenant friendship | 1 Samuel 18:1-4; 1 Samuel 20:1-42 | friendship-and-community.html
-Story | David Spares Saul | cave at En Gedi, the Lord's anointed | 1 Samuel 24:1-22; 1 Samuel 26:1-25 |
-Story | Saul and the Medium of Endor | witch of Endor | 1 Samuel 28:3-25 |
+Story | David Spares Saul | cave at En Gedi, the Lord's anointed | 1 Samuel 24:1-22; 1 Samuel 26:1-25 | samuel-saul-and-david.html#david-spares-saul
+Story | Saul and the Medium of Endor | witch of Endor | 1 Samuel 28:3-25 | samuel-saul-and-david.html#medium-of-endor
 Story | David Dances before the Ark | ark brought to Jerusalem, Uzzah | 2 Samuel 6:1-23 | worship.html#tabernacle-and-temple
 Story | God's Covenant with David | Davidic covenant, your throne established forever | 2 Samuel 7:1-29 | covenants.html#davidic-covenant
-Story | David and Mephibosheth | kindness to Jonathan's son, the king's table | 2 Samuel 9:1-13 |
+Story | David and Mephibosheth | kindness to Jonathan's son, the king's table | 2 Samuel 9:1-13 | samuel-saul-and-david.html#mephibosheth
 Story | David and Bathsheba | Uriah the Hittite, David's sin | 2 Samuel 11:1-27 | kings-of-israel.html#david
 Story | Nathan Confronts David | you are the man, the poor man's lamb | 2 Samuel 12:1-25 | prayers-in-the-bible.html#david-repentance
 Story | David's Prayer of Repentance | create in me a clean heart, Psalm 51 | Psalms 51:1-19 | prayers-in-the-bible.html#david-repentance
@@ -172,7 +172,7 @@ Story | The Fall of Jerusalem | exile to Babylon, Nebuchadnezzar destroys the te
 Story | The Prayer of Jabez | enlarge my territory | 1 Chronicles 4:9-10 | prayers-in-the-bible.html#jabez
 Story | If My People Who Are Called by My Name | humble themselves and pray | 2 Chronicles 7:14 | prayers-in-the-bible.html#daniel
 Story | Rebuilding the Temple | return from exile, Zerubbabel | Ezra 3:1-13 | tabernacle-and-temple.html#second-temple
-Story | Nehemiah Rebuilds the Wall | walls of Jerusalem | Nehemiah 2:1-6:16 |
+Story | Nehemiah Rebuilds the Wall | walls of Jerusalem | Nehemiah 2:1-6:16 | return-from-exile.html#nehemiah-rebuilds-the-wall
 Story | Ezra Reads the Law | the joy of the Lord is your strength | Nehemiah 8:1-18 | gratitude-and-joy.html
 Story | For Such a Time as This | Esther and Mordecai | Esther 4:1-17 | women-of-the-bible.html#esther
 Story | Esther Goes before the King | if I perish I perish | Esther 5:1-14 | women-of-the-bible.html#esther
@@ -182,7 +182,7 @@ Teaching | The Feasts of Israel | appointed feasts, Jewish festivals, holy days,
 Story | The Feast of Booths | Feast of Tabernacles, Sukkot, living water | Leviticus 23:33-43; John 7:37-39 | feasts-of-israel.html#booths
 Story | The Feast of Dedication | Hanukkah, Festival of Lights | John 10:22-39 | feasts-of-israel.html#hanukkah
 Story | Job's Suffering | Satan tests Job, the Lord gave and the Lord has taken away | Job 1:1-2:13 | suffering.html
-Story | God Answers Job from the Whirlwind | where were you when I laid the foundations | Job 38:1-42:17 |
+Story | God Answers Job from the Whirlwind | where were you when I laid the foundations | Job 38:1-42:17 | the-wisdom-books.html#god-answers-job
 Story | Isaiah's Call | here am I send me, holy holy holy, coal on his lips | Isaiah 6:1-13 | the-prophets.html#isaiah
 Story | Jeremiah's Call | before I formed you in the womb | Jeremiah 1:1-19 | the-prophets.html#jeremiah
 Story | The Potter and the Clay | potter's house | Jeremiah 18:1-12 | the-prophets.html#jeremiah
@@ -271,21 +271,21 @@ Story | Jesus Restores Peter | do you love me, feed my sheep, breakfast on the b
 Story | The Great Commission | go and make disciples of all nations | Matthew 28:16-20; Mark 16:15 | the-church.html#great-commission
 Story | The Ascension | Jesus taken up into heaven | Acts 1:6-11; Luke 24:50-53 | life-of-jesus.html#ascension
 Story | Pentecost | Holy Spirit comes, tongues of fire, Peter's sermon, 3,000 saved | Acts 2:1-47 | gifts-of-the-holy-spirit.html
-Story | Peter and John Heal the Lame Man | silver and gold have I none, Beautiful Gate | Acts 3:1-26 |
-Story | Ananias and Sapphira | lying to the Holy Spirit | Acts 5:1-11 | the-holy-spirit.html#overview
+Story | Peter and John Heal the Lame Man | silver and gold have I none, Beautiful Gate | Acts 3:1-26 | the-book-of-acts.html#lame-man-healed
+Story | Ananias and Sapphira | lying to the Holy Spirit | Acts 5:1-11 | the-book-of-acts.html#ananias-and-sapphira
 Story | The Stoning of Stephen | first martyr | Acts 6:8-7:60 | prayers-in-the-bible.html#stephen
 Story | Philip and the Ethiopian | Ethiopian eunuch | Acts 8:26-40 | leaders-of-the-early-church.html#philip-the-evangelist
 Story | Lydia's Conversion | Lydia, seller of purple, first convert in Europe, the Macedonian call | Acts 16:11-15 | leaders-of-the-early-church.html#lydia
 Story | Priscilla and Aquila Teach Apollos | tentmakers, Apollos, the way of God more accurately | Acts 18:24-28 | leaders-of-the-early-church.html#apollos
 Story | Paul and Barnabas Part Ways | John Mark, sharp disagreement, Barnabas and Mark | Acts 15:36-41 | leaders-of-the-early-church.html#john-mark
 Story | The Conversion of Saul | road to Damascus, Paul's conversion, scales fell from his eyes | Acts 9:1-19 | men-of-the-bible.html#paul
-Story | Peter's Vision and Cornelius | sheet from heaven, unclean animals, gospel to the Gentiles | Acts 10:1-48 | the-12-apostles.html#simon-peter
+Story | Peter's Vision and Cornelius | sheet from heaven, unclean animals, gospel to the Gentiles | Acts 10:1-48 | the-book-of-acts.html#peter-and-cornelius
 Story | Peter Freed from Prison | angel frees Peter, Rhoda | Acts 12:1-19 | angels-and-demons.html#guardian-angels
 Story | Paul's First Missionary Journey | Paul and Barnabas | Acts 13:1-14:28 | leaders-of-the-early-church.html#barnabas
 Story | The Jerusalem Council | circumcision debate | Acts 15:1-35 | leaders-of-the-early-church.html#james-brother-of-jesus
 Story | Paul and Silas in Prison | Philippian jailer, singing in prison, earthquake, what must I do to be saved | Acts 16:16-40 | leaders-of-the-early-church.html#silas
 Story | Paul at Athens | Mars Hill, to an unknown god, Areopagus | Acts 17:16-34 | sharing-your-faith.html
-Story | Paul's Shipwreck | storm at sea, Malta, snake bite | Acts 27:1-28:10 | men-of-the-bible.html#paul
+Story | Paul's Shipwreck | storm at sea, Malta, snake bite | Acts 27:1-28:10 | the-book-of-acts.html#pauls-shipwreck
 
 Teaching | The Romans Road | all have sinned, the wages of sin is death, how to be saved | Romans 3:23; Romans 6:23; Romans 5:8; Romans 10:9-10 | the-gospel.html
 Teaching | Justified by Faith | no one is righteous, righteousness of God through faith | Romans 3:21-26; Romans 5:1-11 | the-gospel.html
@@ -308,7 +308,7 @@ Teaching | I Can Do All Things through Christ | contentment, secret of being con
 Teaching | The Coming of the Lord | rapture, caught up in the clouds, dead in Christ will rise | 1 Thessalonians 4:13-18 | heaven-and-the-last-things.html#christs-return
 Teaching | All Scripture Is God-Breathed | inspiration of Scripture | 2 Timothy 3:14-17 | spiritual-disciplines.html
 Teaching | The Hall of Faith | faith chapter, faith is the assurance of things hoped for | Hebrews 11:1-40 | words-of-salvation.html#faith
-Teaching | Run the Race | cloud of witnesses, looking to Jesus | Hebrews 12:1-3 |
+Teaching | Run the Race | cloud of witnesses, looking to Jesus | Hebrews 12:1-3 | aging-and-finishing-well.html#finishing-the-race
 Teaching | Count It All Joy | trials, testing of your faith | James 1:2-18 | suffering.html
 Teaching | Faith without Works Is Dead | faith and works | James 2:14-26 | words-of-salvation.html#faith
 Teaching | Taming the Tongue | the tongue is a fire | James 3:1-12 | anger.html
@@ -320,7 +320,7 @@ Teaching | Psalm 91 | shelter of the Most High, under his wings | Psalms 91:1-16
 Teaching | Psalm 139 | fearfully and wonderfully made, you knit me together | Psalms 139:1-24 | identity-and-self-worth.html
 Teaching | Trust in the Lord with All Your Heart | lean not on your own understanding | Proverbs 3:5-6 | knowing-gods-will.html
 Teaching | The Wife of Noble Character | Proverbs 31 woman, virtuous woman | Proverbs 31:10-31 | marriage-and-family.html
-Teaching | A Time for Everything | a time to be born and a time to die | Ecclesiastes 3:1-8 |
+Teaching | A Time for Everything | a time to be born and a time to die | Ecclesiastes 3:1-8 | the-wisdom-books.html#a-time-for-everything
 Teaching | Unto Us a Child Is Born | Wonderful Counselor, Prince of Peace | Isaiah 9:6-7 | prophecy-and-fulfillment.html
 Teaching | Immanuel | virgin shall conceive | Isaiah 7:14 | prophecy-and-fulfillment.html#virgin-birth
 Teaching | They Shall Mount Up with Wings like Eagles | those who wait on the Lord | Isaiah 40:28-31 | waiting-and-uncertainty.html
@@ -332,10 +332,10 @@ Teaching | His Mercies Are New Every Morning | great is your faithfulness | Lame
 Teaching | Do Justice, Love Mercy, Walk Humbly | what does the Lord require | Micah 6:8 | the-prophets.html#micah
 Teaching | Born in Bethlehem | ruler from Bethlehem | Micah 5:2 | prophecy-and-fulfillment.html#bethlehem
 Teaching | Bring the Whole Tithe | storehouse, test me in this | Malachi 3:8-12 | greed-and-materialism.html
-Teaching | The Letters to the Seven Churches | Ephesus, Laodicea, lukewarm, first love | Revelation 2:1-3:22 |
+Teaching | The Letters to the Seven Churches | Ephesus, Laodicea, lukewarm, first love | Revelation 2:1-3:22 | the-book-of-revelation.html#seven-churches
 Teaching | The Throne Room of Heaven | holy holy holy, the Lamb who was slain, worthy is the Lamb | Revelation 4:1-5:14 | worship.html#heavens-worship
-Teaching | The Four Horsemen | seven seals | Revelation 6:1-17 |
-Teaching | The Mark of the Beast | 666, the beast from the sea | Revelation 13:1-18 |
+Teaching | The Four Horsemen | seven seals | Revelation 6:1-17 | the-book-of-revelation.html#four-horsemen
+Teaching | The Mark of the Beast | 666, the beast from the sea | Revelation 13:1-18 | the-book-of-revelation.html#mark-of-the-beast
 Teaching | The Millennium | thousand years, Satan bound | Revelation 20:1-10 | heaven-and-the-last-things.html#the-millennium
 Teaching | The Great White Throne | final judgment, book of life | Revelation 20:11-15 | heaven-and-the-last-things.html#judgment
 Teaching | The New Heaven and New Earth | no more tears, new Jerusalem, streets of gold | Revelation 21:1-22:5 | heaven-and-the-last-things.html#new-heavens-and-new-earth
