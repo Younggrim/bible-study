@@ -41,7 +41,7 @@ Parable | The Two Sons | two sons in the vineyard | Matthew 21:28-32 |
 Parable | The Wicked Tenants | wicked vinedressers, tenants in the vineyard | Matthew 21:33-46; Mark 12:1-12; Luke 20:9-19 |
 Parable | The Persistent Widow | unjust judge, pray and not lose heart | Luke 18:1-8 |
 Parable | The Friend at Midnight | persistent friend, bread at midnight | Luke 11:5-8 |
-Parable | The Rich Man and Lazarus | Lazarus and the rich man, Abraham's bosom | Luke 16:19-31 |
+Parable | The Rich Man and Lazarus | Lazarus and the rich man, Abraham's bosom | Luke 16:19-31 | heaven-and-the-last-things.html#death-and-the-intermediate-state
 Parable | The Shrewd Manager | unjust steward, dishonest manager | Luke 16:1-13 |
 Parable | The Barren Fig Tree | fig tree with no fruit | Luke 13:6-9 |
 Parable | The Growing Seed | seed growing secretly | Mark 4:26-29 |
@@ -177,7 +177,10 @@ Story | Ezra Reads the Law | the joy of the Lord is your strength | Nehemiah 8:1
 Story | For Such a Time as This | Esther and Mordecai | Esther 4:1-17 | women-of-the-bible.html#esther
 Story | Esther Goes before the King | if I perish I perish | Esther 5:1-14 |
 Story | Haman's Downfall | Haman hanged on his own gallows | Esther 7:1-10 |
-Story | Purim | | Esther 9:1-32 |
+Story | Purim | | Esther 9:1-32 | feasts-of-israel.html#purim
+Teaching | The Feasts of Israel | appointed feasts, Jewish festivals, holy days, Leviticus 23 | Leviticus 23:1-44 | feasts-of-israel.html#overview
+Story | The Feast of Booths | Feast of Tabernacles, Sukkot, living water | Leviticus 23:33-43; John 7:37-39 | feasts-of-israel.html#booths
+Story | The Feast of Dedication | Hanukkah, Festival of Lights | John 10:22-39 | feasts-of-israel.html#hanukkah
 Story | Job's Suffering | Satan tests Job, the Lord gave and the Lord has taken away | Job 1:1-2:13 | suffering.html
 Story | God Answers Job from the Whirlwind | where were you when I laid the foundations | Job 38:1-42:17 |
 Story | Isaiah's Call | here am I send me, holy holy holy, coal on his lips | Isaiah 6:1-13 | the-prophets.html#isaiah
@@ -227,9 +230,12 @@ Story | The Golden Rule | do unto others | Matthew 7:12; Luke 6:31 |
 Story | The Narrow Gate | narrow road, wide gate | Matthew 7:13-14 |
 Story | The Calling of Matthew | Levi the tax collector, I came to call sinners | Matthew 9:9-13; Mark 2:13-17; Luke 5:27-32 | the-12-apostles.html#matthew
 Story | Jesus Sends Out the Twelve | the harvest is plentiful, sheep among wolves | Matthew 10:1-42; Matthew 9:35-38 |
-Story | Come to Me, All Who Are Weary | my yoke is easy, rest for your souls | Matthew 11:28-30 |
+Story | Come to Me, All Who Are Weary | my yoke is easy, rest for your souls | Matthew 11:28-30 | work-rest-and-burnout.html
 Story | The Sinful Woman Anoints Jesus | woman with the alabaster jar at Simon's house | Luke 7:36-50 |
-Story | Mary and Martha | Martha distracted, the one thing needed | Luke 10:38-42 |
+Story | Mary and Martha | Martha distracted, the one thing needed | Luke 10:38-42 | work-rest-and-burnout.html
+Teaching | Sabbath Rest | rest from work, the Sabbath was made for man, burnout, weary | Exodus 20:8-11; Mark 2:27; Hebrews 4:9-10 | work-rest-and-burnout.html
+Teaching | The Fear of Man Lays a Snare | people-pleasing, approval of man, whoever trusts in the LORD is safe | Proverbs 29:25; Galatians 1:10 | fear-of-man.html
+Teaching | Envy and the Prosperity of the Wicked | envy, jealousy, comparison, my feet almost slipped | Psalm 73:1-28 | envy-and-comparison.html
 Story | Peter's Confession | you are the Christ, upon this rock, keys of the kingdom | Matthew 16:13-20; Mark 8:27-30 | the-12-apostles.html#simon-peter
 Story | Take Up Your Cross | deny yourself, lose your life to find it | Matthew 16:24-26; Luke 9:23-25; Mark 8:34-38 |
 Story | The Transfiguration | Moses and Elijah on the mountain, Jesus' face shone | Matthew 17:1-13; Mark 9:2-13; Luke 9:28-36 |
@@ -268,7 +274,10 @@ Story | Pentecost | Holy Spirit comes, tongues of fire, Peter's sermon, 3,000 sa
 Story | Peter and John Heal the Lame Man | silver and gold have I none, Beautiful Gate | Acts 3:1-26 |
 Story | Ananias and Sapphira | lying to the Holy Spirit | Acts 5:1-11 |
 Story | The Stoning of Stephen | first martyr | Acts 6:8-7:60 | prayers-in-the-bible.html#stephen
-Story | Philip and the Ethiopian | Ethiopian eunuch | Acts 8:26-40 |
+Story | Philip and the Ethiopian | Ethiopian eunuch | Acts 8:26-40 | leaders-of-the-early-church.html#philip-the-evangelist
+Story | Lydia's Conversion | Lydia, seller of purple, first convert in Europe, the Macedonian call | Acts 16:11-15 | leaders-of-the-early-church.html#lydia
+Story | Priscilla and Aquila Teach Apollos | tentmakers, Apollos, the way of God more accurately | Acts 18:24-28 | leaders-of-the-early-church.html#apollos
+Story | Paul and Barnabas Part Ways | John Mark, sharp disagreement, Barnabas and Mark | Acts 15:36-41 | leaders-of-the-early-church.html#john-mark
 Story | The Conversion of Saul | road to Damascus, Paul's conversion, scales fell from his eyes | Acts 9:1-19 | men-of-the-bible.html#paul
 Story | Peter's Vision and Cornelius | sheet from heaven, unclean animals, gospel to the Gentiles | Acts 10:1-48 |
 Story | Peter Freed from Prison | angel frees Peter, Rhoda | Acts 12:1-19 |
@@ -286,7 +295,7 @@ Teaching | All Things Work Together for Good | Romans 8:28 | Romans 8:28-30 | pr
 Teaching | A Living Sacrifice | renew your mind, be transformed, do not be conformed | Romans 12:1-2 |
 Teaching | The Love Chapter | love is patient love is kind, faith hope and love | 1 Corinthians 13:1-13 |
 Teaching | The Body of Christ | many members one body, spiritual gifts | 1 Corinthians 12:1-31 | gifts-of-the-holy-spirit.html
-Teaching | The Resurrection Chapter | O death where is your sting | 1 Corinthians 15:1-58 |
+Teaching | The Resurrection Chapter | O death where is your sting | 1 Corinthians 15:1-58 | heaven-and-the-last-things.html#resurrection-of-the-body
 Teaching | A New Creation | the old has gone the new has come | 2 Corinthians 5:17-21 | identity-and-self-worth.html
 Teaching | Paul's Thorn in the Flesh | my grace is sufficient, power made perfect in weakness | 2 Corinthians 12:7-10 | suffering.html
 Teaching | The Fruit of the Spirit | love joy peace patience | Galatians 5:16-26 | fruits-of-the-spirit.html
@@ -295,8 +304,8 @@ Teaching | Husbands and Wives | wives submit, husbands love your wives as Christ
 Teaching | The Armor of God | belt of truth, breastplate of righteousness, shield of faith, sword of the Spirit | Ephesians 6:10-20 | armor-of-god.html
 Teaching | The Humility of Christ | Christ emptied himself, every knee will bow | Philippians 2:1-11 | pride.html
 Teaching | Do Not Be Anxious about Anything | peace that passes understanding | Philippians 4:4-9 | anxiety-and-fear.html
-Teaching | I Can Do All Things through Christ | contentment, secret of being content | Philippians 4:10-13 |
-Teaching | The Coming of the Lord | rapture, caught up in the clouds, dead in Christ will rise | 1 Thessalonians 4:13-18 |
+Teaching | I Can Do All Things through Christ | contentment, secret of being content | Philippians 4:10-13 | envy-and-comparison.html
+Teaching | The Coming of the Lord | rapture, caught up in the clouds, dead in Christ will rise | 1 Thessalonians 4:13-18 | heaven-and-the-last-things.html#christs-return
 Teaching | All Scripture Is God-Breathed | inspiration of Scripture | 2 Timothy 3:14-17 | spiritual-disciplines.html
 Teaching | The Hall of Faith | faith chapter, faith is the assurance of things hoped for | Hebrews 11:1-40 |
 Teaching | Run the Race | cloud of witnesses, looking to Jesus | Hebrews 12:1-3 |
@@ -327,7 +336,7 @@ Teaching | The Letters to the Seven Churches | Ephesus, Laodicea, lukewarm, firs
 Teaching | The Throne Room of Heaven | holy holy holy, the Lamb who was slain, worthy is the Lamb | Revelation 4:1-5:14 |
 Teaching | The Four Horsemen | seven seals | Revelation 6:1-17 |
 Teaching | The Mark of the Beast | 666, the beast from the sea | Revelation 13:1-18 |
-Teaching | The Millennium | thousand years, Satan bound | Revelation 20:1-10 |
-Teaching | The Great White Throne | final judgment, book of life | Revelation 20:11-15 |
-Teaching | The New Heaven and New Earth | no more tears, new Jerusalem, streets of gold | Revelation 21:1-22:5 |
+Teaching | The Millennium | thousand years, Satan bound | Revelation 20:1-10 | heaven-and-the-last-things.html#the-millennium
+Teaching | The Great White Throne | final judgment, book of life | Revelation 20:11-15 | heaven-and-the-last-things.html#judgment
+Teaching | The New Heaven and New Earth | no more tears, new Jerusalem, streets of gold | Revelation 21:1-22:5 | heaven-and-the-last-things.html#new-heavens-and-new-earth
 """
