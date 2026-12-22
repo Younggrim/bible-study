@@ -98,6 +98,12 @@ E = {
     "women-of-the-bible": '<circle cx="32" cy="15" r="8"/><path d="M24 17C21 24 21 31 25 35"/><path d="M40 17C43 24 43 31 39 35"/><path d="M32 25L22 35L10 57H54L42 35Z"/>',
     "words-of-salvation": '<path d="M32 6V34"/><path d="M22 15H42"/><rect x="6" y="40" width="22" height="12" rx="6"/><rect x="36" y="40" width="22" height="12" rx="6"/><path d="M31 38L28 34"/><path d="M33 38L36 34"/>',
     "worship": '<path d="M20 12C13 24 15 40 24 50H40C49 40 51 24 44 12"/><path d="M20 16H44"/><path d="M28 16V50"/><path d="M32 16V50"/><path d="M36 16V50"/><path d="M22 56H42"/><path d="M32 50V56"/>',
+    "the-book-of-revelation": '<path d="M14 46L10 26L22 35L32 20L42 35L54 26L50 46Z"/><path d="M14 54H50"/><circle cx="8" cy="15" r="1.6"/><circle cx="16" cy="10" r="1.6"/><circle cx="24" cy="7" r="1.6"/><circle cx="32" cy="6" r="1.6"/><circle cx="40" cy="7" r="1.6"/><circle cx="48" cy="10" r="1.6"/><circle cx="56" cy="15" r="1.6"/>',
+    "samuel-saul-and-david": '<path d="M14 40L18 20L26 30L32 16L38 30L46 20L50 40Z"/><path d="M14 46H50"/><path d="M8 56H56"/><circle cx="32" cy="9" r="3"/>',
+    "the-wisdom-books": '<path d="M8 42H46C46 49 38 54 27 54S8 49 8 42Z"/><path d="M46 42L56 36"/><path d="M8 44C3 43 3 36 9 37"/><path d="M57 32C53 28 55 23 58 18C61 23 62 28 57 32Z"/><path d="M27 42V36"/><path d="M14 30L18 34"/><path d="M40 30L36 34"/><path d="M27 26V31"/>',
+    "joshua-and-the-promised-land": '<path d="M4 48C11 43 17 53 24 48S37 43 44 48 53 53 60 48"/><path d="M4 57C11 52 17 62 24 57S37 52 44 57 53 62 60 57"/><circle cx="22" cy="34" r="7"/><circle cx="38" cy="34" r="7"/><circle cx="30" cy="20" r="7"/><circle cx="52" cy="14" r="4"/><path d="M52 4V6"/><path d="M60 14H62"/><path d="M44 14H42"/>',
+    "return-from-exile": '<path d="M8 56H56"/><path d="M12 56V30H52V56"/><path d="M12 30V24H20V30"/><path d="M28 30V24H36V30"/><path d="M44 30V24H52V30"/><path d="M26 56V46A6 6 0 0 1 38 46V56"/><path d="M32 6V18"/><path d="M26 12L32 6L38 12"/>',
+    "the-book-of-acts": '<path d="M10 42H54L47 54H17Z"/><path d="M32 8V42"/><path d="M32 12L50 36H32"/><path d="M32 16L18 36H32"/><path d="M6 60C10 57 14 57 18 60C22 63 26 63 30 60C34 57 38 57 42 60C46 63 50 63 54 60"/>',
 }
 
 # Banner emblems for the home page and its three section heroes (same marks
