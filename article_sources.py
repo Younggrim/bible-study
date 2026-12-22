@@ -340,8 +340,6 @@ DROP_ARTICLE_URLS = {
         "product announcement",
     "https://www.crossway.org/articles/worshipping-in-the-already-and-not-yet/":
         "worship-book excerpt; Romans 8 is quoted but is not its subject",
-    "https://www.crossway.org/articles/what-is-the-communion-of-saints/":
-        "no page for it to sit on (revisit if a church page is added)",
     "https://www.crossway.org/articles/the-march-of-redemptive-history-to-christmas/":
         "Advent devotional excerpt with no passage",
     "https://www.crossway.org/articles/the-importance-of-history-for-the-christian-doesnt-end-at-the-resurrection/":
@@ -356,6 +354,18 @@ DROP_ARTICLE_URLS = {
         "product promotion",
     "https://www.crossway.org/articles/making-an-esv-bible-a-behind-the-scenes-interview-about-bible-design-and-production/":
         "Bible production interview, not teaching",
+    "https://www.crossway.org/articles/a-poem-for-those-in-need-of-forgiveness/":
+        "excerpt from a poetry devotional, no passage",
+    "https://www.crossway.org/articles/its-easier-than-you-think-to-read-the-new-testament-and-fail-to-see-jesus/":
+        "general reading advice, no passage",
+    "https://www.crossway.org/articles/the-pursuit-of-happiness-that-will-last/":
+        "no passage, and no page for it to sit on",
+    "https://www.crossway.org/articles/read-the-christmas-story-from-the-concise-bible-commentary/":
+        "excerpt promoting the commentary",
+    "https://www.crossway.org/articles/listen-to-christ-the-king-an-album-from-the-symphony-of-scripture/":
+        "product promotion",
+    "https://www.crossway.org/articles/watch-four-new-christmas-videos-from-the-biggest-story/":
+        "product promotion",
 }
 
 LINK = ('<a href="{url}" target="_blank" rel="noopener" '
@@ -653,6 +663,11 @@ CHAPTER_ARTICLES = {
         ("GotQuestions.org", GQ + "Proverbs-31-virtuous-woman.html",
          "What the closing poem is and is not asking of a reader."),
     ],
+    ("isaiah", 7): [
+        ("Crossway", CW + "is-the-virgin-birth-actually-fulfilling-scripture/",
+         "Whether the sign of Isaiah 7:14 really points to Mary, read "
+         "alongside chapters 8 and 9."),
+    ],
     ("isaiah", 40): [
         ("BibleProject", BP + "what-does-isaiah-4031-wings-eagles-verse-mean/",
          "The promise about waiting and renewed strength, read in the context "
@@ -817,6 +832,8 @@ CHAPTER_ARTICLES = {
         ("BibleProject", BP + "john-1/",
          "How this prologue reaches back past Genesis 1, and why the Word is "
          "the term John chooses."),
+        ("Crossway", CW + "when-god-became-seeable-knowable-touchable/",
+         "What it means that the Word became flesh and was seen."),
     ],
     ("john", 2): [
         ("Crossway", CW + "only-servants-see-the-miracle/",
@@ -1168,6 +1185,9 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "how-do-you-deal-with-the-grief-sin-produces/",
          "Grief over one's own sin specifically, distinct from grief over "
          "loss."),
+        ("Crossway", CW + "the-hope-christmas-brings-to-every-grieving-heart-god-with-us/",
+         "A widow's first Christmas, and Immanuel traced from Genesis "
+         "forward."),
     ],
     "identity-and-self-worth.html": [
         ("GotQuestions.org", GQ + "identity-in-Christ.html",
@@ -1411,6 +1431,11 @@ TOPIC_ARTICLES = {
          "traditional."),
         ("GotQuestions.org", GQ + "difference-disciple-apostle.html",
          "The difference between a disciple and an apostle."),
+    ],
+    "the-church.html": [
+        ("Crossway", CW + "what-is-the-communion-of-saints/",
+         "What the creed means by the communion of saints, and why it is "
+         "more than attendance."),
     ],
     "the-gospel.html": [
         ("GotQuestions.org", GQ + "what-is-the-gospel.html",
