@@ -118,6 +118,8 @@ PAGE_DESCRIPTIONS = {
     "plans.html": "Follow a Bible reading plan one day at a time: the Gospels, Psalms and Proverbs, the whole Bible in a year, and more. Your place is kept on every device.",
     "privacy.html": "What this Bible study site stores about you, where it is kept, who can see it, and how to delete it.",
     "types-of-christ.html": "Old Testament people, objects and events that foreshadow Jesus Christ — the Passover Lamb, Melchizedek, Joseph, the bronze serpent and more.",
+    "the-patriarchs.html": "The patriarchs of Genesis 12-50: Abraham's call and covenant, Lot and Sodom, Hagar, the binding of Isaac, Isaac and Rebekah, Jacob and Esau, Bethel and Peniel, Leah and Rachel, Judah and Tamar, Joseph, and how God's promise points to Christ.",
+    "life-of-jesus.html": "The life of Jesus in the Gospels: His genealogy and birth, childhood, baptism and temptation, the Galilean ministry, Peter's confession, the Transfiguration, Zacchaeus, the greatest commandment, the High Priestly Prayer and the Ascension.",
 }
 
 FENCE = re.compile(r"\n?[ \t]*<!-- seo -->.*?<!-- /seo -->", re.S)
