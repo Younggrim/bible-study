@@ -1,5 +1,11 @@
 # bible-study / bible-study-newriver — how it all fits together
 
+> **Dec 2026:** New River now carries bible-study's exact look (palette, fonts,
+> nav, name); it differs only in the video allow list and sermon overlay, its
+> black-and-white app icons and its domain. The palette and branding notes below
+> are history. Current counts: 73 study pages, 3,739 unique videos, 28 allowed
+> video sources upstream and 21 on New River, 9 article sources, 6 audio teachers.
+
 A one-page map. `WORKFLOW.md`, committed byte-identical in both repos, is the
 authoritative contract; this is the diagram version.
 
@@ -158,7 +164,14 @@ keeps church sermons off the main site.
 
 ## Weekly automation
 
-`.github/workflows/weekly-video-audit.yml`, identical in both repos, Mondays
+> **Out of date (corrected Dec 2026).** The GitHub Actions workflow drawn below no
+> longer exists. A weekly Claude routine on Tuesdays now runs
+> `check_new_videos.py`, `check_new_articles.py` and `check_video_links.py`
+> itself, drafts approve/deny reasoning, and waits for a person's approval before
+> anything is written or pushed. See "Automation" in WORKFLOW.md, which is
+> current. The diagram is kept as history.
+
+Former setup: `.github/workflows/weekly-video-audit.yml`, identical in both repos, Mondays
 13:00 UTC plus manual dispatch.
 
 ```
