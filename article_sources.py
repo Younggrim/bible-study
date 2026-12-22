@@ -78,6 +78,32 @@ SOURCES = {
         "https://www.gotquestions.blog/",
         "First-person pastoral reflection; life pages only",
     ),
+    # Added Dec 2026 at Jeremy's request, on both sites.
+    "CCEF": (
+        "ccef.org",
+        "https://www.ccef.org/",
+        "Biblical counseling on anxiety, shame, anger, grief and the like; life pages first",
+    ),
+    "Ligonier": (
+        "ligonier.org",
+        "https://learn.ligonier.org/articles",
+        "R.C. Sproul's teaching ministry; clear short articles on doctrine and passages",
+    ),
+    "Desiring God": (
+        "desiringgod.org",
+        "https://www.desiringgod.org/articles",
+        "John Piper's ministry; pastoral articles (articles only, not podcast transcripts)",
+    ),
+    "The Gospel Coalition": (
+        "thegospelcoalition.org",
+        "https://www.thegospelcoalition.org/",
+        "Broad evangelical article archive; articles only, skip reviews and op-eds",
+    ),
+    "9Marks": (
+        "9marks.org",
+        "https://www.9marks.org/",
+        "Church life, leadership and membership; for the church page",
+    ),
 }
 
 # Individual articles kept off the site even though their source is allowed.
@@ -1124,6 +1150,8 @@ TOPIC_ARTICLES = {
         ("GotQuestions Blog", GQB + "sin-alcohol.html",
          "A pastor's own answer to whether drinking is sin, written "
          "conversationally."),
+        ("CCEF", "https://www.ccef.org/four-reasons-addictions/",
+         "Ed Welch on four kinds of addicts, the hurt, the angry, the bored and the bewildered, and the truth each one most needs."),
     ],
     "anger.html": [
         ("GotQuestions.org", GQ + "Bible-anger.html",
@@ -1140,6 +1168,8 @@ TOPIC_ARTICLES = {
          "Passages on fear and courage, collected."),
         ("GotQuestions.org", GQ + "Bible-panic-attacks.html",
          "On panic attacks specifically, including when to seek medical help."),
+        ("CCEF", "https://www.ccef.org/secret-dealing-fear-and-anxiety/",
+         "Ed Welch on 1 Peter 5:6-7: humbling ourselves under God's hand is the way through fear and anxiety."),
     ],
     "depression-and-hopelessness.html": [
         ("GotQuestions.org", GQ + "Bible-despair.html",
@@ -1149,6 +1179,8 @@ TOPIC_ARTICLES = {
         ("GotQuestions Blog", GQB + "Christian-depression.html",
          "Whether a Christian should be able to overcome depression by faith "
          "alone, answered honestly."),
+        ("Desiring God", "https://www.desiringgod.org/articles/hope-for-the-despairing-heart",
+         "A personal account of depression and how the finished work of Christ restored lasting hope."),
     ],
     "doubt-and-unbelief.html": [
         ("GotQuestions.org", GQ + "Bible-doubt.html",
@@ -1161,6 +1193,10 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "what-should-i-do-with-my-doubts-3-suggestions/",
          "Practical counsel for doubting: stay in community, and remember the "
          "church has faced these questions before."),
+        ("Desiring God", "https://www.desiringgod.org/articles/thomas-was-not-judas",
+         "Gavin Ortlund's counsel for doubters: doubt is not proof of fake faith, and God can use uncertainty for good."),
+        ("Ligonier", "https://learn.ligonier.org/articles/doubt-and-assurance",
+         "From Psalm 130, how believers move from doubt toward assurance by hoping in God's forgiveness and promises."),
     ],
     "greed-and-materialism.html": [
         ("GotQuestions.org", GQ + "Bible-greed.html",
@@ -1173,6 +1209,8 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "a-battle-against-covetousness-is-a-battle-against-unbelief/",
          "Why coveting is ultimately a failure to trust God's provision, not "
          "just a wish for someone else's things."),
+        ("Desiring God", "https://www.desiringgod.org/articles/be-content-with-what-you-have",
+         "Contentment rooted in God's promise never to leave or forsake us (Hebrews 13:5), not in simply settling for less."),
     ],
     "grief-and-loss.html": [
         ("GotQuestions.org", GQ + "Bible-grief.html",
@@ -1188,6 +1226,8 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "the-hope-christmas-brings-to-every-grieving-heart-god-with-us/",
          "A widow's first Christmas, and Immanuel traced from Genesis "
          "forward."),
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/misunderstood-grief/",
+         "A father who lost a son on grief, every kind of loss, and the hope of restoration."),
     ],
     "identity-and-self-worth.html": [
         ("GotQuestions.org", GQ + "identity-in-Christ.html",
@@ -1198,6 +1238,8 @@ TOPIC_ARTICLES = {
         ("GotQuestions.org", GQ + "image-of-God.html",
          "The image of God, which is the ground everything else here stands "
          "on."),
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/sanctified-rehearse-identity/",
+         "From Romans 6, why remembering who you are in Christ is the basis for growing in holiness."),
     ],
     "loneliness.html": [
         ("GotQuestions.org", GQ + "Bible-verses-about-loneliness.html",
@@ -1208,6 +1250,8 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "how-christians-can-combat-the-loneliness-epidemic/",
          "Practical ways the church can answer the loneliness so many people "
          "now live with."),
+        ("Desiring God", "https://www.desiringgod.org/articles/jesus-understands-loneliness",
+         "Jesus knew isolation and forsakenness, so He understands and ends our loneliness."),
     ],
     "lust-and-sexual-sin.html": [
         ("GotQuestions.org", GQ + "Bible-verses-about-lust.html",
@@ -1217,6 +1261,8 @@ TOPIC_ARTICLES = {
          "term."),
         ("GotQuestions Blog", GQB + "pornography-sin.html",
          "A direct pastoral answer on pornography."),
+        ("Desiring God", "https://www.desiringgod.org/articles/anthem-strategies-for-fighting-lust",
+         "John Piper's six practical strategies for resisting lust by turning to Christ's greater satisfaction."),
     ],
     "marriage-and-family.html": [
         ("GotQuestions.org", GQ + "Bible-verses-about-marriage.html",
@@ -1235,6 +1281,8 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "four-steps-to-jump-start-your-family-bible-time/",
          "Simple first steps for making Bible reading a regular part of family "
          "life."),
+        ("Desiring God", "https://www.desiringgod.org/articles/the-story-of-marriage-in-seven-verses",
+         "Seven passages that tell the story of marriage from creation to Christ and the church."),
     ],
     "pride.html": [
         ("GotQuestions.org", GQ + "Bible-verses-about-pride.html",
@@ -1245,6 +1293,8 @@ TOPIC_ARTICLES = {
          "On pride as the sin underneath the other ones."),
         ("Crossway", CW + "a-checklist-to-diagnose-your-pride/",
          "A list of questions for spotting pride in yourself."),
+        ("Desiring God", "https://www.desiringgod.org/articles/argue-with-your-pride",
+         "From 1 Corinthians 1-4, how the cross destroys pride and grace humbles us."),
     ],
     "suffering.html": [
         ("GotQuestions.org", GQ + "Bible-suffering.html",
@@ -1259,6 +1309,8 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "the-profound-connection-between-suffering-and-glory/",
          "Why Scripture ties present suffering to future glory, from the "
          "cross to 2 Corinthians 4:17."),
+        ("CCEF", "https://www.ccef.org/an-open-letter-to-a-distressed-sufferer/",
+         "A pastoral letter to someone in deep distress: Jesus, who suffered, is near by his Spirit, and we can bring our grief and doubts to God."),
     ],
     "temptation.html": [
         ("GotQuestions.org", GQ + "Bible-temptation.html",
@@ -1270,11 +1322,15 @@ TOPIC_ARTICLES = {
         ("GotQuestions.org", GQ + "Bible-verses-about-temptation.html",
          "The key passages on temptation gathered in one place, from James 1 "
          "to 1 Corinthians 10:13."),
+        ("Ligonier", "https://learn.ligonier.org/articles/sovereign-help-temptation",
+         "James 1, Hebrews 4 and 1 Corinthians 10:13 on why God allows temptation and the way of escape He provides."),
     ],
     "types-of-christ.html": [
         ("Crossway", CW + "beholding-christ-in-all-66-books-of-the-bible/",
          "A quick tour of how each part of Scripture points to Christ, from "
          "the Law through the Prophets."),
+        ("Ligonier", "https://learn.ligonier.org/articles/what-is-typology",
+         "How Old Testament people, events and institutions foreshadow Christ, and how to read them responsibly."),
     ],
     "unforgiveness-and-bitterness.html": [
         ("GotQuestions.org", GQ + "Bible-forgiveness.html",
@@ -1283,6 +1339,10 @@ TOPIC_ARTICLES = {
          "How bitterness takes hold, and what Scripture says undoes it."),
         ("GotQuestions.org", GQ + "Bible-grudges.html",
          "On holding a grudge, and the cost of it."),
+        ("Desiring God", "https://www.desiringgod.org/articles/we-cannot-cling-to-bitterness-and-god",
+         "Why forgiving means giving up the right to retaliate, and how bitterness keeps us from God and joy."),
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/starve-bitterness/",
+         "How bitterness grows when offenses are replayed, and how meditating on God's forgiveness starves it."),
     ],
 
     # --- topical pages ----------------------------------------------------
@@ -1291,6 +1351,8 @@ TOPIC_ARTICLES = {
          "The armour of Ephesians 6, piece by piece."),
         ("GotQuestions.org", GQ + "spiritual-warfare.html",
          "What spiritual warfare is in Scripture, and what it is not."),
+        ("Desiring God", "https://www.desiringgod.org/articles/tempted-and-unarmed",
+         "Why we need the armor of God, and how it is put on daily by faith in ordinary battles with temptation."),
     ],
     "beatitudes.html": [
         ("GotQuestions.org", GQ + "beatitudes.html",
@@ -1299,6 +1361,8 @@ TOPIC_ARTICLES = {
          "The sermon the Beatitudes open, and how its parts hold together."),
         ("BibleProject", BP + "what-does-it-mean-hunger-and-thirst-righteousness/",
          "One Beatitude at length: what righteousness meant to hunger for."),
+        ("Ligonier", "https://learn.ligonier.org/articles/blessed-are-poor-spirit",
+         "Why being poor in spirit, owning our spiritual bankruptcy, is the doorway into the Beatitudes."),
     ],
     "covenants.html": [
         ("BibleProject", BP + "covenants-the-backbone-bible/",
@@ -1308,6 +1372,8 @@ TOPIC_ARTICLES = {
          "Each covenant listed with its parties, promises and conditions."),
         ("GotQuestions.org", GQ + "new-covenant.html",
          "The new covenant, and what it does with the earlier ones."),
+        ("Ligonier", "https://learn.ligonier.org/articles/what-covenant",
+         "What a covenant is and how God's covenants structure His dealings with humanity."),
     ],
     "fruits-of-the-spirit.html": [
         ("BibleProject", BP + "fruits-spirit-and-their-meanings-bible/",
@@ -1324,6 +1390,8 @@ TOPIC_ARTICLES = {
         ("GotQuestions.org", GQ + "I-AM-WHO-I-AM-Exodus-3-14.html",
          "The name at the burning bush that every 'I am' saying reaches back "
          "to."),
+        ("Ligonier", "https://learn.ligonier.org/articles/how-is-jesus-the-bread-of-life",
+         "John 6: Jesus as the true bread from heaven, echoing the manna."),
     ],
     "kings-of-israel.html": [
         ("GotQuestions.org", GQ + "kings-Israel-Judah.html",
@@ -1336,6 +1404,8 @@ TOPIC_ARTICLES = {
         ("BibleProject", BP + "solomon-love-hate/",
          "Solomon read as the Bible itself reads him, admiringly and "
          "critically at once."),
+        ("Ligonier", "https://learn.ligonier.org/articles/3-things-kings",
+         "Three things to know about 1 and 2 Kings as theological history written for exiles."),
     ],
     "men-of-the-bible.html": [
         ("GotQuestions.org", GQ + "life-Abraham.html",
@@ -1351,6 +1421,8 @@ TOPIC_ARTICLES = {
          "The miracles listed by Gospel, with where each is recorded."),
         ("BibleProject", BP + "teaching-and-signs-in-the-bible/",
          "Why John calls the miracles signs, and what they are signs of."),
+        ("Ligonier", "https://learn.ligonier.org/articles/why-jesus-heal",
+         "John MacArthur on what Jesus' healings revealed about His power, compassion and the deeper purpose of His coming."),
     ],
     "names-of-god.html": [
         ("GotQuestions.org", GQ + "names-of-God.html",
@@ -1360,6 +1432,8 @@ TOPIC_ARTICLES = {
          "asking."),
         ("BibleProject", BP + "what-is-the-shema/",
          "The confession that God is one, and what it asks of a reader."),
+        ("Ligonier", "https://learn.ligonier.org/articles/many-names-of-god",
+         "R.C. Sproul on how the names Scripture gives God reveal His character."),
     ],
     "parables-of-jesus.html": [
         ("GotQuestions.org", GQ + "Jesus-parables.html",
@@ -1370,6 +1444,8 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "4-things-you-have-in-common-with-the-prodigals-older-brother/",
          "On the parable of the prodigal son, from the older brother's side "
          "of the story."),
+        ("Ligonier", "https://learn.ligonier.org/articles/purpose-parables",
+         "Why Jesus spoke in parables, and what Matthew 13:13 shows about God's grace in giving understanding."),
     ],
     "prayers-in-the-bible.html": [
         ("GotQuestions.org", GQ + "Lords-Prayer.html",
@@ -1379,6 +1455,8 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "how-to-pray-for-the-soul-yours-or-anothers/",
          "How to pray Scripture's own requests for spiritual sight and desire, "
          "for yourself or someone else."),
+        ("Desiring God", "https://www.desiringgod.org/articles/a-simple-way-to-pray-every-day",
+         "Praying through the Lord's Prayer one petition at a time, after Luther."),
     ],
     "promises-of-god.html": [
         ("GotQuestions.org", GQ + "promises-of-God.html",
@@ -1387,6 +1465,8 @@ TOPIC_ARTICLES = {
         ("BibleProject", BP + "if-god-remembers-does-he-also-forget/",
          "What biblical language about God remembering and forgetting is "
          "doing."),
+        ("Ligonier", "https://learn.ligonier.org/articles/doubt-killing-promises",
+         "From Pilgrim's Progress, how the key called Promise opens the door out of doubt and despair."),
     ],
     "prophecy-and-fulfillment.html": [
         ("GotQuestions.org", GQ + "messianic-prophecies.html",
@@ -1413,6 +1493,10 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "do-not-limit-your-engagement-with-scripture-to-your-quiet-time/",
          "On taking Scripture into the whole day, not only a set time of "
          "devotion."),
+        ("Desiring God", "https://www.desiringgod.org/articles/put-yourself-in-the-path-of-gods-grace",
+         "David Mathis on the disciplines as ways of putting ourselves in the path of God's grace: His word, prayer and fellowship."),
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/effort-is-not-the-opposite-of-grace/",
+         "Why the effort the Christian life takes is a response to grace, not a way of earning God's favor."),
     ],
     "ten-commandments.html": [
         ("GotQuestions.org", GQ + "Ten-Commandments.html",
@@ -1422,6 +1506,8 @@ TOPIC_ARTICLES = {
          "The fourth commandment specifically, and whether it still binds."),
         ("BibleProject", BP + "how-does-jesus-fulfill-law/",
          "What Jesus meant by fulfilling the law rather than abolishing it."),
+        ("Ligonier", "https://learn.ligonier.org/articles/how-does-gods-law-apply-to-us-today",
+         "The three uses of God's moral law, and why the gospel does not make it less important for believers."),
     ],
     "the-12-apostles.html": [
         ("GotQuestions.org", GQ + "twelve-apostles-disciples-12.html",
@@ -1436,6 +1522,10 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "what-is-the-communion-of-saints/",
          "What the creed means by the communion of saints, and why it is "
          "more than attendance."),
+        ("9Marks", "https://www.9marks.org/article/what-is-a-church/",
+         "What the word church means, and why a church is a committed gathering of believers rather than any group of Christians."),
+        ("Ligonier", "https://learn.ligonier.org/articles/churchless-christian-oxymoron",
+         "Why every Christian belongs in a local church, and why a churchless Christian is a contradiction."),
     ],
     "the-gospel.html": [
         ("GotQuestions.org", GQ + "what-is-the-gospel.html",
@@ -1458,6 +1548,8 @@ TOPIC_ARTICLES = {
         ("Crossway", CW + "did-jesus-really-claim-to-be-god/",
          "The places in the Gospels where Jesus speaks and acts as only God "
          "can, taken one at a time."),
+        ("Ligonier", "https://learn.ligonier.org/articles/5-things-trinity",
+         "Five things to know about the Trinity, from Nicaea to why analogies fall short."),
     ],
     "women-of-the-bible.html": [
         ("GotQuestions.org", GQ + "women-in-the-Bible.html",
@@ -1467,6 +1559,130 @@ TOPIC_ARTICLES = {
          "read past."),
         ("BibleProject", BP + "what-hagar-and-ishmaels-story-reveals-about-gods-purposes/",
          "Hagar, who is met by God in the wilderness and names him."),
+    ],
+    "aging-and-finishing-well.html": [
+        ("Desiring God", "https://www.desiringgod.org/articles/do-not-fear-growing-old-with-him",
+         "Why hope prevails when bodies fail: facing aging and dementia with resurrection hope."),
+    ],
+    "angels-and-demons.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/what-is-spiritual-warfare",
+         "Fighting spiritual battles from Christ's already-won victory."),
+    ],
+    "courage.html": [
+        ("Desiring God", "https://www.desiringgod.org/articles/courage-for-normal-christians",
+         "From Acts 4\u20135: Spirit-given boldness to speak plainly about Jesus under pressure."),
+    ],
+    "fear-of-man.html": [
+        ("Desiring God", "https://www.desiringgod.org/articles/you-cannot-please-god-and-people",
+         "Five remedies for people-pleasing, chiefly fearing God more than people."),
+    ],
+    "how-we-got-the-bible.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/what-is-the-canon-of-scripture",
+         "R.C. Sproul on how the church recognized the canon and the Apocrypha question."),
+    ],
+    "leaders-of-the-early-church.html": [
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/most-overlooked-missionary/",
+         "Lessons from Barnabas, the New Testament's most overlooked missionary."),
+    ],
+    "sermon-on-the-mount.html": [
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/3-things-didnt-know-sermon-mount/",
+         "The Sermon as grace-enabled discipleship, meant to be memorized and lived."),
+    ],
+    "sickness-and-healing.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/dealing-death-and-disease",
+         "A writer facing cancer on five ways to meet disease and death trusting Christ."),
+    ],
+    "the-tongue.html": [
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/words-kill-words-give-life/",
+         "From Proverbs: how everyday words wound or give life."),
+    ],
+    "attributes-of-god.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/what-is-holiness",
+         "What God's holiness is, and how it shapes Christian integrity and purity."),
+    ],
+    "envy-and-comparison.html": [
+        ("CCEF", "https://www.ccef.org/the-danger-of-comparison/",
+         "How measuring ourselves against others breeds envy and discontent, and where to find our worth instead."),
+    ],
+    "exodus-and-wilderness.html": [
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/get-out-keller-exodus/",
+         "Tim Keller on the Red Sea crossing: God saves completely by grace, not by the strength of our faith."),
+    ],
+    "feasts-of-israel.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/meeting-jesus-old-testament-feast",
+         "How Passover and Firstfruits foreshadow Christ's death, resurrection and the new creation."),
+    ],
+    "gratitude-and-joy.html": [
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/give-thanks-find-joy/",
+         "Gratitude that looks past the gifts to the Giver deepens both humility and joy."),
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/4-reasons-can-thankful-times-trouble/",
+         "Four grounds for giving thanks in the middle of hardship, not for the hardship itself."),
+    ],
+    "heaven-and-the-last-things.html": [
+        ("Desiring God", "https://www.desiringgod.org/articles/heaven-will-be-better-than-eden",
+         "Nancy Guthrie on why the new creation will be better than Eden restored."),
+    ],
+    "holy-week.html": [
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/9-things-you-should-know-about-holy-week/",
+         "A short guide to the days of Holy Week and how Christians have marked them."),
+    ],
+    "hope.html": [
+        ("Desiring God", "https://www.desiringgod.org/articles/the-only-certain-hope-on-earth",
+         "How Christian hope differs from optimism: a Spirit-given expectation grounded in God's promises in Christ."),
+    ],
+    "judges-of-israel.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/learning-judges",
+         "R.C. Sproul on the cycle of sin, judgment, repentance and rescue in Judges, and God's faithfulness to restore."),
+    ],
+    "kingdom-of-god.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/what-is-kingdom-god",
+         "R.C. Sproul on the messianic kingdom Jesus inaugurated and how Christians live as its citizens."),
+    ],
+    "knowing-gods-will.html": [
+        ("Desiring God", "https://www.desiringgod.org/articles/when-gods-will-isnt-clear",
+         "Why God leaves many decisions unspoken in Scripture, and how the Good Shepherd still guides us through them."),
+    ],
+    "money-and-generosity.html": [
+        ("Desiring God", "https://www.desiringgod.org/articles/stinginess-and-the-generosity-of-god",
+         "Randy Alcorn on how grasping God's generosity toward us turns stinginess into joyful giving."),
+    ],
+    "shame-and-guilt.html": [
+        ("CCEF", "https://www.ccef.org/scripture-about-shame/",
+         "Ed Welch traces shame through Scripture and shows relief comes by being joined to Jesus, not by earning it."),
+    ],
+    "sharing-your-faith.html": [
+        ("Desiring God", "https://www.desiringgod.org/articles/too-afraid-to-say-nothing",
+         "How fear of rejection silences our witness, and how a healthy fear of God and love for others can open our mouths."),
+    ],
+    "singleness-and-dating.html": [
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/singleness-with-purpose",
+         "Singleness as a calling, not an identity, lived in contentment in Christ and service to the church."),
+        ("Desiring God", "https://www.desiringgod.org/articles/single-is-never-second-best",
+         "Lydia Brownback on why singleness is never God's second best."),
+    ],
+    "tabernacle-and-temple.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/jesus-is-the-new-temple",
+         "How Eden, the tabernacle and Solomon's temple point to Jesus as the true temple, and the church as God's dwelling."),
+    ],
+    "the-prophets.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/how-to-read-the-prophets",
+         "Four keys for reading the prophets: history, covenant, prophetic idiom and New Testament use."),
+    ],
+    "waiting-and-uncertainty.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/fruit-patience",
+         "R.C. Sproul on Habakkuk 2: living by faith means patiently waiting on God's promises."),
+    ],
+    "words-of-salvation.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/5-things-justification",
+         "Five things to know about justification by faith alone, from present peace with God to future hope."),
+    ],
+    "work-rest-and-burnout.html": [
+        ("CCEF", "https://www.ccef.org/im-so-tired/",
+         "A personal reflection on weariness and how Jesus meets tired people with compassion, one step at a time."),
+    ],
+    "worship.html": [
+        ("Desiring God", "https://www.desiringgod.org/articles/singing-helps-us-feel-the-gospel",
+         "Why God designed singing to join what we know of the gospel to what we feel."),
     ],
 }
 
@@ -1703,6 +1919,37 @@ FEEDS = {
         "kind": "sitemap",
         "urls": [GQB + "sitemap.xml"],
         "keep": [r"^https://www\.gotquestions\.blog/[A-Za-z0-9][A-Za-z0-9-]*\.html$"],
+    },
+    # Added Dec 2026. A source with no state yet is seeded on its first run
+    # (check_new_articles.py), so Ligonier's full sitemap is recorded as seen
+    # rather than reported. CCEF's feed redirects to control.ccef.org; links on
+    # that host are rewritten to www by check_new_articles.normalise_url.
+    "CCEF": {
+        "kind": "rss",
+        "urls": ["https://www.ccef.org/feed/"],
+        "keep": [r"^https://www\.ccef\.org/[a-z0-9][a-z0-9-]*/$"],
+    },
+    "Ligonier": {
+        "kind": "sitemap",
+        "urls": ["https://learn.ligonier.org/sitemap-articles.xml"],
+        "keep": [r"^https://learn\.ligonier\.org/articles/[a-z0-9][a-z0-9-]*/?$"],
+    },
+    "Desiring God": {
+        # Item links are tracking redirects; the checker takes the real
+        # desiringgod.org/articles/ link from the item's guid or description.
+        "kind": "rss",
+        "urls": ["https://rss.desiringgod.org/"],
+        "keep": [r"^https://www\.desiringgod\.org/articles/[a-z0-9][a-z0-9-]*$"],
+    },
+    "The Gospel Coalition": {
+        "kind": "rss",
+        "urls": ["https://www.thegospelcoalition.org/feed/"],
+        "keep": [r"^https://www\.thegospelcoalition\.org/article/[a-z0-9][a-z0-9-]*/$"],
+    },
+    "9Marks": {
+        "kind": "rss",
+        "urls": ["https://www.9marks.org/feed/"],
+        "keep": [r"^https://www\.9marks\.org/article/[a-z0-9][a-z0-9-]*/$"],
     },
 }
 

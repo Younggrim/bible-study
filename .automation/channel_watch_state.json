@@ -3622,6 +3622,77 @@
         "zpWaQJmygWQ",
         "zpyYZB804EE"
       ]
+    },
+    "CalvaryChurchSkipHeitzig": {
+      "channel_id": "UClkSJseJmbgaoFEPOAERVLw",
+      "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClkSJseJmbgaoFEPOAERVLw",
+      "known_video_ids": [
+        "1SnJyBHXMME",
+        "5a1LpY3B6Oo",
+        "WzFoV6v-AOs",
+        "cPLa-Ix2y9E",
+        "w0m8BQU1PUY"
+      ]
+    },
+    "LigonierMinistries": {
+      "channel_id": "UCut8939DdQsJI3Gw1ziAc4w",
+      "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCut8939DdQsJI3Gw1ziAc4w",
+      "known_video_ids": [
+        "8yHGNWny5H0",
+        "Dj16ick5VSA",
+        "K96e1tK7eN4",
+        "S7vq9Wkj310",
+        "SgFzf4vDIBY",
+        "UqQyle8vq-0",
+        "cWVyCfha4LU",
+        "yezD9fmVYRI",
+        "zWizZ53RFVw"
+      ]
+    },
+    "DesiringGod": {
+      "channel_id": "UCnrFlpro0xfYjz6s5Xa8WWw",
+      "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnrFlpro0xfYjz6s5Xa8WWw",
+      "known_video_ids": [
+        "5yQxZZtl0HE",
+        "DM9l4es4GWg",
+        "cUEfF0fc4Bo",
+        "ddmDXF8IF6I",
+        "huOp25VtYpM",
+        "kf74n8kiD1M",
+        "m6H4OJHlcQA"
+      ]
+    },
+    "TheBibleRecap": {
+      "channel_id": "UCtCEoFMIllD5aOYneLrP4Vw",
+      "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtCEoFMIllD5aOYneLrP4Vw",
+      "known_video_ids": [
+        "ihlwOKyaKyA"
+      ]
+    },
+    "SeanMcDowell": {
+      "channel_id": "UCC321oNTD2yrszfYoz3-X1w",
+      "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCC321oNTD2yrszfYoz3-X1w",
+      "known_video_ids": [
+        "6AfikYTymbs",
+        "xXSPxkx4WDY"
+      ]
+    },
+    "TestifyApologetics": {
+      "channel_id": "UCadiEsTZ0hNxs5OxwGiyELQ",
+      "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCadiEsTZ0hNxs5OxwGiyELQ",
+      "known_video_ids": [
+        "c14tyj4Xpww"
+      ]
+    },
+    "TruthForLifeAlistairBegg": {
+      "channel_id": "UCsCyJ7xl8rQ10Cyz-fwJ5Xg",
+      "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsCyJ7xl8rQ10Cyz-fwJ5Xg",
+      "known_video_ids": [
+        "3uwSM6wWwZw",
+        "KTDoTql9MSg",
+        "Zv-8SwB1lkk",
+        "dyBpYeIxiz4"
+      ]
     }
   },
   "last_checked": "2026-12-22"
