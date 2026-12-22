@@ -123,6 +123,47 @@ def holy_week():
     ]
 
 
+def lent():
+    """Ash Wednesday to Holy Saturday, 46 days (in 2027, Feb 10 to Mar 27).
+    Repentance first, then Luke's road to Jerusalem from the moment Jesus "set
+    his face" (Luke 9:51), the Servant songs and Hebrews on why He went, the
+    upper room, and Holy Week day by day from Palm Sunday (day 40)."""
+    days = [[p] for p in [
+        # Repentance and return
+        "psalms51", "joel2", "isaiah58",
+        # Luke's journey to Jerusalem, with psalms of mercy along the way
+        "luke9", "luke10", "psalms32", "luke11", "luke12", "psalms130", "luke13", "luke14", "luke15",
+        "psalms103", "luke16", "luke17", "luke18", "psalms25", "luke19",
+        # Why He went: the Servant, the Son and the true High Priest
+        "john11", "john12", "isaiah50", "isaiah52", "mark10", "philippians2", "hebrews4", "hebrews9",
+        "hebrews10", "psalms42", "john10", "isaiah55", "romans5", "psalms116", "romans8",
+        # The upper room teaching
+        "john14", "john15", "john16", "john17", "psalms23", "psalms118"]]
+    days += [
+        ["zechariah9", "matthew21"],            # Palm Sunday: the King comes
+        ["mark11"],                             # Monday: the temple cleared
+        ["luke20", "luke21"],                   # Tuesday: teaching in the temple
+        ["matthew26"],                          # Wednesday: anointed at Bethany; Judas's bargain
+        ["luke22", "john13"],                   # Thursday: the Last Supper and Gethsemane
+        ["isaiah53", "psalms22", "luke23"],     # Good Friday: the cross
+        ["matthew27", "psalms16"],              # Holy Saturday: the tomb, and the hope of Psalm 16
+    ]
+    return days
+
+
+def nt_psalms():
+    """A year of the New Testament in order, with the Psalms in order alongside.
+    The 260 NT chapters leave 105 days without one; those days always get a psalm,
+    and the other 45 psalms are spread evenly across the rest of the year."""
+    days = split(nt(), 365)
+    empty = [i for i, d in enumerate(days) if not d]
+    full = [i for i, d in enumerate(days) if d]
+    extra = [full[len(full) * k // 45] for k in range(45)]
+    for i, psalm in zip(sorted(empty + extra), ch("psalms")):
+        days[i] = days[i] + [psalm]
+    return days
+
+
 PAUL = ["romans", "1corinthians", "2corinthians", "galatians", "ephesians", "philippians", "colossians",
         "1thessalonians", "2thessalonians", "1timothy", "2timothy", "titus", "philemon"]
 
@@ -140,6 +181,8 @@ PLANS = [
     ("proverbs-31", "Proverbs in a month", [[p] for p in ch("proverbs")]),
     ("advent-25", "Advent: 25 days to Christmas (start Dec 1)", advent()),
     ("holy-week-8", "Easter: Holy Week in 8 days (start Palm Sunday)", holy_week()),
+    ("lent-46", "Lent: the road to the cross in 46 days (start Ash Wednesday)", lent()),
+    ("nt-psalms-365", "New Testament and Psalms in a year", nt_psalms()),
 ]
 
 
@@ -155,6 +198,9 @@ def main():
         print(f"{pid}: {len(days)} days, {len(flat)} chapters")
     days = {p["id"]: len(p["days"]) for p in out}
     assert days["advent-25"] == 25 and days["new-believer-30"] == 30 and days["holy-week-8"] == 8 and days["paul-30"] == 30
+    assert days["lent-46"] == 46 and days["nt-psalms-365"] == 365
+    nps = [p for d in next(p for p in out if p["id"] == "nt-psalms-365")["days"] for p in d]
+    assert sorted(nps) == sorted(nt() + ch("psalms")), "nt-psalms-365 must read every NT chapter and psalm once"
     assert len({p["id"] for p in out}) == len(out), "plan ids must be unique"
     year = next(p for p in out if p["id"] == "bible-year")
     assert {p for d in year["days"] for p in d} == every, "bible-year must cover every chapter"
