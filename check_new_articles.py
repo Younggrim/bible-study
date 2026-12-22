@@ -41,6 +41,7 @@ import datetime
 import json
 import os
 import re
+import urllib.parse
 import sys
 import xml.etree.ElementTree as ET
 
@@ -100,15 +101,42 @@ def save_state(state):
         f.write("\n")
 
 
+TRACKING_PARAMS = re.compile(r"^(utm_[a-z]+|mc_[a-z]+|fbclid|gclid)$")
+
+
+def normalise_url(url):
+    """Drop tracking query parameters (9Marks tags every link with utm_*) and
+    move CCEF's control.ccef.org links back to www, so the same article is not
+    seen twice under two spellings."""
+    parts = urllib.parse.urlsplit(url.strip())
+    query = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query)
+             if not TRACKING_PARAMS.match(k)]
+    host = parts.netloc
+    if host == "control.ccef.org":
+        host = "www.ccef.org"
+    if host == "desiringgod.org":
+        host = "www.desiringgod.org"
+    return urllib.parse.urlunsplit((parts.scheme, host, parts.path,
+                                    urllib.parse.urlencode(query), ""))
+
+
 def parse_rss(body):
-    """(url, title) for each item. Crossway's feeds are RSS 2.0."""
+    """(url, title, alternates) for each item. Crossway's feeds are RSS 2.0.
+    Alternates are the guid and any links in the description: Desiring God's
+    <link> is a tracking redirect and the real article URL is only there."""
     root = ET.fromstring(body)
     out = []
     for item in root.iter("item"):
         url = (item.findtext("link") or "").strip()
         title = (item.findtext("title") or "").strip()
-        if url:
-            out.append((url, title))
+        alts = []
+        guid = (item.findtext("guid") or "").strip()
+        if guid.startswith("http"):
+            alts.append(guid)
+        desc = item.findtext("description") or ""
+        alts += re.findall(r"https?://[^\s\"'<>]+", desc)
+        if url or alts:
+            out.append((url, title, alts))
     return out
 
 
@@ -119,11 +147,11 @@ def parse_sitemap(body):
     out = []
     for loc in root.iter(f"{SITEMAP_NS}loc"):
         if loc.text:
-            out.append((loc.text.strip(), None))
+            out.append((loc.text.strip(), None, []))
     if not out:  # a sitemap served without the namespace
         for loc in root.iter("loc"):
             if loc.text:
-                out.append((loc.text.strip(), None))
+                out.append((loc.text.strip(), None, []))
     return out
 
 
@@ -155,7 +183,13 @@ def main():
     changed = False
     polled = 0
 
+    seeded_now = []
     for source, spec in sorted(asrc.FEEDS.items()):
+        # A source with no state yet has never been looked at. Its whole back
+        # catalogue is recorded as seen and nothing is reported for it, the same
+        # thing --seed does for every source, so adding a source (Ligonier's
+        # sitemap alone is thousands of URLs) never floods the weekly report.
+        first_run = source not in state["sources"]
         entry = state["sources"].setdefault(source, {"known_urls": []})
         known = set(entry.get("known_urls") or [])
         seen_now = {}
@@ -169,9 +203,12 @@ def main():
                 failures.append(f"{source}: {feed_url} -- {type(e).__name__}: {e}")
                 continue
             ok += 1
-            for url, title in items:
-                if asrc.in_scope(source, url):
-                    seen_now.setdefault(url, title)
+            for url, title, alts in items:
+                for cand in [url] + list(alts):
+                    cand = normalise_url(cand) if cand else ""
+                    if cand and asrc.in_scope(source, cand):
+                        seen_now.setdefault(cand, title)
+                        break
 
         if not ok:
             # Every feed for this source failed. Do not touch its state, or a
@@ -194,6 +231,9 @@ def main():
             # so it is judged once and then left alone.
             entry["known_urls"] = sorted(known | set(fresh))
             changed = True
+        if first_run and not seed:
+            seeded_now.append((source, len(fresh)))
+            continue
         if keep and not seed:
             found[source] = sorted(keep.items())
 
@@ -202,6 +242,10 @@ def main():
 
     for f in failures:
         print(f"WARN: {f}", file=sys.stderr)
+    for source, n in seeded_now:
+        print(f"First run for {source}: recorded {n} existing article(s) as "
+              f"seen, nothing reported. New ones will show from next week.",
+              file=sys.stderr)
     if skipped_on_site:
         print(f"Skipped {len(skipped_on_site)} URL(s) already linked from the "
               f"site or on the drop list; recorded as seen.", file=sys.stderr)
