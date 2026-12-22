@@ -1684,6 +1684,50 @@ TOPIC_ARTICLES = {
         ("Desiring God", "https://www.desiringgod.org/articles/singing-helps-us-feel-the-gospel",
          "Why God designed singing to join what we know of the gospel to what we feel."),
     ],
+    "conflict-and-reconciliation.html": [
+        ("Crossway", "https://www.crossway.org/articles/3-ways-we-handle-conflict/",
+         "Handling conflict actively, diligently and quickly, from Matthew 5 and 18."),
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/peacemaking-a-gospel-necessity/",
+         "Why humble, direct reconciliation rooted in God's forgiveness shows the gospel to a watching world."),
+        ("Desiring God", "https://www.desiringgod.org/articles/conflict-an-opportunity-to-be-more-like-christ",
+         "How conflict can become an opportunity to grow more like Christ the peacemaker."),
+    ],
+    "creation-and-the-fall.html": [
+        ("GotQuestions.org", "https://www.gotquestions.org/fall-of-man.html",
+         "What happened in Genesis 3, what it cost humanity, and the hope of redemption it points to."),
+        ("Ligonier", "https://learn.ligonier.org/articles/made-in-gods-image",
+         "What it means to be made in God's image, and how Christ is the true image of God."),
+        ("Ligonier", "https://learn.ligonier.org/articles/the-cosmic-conflict",
+         "R.C. Sproul on the serpent's offer of autonomy in Genesis 3 and the conflict it began."),
+    ],
+    "friendship-and-community.html": [
+        ("Crossway", "https://www.crossway.org/articles/a-brief-biblical-theology-of-friendship/",
+         "Friendship traced through Scripture, from Eden through the fall to its restoration in Jesus."),
+        ("The Gospel Coalition", "https://www.thegospelcoalition.org/article/the-gospel-and-friendship/",
+         "What John 15 teaches about sacrificial, gospel-shaped friendship."),
+    ],
+    "names-of-jesus.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/who-is-jesus",
+         "How the names Jesus, Immanuel and Christ reveal who He is."),
+        ("GotQuestions.org", "https://www.gotquestions.org/what-does-Christ-mean.html",
+         "Why \"Christ\" is a title meaning Anointed One, Messiah, and not a surname."),
+        ("Desiring God", "https://www.desiringgod.org/articles/beloved-roads-to-bethlehem",
+         "Sinclair Ferguson on the four names of Isaiah 9:6: Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace."),
+    ],
+    "parenting.html": [
+        ("Ligonier", "https://learn.ligonier.org/articles/wisdom-principles-for-christian-parenting",
+         "Three principles: parenting as a sacred trust, being present, and taking the long view."),
+        ("Desiring God", "https://www.desiringgod.org/articles/good-parents-connect-not-just-correct",
+         "Why good parenting nourishes and encourages a child's heart, not only corrects behavior."),
+        ("Crossway", "https://www.crossway.org/articles/the-best-parenting-passage-in-the-entire-bible/",
+         "Why the Great Commission frames a parent's main task: raising children as disciples of Jesus."),
+    ],
+    "the-holy-spirit.html": [
+        ("GotQuestions.org", "https://www.gotquestions.org/who-Holy-Spirit.html",
+         "Who the Holy Spirit is: the third Person of the Godhead, personal and fully divine."),
+        ("GotQuestions.org", "https://www.gotquestions.org/Holy-Spirit-person.html",
+         "Why Scripture treats the Spirit as a Person who speaks, grieves and guides, not an impersonal force."),
+    ],
 }
 
 

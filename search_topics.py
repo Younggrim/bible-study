@@ -19,26 +19,26 @@ To add an entry, add a line and run:  python3 build_search.py
 
 TOPICS = r"""
 Parable | The Sower | parable of the soils, four soils, seed on rocky ground | Matthew 13:1-23; Mark 4:1-20; Luke 8:4-15 | parables-of-jesus.html#sower
-Parable | The Wheat and the Weeds | wheat and tares, tares | Matthew 13:24-30; Matthew 13:36-43 |
+Parable | The Wheat and the Weeds | wheat and tares, tares | Matthew 13:24-30; Matthew 13:36-43 | kingdom-of-god.html#parables-of-the-kingdom
 Parable | The Mustard Seed | faith like a mustard seed | Matthew 13:31-32; Mark 4:30-32; Luke 13:18-19 | parables-of-jesus.html#mustard-seed
-Parable | The Leaven | yeast in the dough | Matthew 13:33; Luke 13:20-21 |
-Parable | The Hidden Treasure | treasure in a field | Matthew 13:44 |
+Parable | The Leaven | yeast in the dough | Matthew 13:33; Luke 13:20-21 | kingdom-of-god.html#parables-of-the-kingdom
+Parable | The Hidden Treasure | treasure in a field | Matthew 13:44 | parables-of-jesus.html#pearl
 Parable | The Pearl of Great Price | pearl of great value, merchant and the pearl | Matthew 13:45-46 | parables-of-jesus.html#pearl
-Parable | The Net | dragnet, fishing net | Matthew 13:47-50 |
+Parable | The Net | dragnet, fishing net | Matthew 13:47-50 | kingdom-of-god.html#parables-of-the-kingdom
 Parable | The Lost Sheep | ninety-nine sheep, 99 sheep | Luke 15:3-7; Matthew 18:12-14 | parables-of-jesus.html#lost-sheep
 Parable | The Lost Coin | woman and the lost coin | Luke 15:8-10 |
 Parable | The Prodigal Son | lost son, two sons, forgiving father, the father who ran | Luke 15:11-32 | parables-of-jesus.html#prodigal-son
 Parable | The Good Samaritan | who is my neighbor, love your neighbor | Luke 10:25-37 | parables-of-jesus.html#good-samaritan
 Parable | The Talents | bags of gold, faithful servants | Matthew 25:14-30 | parables-of-jesus.html#talents
-Parable | The Ten Minas | minas, pounds | Luke 19:11-27 |
+Parable | The Ten Minas | minas, pounds | Luke 19:11-27 | parables-of-jesus.html#talents
 Parable | The Ten Virgins | wise and foolish virgins, ten bridesmaids, lamps and oil | Matthew 25:1-13 | parables-of-jesus.html#ten-virgins
 Parable | The Wedding Banquet | wedding feast, great banquet, great supper, many are called few are chosen | Matthew 22:1-14; Luke 14:15-24 | parables-of-jesus.html#wedding-banquet
 Parable | The Rich Fool | bigger barns | Luke 12:13-21 | parables-of-jesus.html#rich-fool
 Parable | The Pharisee and the Tax Collector | publican, God be merciful to me a sinner | Luke 18:9-14 | parables-of-jesus.html#pharisee-tax-collector
 Parable | The Unforgiving Servant | unmerciful servant, seventy times seven, how often should I forgive | Matthew 18:21-35 | parables-of-jesus.html#unforgiving-servant
-Parable | The Workers in the Vineyard | laborers in the vineyard, the last will be first | Matthew 20:1-16 |
-Parable | The Two Sons | two sons in the vineyard | Matthew 21:28-32 |
-Parable | The Wicked Tenants | wicked vinedressers, tenants in the vineyard | Matthew 21:33-46; Mark 12:1-12; Luke 20:9-19 |
+Parable | The Workers in the Vineyard | laborers in the vineyard, the last will be first | Matthew 20:1-16 | kingdom-of-god.html#parables-of-the-kingdom
+Parable | The Two Sons | two sons in the vineyard | Matthew 21:28-32 | holy-week.html#teaching-in-the-temple
+Parable | The Wicked Tenants | wicked vinedressers, tenants in the vineyard | Matthew 21:33-46; Mark 12:1-12; Luke 20:9-19 | holy-week.html#teaching-in-the-temple
 Parable | The Persistent Widow | unjust judge, pray and not lose heart | Luke 18:1-8 |
 Parable | The Friend at Midnight | persistent friend, bread at midnight | Luke 11:5-8 |
 Parable | The Rich Man and Lazarus | Lazarus and the rich man, Abraham's bosom | Luke 16:19-31 | heaven-and-the-last-things.html#death-and-the-intermediate-state
@@ -49,9 +49,9 @@ Parable | The Two Debtors | moneylender and two debtors | Luke 7:41-43 |
 Parable | The Wise and Foolish Builders | house on the rock, house on the sand | Matthew 7:24-27; Luke 6:46-49 | sermon-on-the-mount.html#two-ways
 Parable | New Wine in Old Wineskins | old wineskins, patch on an old garment | Matthew 9:16-17; Mark 2:21-22; Luke 5:36-39 |
 Parable | The Lamp under a Basket | lamp on a stand, let your light shine | Mark 4:21-25; Matthew 5:14-16 |
-Parable | The Sheep and the Goats | final judgment, the least of these | Matthew 25:31-46 |
+Parable | The Sheep and the Goats | final judgment, the least of these | Matthew 25:31-46 | heaven-and-the-last-things.html#judgment
 Parable | The Faithful and Wise Servant | faithful servant, wicked servant | Matthew 24:45-51; Luke 12:42-48 |
-Parable | The Watchful Servants | be ready, thief in the night | Luke 12:35-40 |
+Parable | The Watchful Servants | be ready, thief in the night | Luke 12:35-40 | parables-of-jesus.html#ten-virgins
 Parable | Counting the Cost | tower builder, king going to war | Luke 14:25-33 |
 Parable | The Places at the Table | lowest seat, humble yourself at the feast | Luke 14:7-14 |
 Parable | The Unworthy Servants | we are unworthy servants | Luke 17:7-10 |
@@ -75,7 +75,7 @@ Miracle | The Syrophoenician Woman's Daughter | Canaanite woman, crumbs from the
 Miracle | Healing the Deaf Man | ephphatha, be opened | Mark 7:31-37 |
 Miracle | Feeding the 4,000 | seven loaves, feeding the four thousand | Mark 8:1-10; Matthew 15:32-39 |
 Miracle | Healing the Blind Man at Bethsaida | men like trees walking | Mark 8:22-26 |
-Miracle | Healing the Boy with a Demon | I believe help my unbelief | Mark 9:14-29; Matthew 17:14-21; Luke 9:37-43 |
+Miracle | Healing the Boy with a Demon | I believe help my unbelief | Mark 9:14-29; Matthew 17:14-21; Luke 9:37-43 | doubt-and-unbelief.html
 Miracle | The Coin in the Fish's Mouth | temple tax | Matthew 17:24-27 |
 Miracle | Healing the Man Born Blind | I was blind but now I see, mud on his eyes, pool of Siloam | John 9:1-41 | miracles-of-jesus.html#healing-blind
 Miracle | Healing at the Pool of Bethesda | take up your mat and walk, 38 years | John 5:1-15 |
@@ -94,18 +94,18 @@ Story | Noah's Ark | the flood, Noah, the ark, rainbow | Genesis 6:9-9:17 | cove
 Story | The Tower of Babel | confusion of languages | Genesis 11:1-9 | creation-and-the-fall.html#cain-to-babel
 Story | The Call of Abram | Abraham leaves Ur, I will make you a great nation | Genesis 12:1-9 | covenants.html#abrahamic-covenant
 Story | God's Covenant with Abraham | stars in the sky, counted as righteousness | Genesis 15:1-21 | covenants.html#abrahamic-covenant
-Story | Hagar and Ishmael | the God who sees me, El Roi | Genesis 16:1-16; Genesis 21:8-21 |
+Story | Hagar and Ishmael | the God who sees me, El Roi | Genesis 16:1-16; Genesis 21:8-21 | names-of-god.html#el-roi
 Story | Sodom and Gomorrah | Lot's wife, pillar of salt, Abraham pleads for Sodom | Genesis 18:16-19:29 |
 Story | The Binding of Isaac | Abraham sacrifices Isaac, Mount Moriah, God will provide a lamb | Genesis 22:1-19 | types-of-christ.html#isaac
 Story | Isaac and Rebekah | a wife for Isaac, Abraham's servant at the well | Genesis 24:1-67 |
 Story | Esau Sells His Birthright | bowl of stew, Jacob and Esau | Genesis 25:19-34 |
 Story | Jacob Steals the Blessing | Jacob deceives Isaac | Genesis 27:1-45 |
-Story | Jacob's Ladder | stairway to heaven, Bethel dream | Genesis 28:10-22 |
+Story | Jacob's Ladder | stairway to heaven, Bethel dream | Genesis 28:10-22 | worship.html#garden-and-patriarchs
 Story | Jacob Marries Leah and Rachel | Laban, seven years for Rachel | Genesis 29:1-30 |
 Story | Jacob Wrestles with God | Jacob becomes Israel, Peniel | Genesis 32:22-32 |
 Story | Joseph's Coat and His Brothers | coat of many colors, Joseph sold into slavery, Joseph's dreams | Genesis 37:1-36 | men-of-the-bible.html#joseph
-Story | Joseph and Potiphar's Wife | Joseph in prison | Genesis 39:1-23 |
-Story | Joseph Interprets Pharaoh's Dreams | seven years of famine, fat and thin cows | Genesis 41:1-57 |
+Story | Joseph and Potiphar's Wife | Joseph in prison | Genesis 39:1-23 | men-of-the-bible.html#joseph
+Story | Joseph Interprets Pharaoh's Dreams | seven years of famine, fat and thin cows | Genesis 41:1-57 | men-of-the-bible.html#joseph
 Story | Joseph Reveals Himself to His Brothers | you meant it for evil God meant it for good | Genesis 45:1-15; Genesis 50:15-21 | types-of-christ.html#joseph
 Story | Baby Moses in the Basket | Moses in the reeds, Pharaoh's daughter | Exodus 2:1-10 | men-of-the-bible.html#moses
 Story | The Burning Bush | I AM WHO I AM, Moses called, holy ground | Exodus 3:1-4:17 | names-of-god.html
@@ -118,16 +118,16 @@ Story | The Ten Commandments Given | Mount Sinai, tablets of stone, the law give
 Story | The Golden Calf | Aaron's calf, idol at Sinai, broken tablets | Exodus 32:1-35 | exodus-and-wilderness.html#golden-calf
 Story | The Tabernacle | ark of the covenant, holy of holies, tent of meeting | Exodus 25:1-40; Exodus 40:1-38 | types-of-christ.html#tabernacle
 Story | The Day of Atonement | scapegoat, Yom Kippur | Leviticus 16:1-34 | types-of-christ.html#scapegoat
-Story | The Priestly Blessing | the Lord bless you and keep you | Numbers 6:22-27 |
+Story | The Priestly Blessing | the Lord bless you and keep you | Numbers 6:22-27 | tabernacle-and-temple.html#the-priesthood
 Story | The Twelve Spies | Joshua and Caleb, giants in the land, forty years in the wilderness | Numbers 13:1-14:45 | exodus-and-wilderness.html#spies-and-unbelief
 Story | The Bronze Serpent | snake on a pole, fiery serpents | Numbers 21:4-9 | types-of-christ.html#bronze-serpent
 Story | Balaam's Donkey | talking donkey | Numbers 22:21-35 |
-Story | The Shema | hear O Israel, love the Lord your God with all your heart | Deuteronomy 6:4-9 |
+Story | The Shema | hear O Israel, love the Lord your God with all your heart | Deuteronomy 6:4-9 | exodus-and-wilderness.html#edge-of-the-land
 Story | Rahab and the Spies | scarlet cord | Joshua 2:1-24 | women-of-the-bible.html#rahab
 Story | Crossing the Jordan | memorial stones, twelve stones | Joshua 3:1-4:24 |
 Story | The Walls of Jericho | Joshua fought the battle of Jericho, walls fall down | Joshua 6:1-27 | men-of-the-bible.html#joshua
-Story | The Sun Stands Still | Joshua's long day | Joshua 10:1-15 |
-Story | Choose This Day Whom You Will Serve | as for me and my house | Joshua 24:14-15 |
+Story | The Sun Stands Still | Joshua's long day | Joshua 10:1-15 | men-of-the-bible.html#joshua
+Story | Choose This Day Whom You Will Serve | as for me and my house | Joshua 24:14-15 | men-of-the-bible.html#joshua
 Story | Deborah and Barak | Jael and Sisera, tent peg | Judges 4:1-5:31 | judges-of-israel.html#deborah
 Story | Gideon's Fleece | Gideon, wet fleece | Judges 6:1-40 | judges-of-israel.html#gideon
 Story | Gideon's 300 | trumpets and jars, lapping water | Judges 7:1-25 | judges-of-israel.html#gideon
@@ -142,13 +142,13 @@ Story | David and Goliath | giant, sling and stone, Philistine | 1 Samuel 17:1-5
 Story | David and Jonathan | covenant friendship | 1 Samuel 18:1-4; 1 Samuel 20:1-42 | friendship-and-community.html
 Story | David Spares Saul | cave at En Gedi, the Lord's anointed | 1 Samuel 24:1-22; 1 Samuel 26:1-25 |
 Story | Saul and the Medium of Endor | witch of Endor | 1 Samuel 28:3-25 |
-Story | David Dances before the Ark | ark brought to Jerusalem, Uzzah | 2 Samuel 6:1-23 |
+Story | David Dances before the Ark | ark brought to Jerusalem, Uzzah | 2 Samuel 6:1-23 | worship.html#tabernacle-and-temple
 Story | God's Covenant with David | Davidic covenant, your throne established forever | 2 Samuel 7:1-29 | covenants.html#davidic-covenant
 Story | David and Mephibosheth | kindness to Jonathan's son, the king's table | 2 Samuel 9:1-13 |
-Story | David and Bathsheba | Uriah the Hittite, David's sin | 2 Samuel 11:1-27 |
-Story | Nathan Confronts David | you are the man, the poor man's lamb | 2 Samuel 12:1-25 |
+Story | David and Bathsheba | Uriah the Hittite, David's sin | 2 Samuel 11:1-27 | kings-of-israel.html#david
+Story | Nathan Confronts David | you are the man, the poor man's lamb | 2 Samuel 12:1-25 | prayers-in-the-bible.html#david-repentance
 Story | David's Prayer of Repentance | create in me a clean heart, Psalm 51 | Psalms 51:1-19 | prayers-in-the-bible.html#david-repentance
-Story | Absalom's Rebellion | O Absalom my son | 2 Samuel 15:1-18:33 |
+Story | Absalom's Rebellion | O Absalom my son | 2 Samuel 15:1-18:33 | kings-of-israel.html#david
 Story | Solomon Asks for Wisdom | wisdom of Solomon | 1 Kings 3:1-15 | prayers-in-the-bible.html#solomon-wisdom
 Story | Solomon and the Two Mothers | cut the baby in half, Solomon's judgment | 1 Kings 3:16-28 | kings-of-israel.html#solomon
 Story | Solomon Dedicates the Temple | building the temple, Solomon's prayer | 1 Kings 8:1-66; 2 Chronicles 7:1-22 | tabernacle-and-temple.html#solomons-temple
@@ -168,15 +168,15 @@ Story | Horses and Chariots of Fire | open his eyes, those with us are more | 2 
 Story | Hezekiah and Sennacherib | Assyrian army, angel of the Lord struck the camp | 2 Kings 18:13-19:37; Isaiah 36:1-37:38 | kings-of-israel.html#hezekiah
 Story | Hezekiah's Illness | fifteen years added, shadow on the sundial | 2 Kings 20:1-11; Isaiah 38:1-22 | sickness-and-healing.html
 Story | Josiah Finds the Book of the Law | Josiah's reforms | 2 Kings 22:1-23:30 | kings-of-israel.html#josiah
-Story | The Fall of Jerusalem | exile to Babylon, Nebuchadnezzar destroys the temple | 2 Kings 25:1-30 |
+Story | The Fall of Jerusalem | exile to Babylon, Nebuchadnezzar destroys the temple | 2 Kings 25:1-30 | the-prophets.html#jeremiah
 Story | The Prayer of Jabez | enlarge my territory | 1 Chronicles 4:9-10 | prayers-in-the-bible.html#jabez
 Story | If My People Who Are Called by My Name | humble themselves and pray | 2 Chronicles 7:14 |
 Story | Rebuilding the Temple | return from exile, Zerubbabel | Ezra 3:1-13 | tabernacle-and-temple.html#second-temple
 Story | Nehemiah Rebuilds the Wall | walls of Jerusalem | Nehemiah 2:1-6:16 |
-Story | Ezra Reads the Law | the joy of the Lord is your strength | Nehemiah 8:1-18 |
+Story | Ezra Reads the Law | the joy of the Lord is your strength | Nehemiah 8:1-18 | gratitude-and-joy.html
 Story | For Such a Time as This | Esther and Mordecai | Esther 4:1-17 | women-of-the-bible.html#esther
-Story | Esther Goes before the King | if I perish I perish | Esther 5:1-14 |
-Story | Haman's Downfall | Haman hanged on his own gallows | Esther 7:1-10 |
+Story | Esther Goes before the King | if I perish I perish | Esther 5:1-14 | women-of-the-bible.html#esther
+Story | Haman's Downfall | Haman hanged on his own gallows | Esther 7:1-10 | feasts-of-israel.html#purim
 Story | Purim | | Esther 9:1-32 | feasts-of-israel.html#purim
 Teaching | The Feasts of Israel | appointed feasts, Jewish festivals, holy days, Leviticus 23 | Leviticus 23:1-44 | feasts-of-israel.html#overview
 Story | The Feast of Booths | Feast of Tabernacles, Sukkot, living water | Leviticus 23:33-43; John 7:37-39 | feasts-of-israel.html#booths
@@ -200,7 +200,7 @@ Story | Jonah and Nineveh | Jonah's anger, the vine | Jonah 3:1-4:11 | the-proph
 
 Story | The Genealogy of Jesus | family tree of Jesus | Matthew 1:1-17; Luke 3:23-38 |
 Story | The Annunciation | angel Gabriel visits Mary, let it be to me | Luke 1:26-38 | women-of-the-bible.html#mary-mother
-Story | Mary Visits Elizabeth | the Magnificat, my soul magnifies the Lord | Luke 1:39-56 |
+Story | Mary Visits Elizabeth | the Magnificat, my soul magnifies the Lord | Luke 1:39-56 | women-of-the-bible.html#mary-mother
 Story | The Birth of John the Baptist | Zechariah struck mute, Benedictus | Luke 1:5-25; Luke 1:57-80 |
 Story | The Birth of Jesus | Christmas, nativity, no room at the inn, manger, Bethlehem | Luke 2:1-20; Matthew 1:18-25 | prophecy-and-fulfillment.html#bethlehem
 Story | The Shepherds and the Angels | glory to God in the highest, good news of great joy | Luke 2:8-20 |
@@ -245,7 +245,7 @@ Story | Let the Little Children Come | Jesus blesses the children | Mark 10:13-1
 Story | The Rich Young Ruler | camel through the eye of a needle | Mark 10:17-31; Matthew 19:16-30; Luke 18:18-30 | greed-and-materialism.html
 Story | Zacchaeus | wee little man, sycamore tree, tax collector | Luke 19:1-10 |
 Story | The Greatest Commandment | love the Lord your God, love your neighbor as yourself | Matthew 22:34-40; Mark 12:28-34 |
-Story | Render to Caesar | taxes to Caesar | Matthew 22:15-22; Mark 12:13-17 |
+Story | Render to Caesar | taxes to Caesar | Matthew 22:15-22; Mark 12:13-17 | holy-week.html#teaching-in-the-temple
 Story | The Widow's Offering | widow's mite, two small coins | Mark 12:41-44; Luke 21:1-4 | money-and-generosity.html
 Story | Mary Anoints Jesus at Bethany | perfume, nard | John 12:1-8; Mark 14:3-9 | holy-week.html#anointing-at-bethany
 Story | The Triumphal Entry | Palm Sunday, hosanna, Jesus rides a donkey | Matthew 21:1-11; Mark 11:1-11; Luke 19:28-44; John 12:12-19 | prophecy-and-fulfillment.html#triumphal-entry
@@ -267,7 +267,7 @@ Story | The Resurrection | Easter, empty tomb, he is risen | Matthew 28:1-10; Ma
 Story | Mary Magdalene at the Tomb | Jesus appears to Mary | John 20:11-18 | women-of-the-bible.html#mary-magdalene
 Story | The Road to Emmaus | did not our hearts burn | Luke 24:13-35 | holy-week.html#resurrection
 Story | Doubting Thomas | my Lord and my God, put your finger here | John 20:24-29 | the-12-apostles.html#thomas
-Story | Jesus Restores Peter | do you love me, feed my sheep, breakfast on the beach | John 21:15-19 |
+Story | Jesus Restores Peter | do you love me, feed my sheep, breakfast on the beach | John 21:15-19 | men-of-the-bible.html#peter
 Story | The Great Commission | go and make disciples of all nations | Matthew 28:16-20; Mark 16:15 | the-church.html#great-commission
 Story | The Ascension | Jesus taken up into heaven | Acts 1:6-11; Luke 24:50-53 |
 Story | Pentecost | Holy Spirit comes, tongues of fire, Peter's sermon, 3,000 saved | Acts 2:1-47 | gifts-of-the-holy-spirit.html
@@ -281,9 +281,9 @@ Story | Paul and Barnabas Part Ways | John Mark, sharp disagreement, Barnabas an
 Story | The Conversion of Saul | road to Damascus, Paul's conversion, scales fell from his eyes | Acts 9:1-19 | men-of-the-bible.html#paul
 Story | Peter's Vision and Cornelius | sheet from heaven, unclean animals, gospel to the Gentiles | Acts 10:1-48 |
 Story | Peter Freed from Prison | angel frees Peter, Rhoda | Acts 12:1-19 | angels-and-demons.html#guardian-angels
-Story | Paul's First Missionary Journey | Paul and Barnabas | Acts 13:1-14:28 |
-Story | The Jerusalem Council | circumcision debate | Acts 15:1-35 |
-Story | Paul and Silas in Prison | Philippian jailer, singing in prison, earthquake, what must I do to be saved | Acts 16:16-40 |
+Story | Paul's First Missionary Journey | Paul and Barnabas | Acts 13:1-14:28 | leaders-of-the-early-church.html#barnabas
+Story | The Jerusalem Council | circumcision debate | Acts 15:1-35 | leaders-of-the-early-church.html#james-brother-of-jesus
+Story | Paul and Silas in Prison | Philippian jailer, singing in prison, earthquake, what must I do to be saved | Acts 16:16-40 | leaders-of-the-early-church.html#silas
 Story | Paul at Athens | Mars Hill, to an unknown god, Areopagus | Acts 17:16-34 | sharing-your-faith.html
 Story | Paul's Shipwreck | storm at sea, Malta, snake bite | Acts 27:1-28:10 |
 
@@ -293,7 +293,7 @@ Teaching | No Condemnation in Christ | there is therefore now no condemnation, s
 Teaching | Nothing Can Separate Us from God's Love | more than conquerors, if God is for us | Romans 8:31-39 |
 Teaching | All Things Work Together for Good | Romans 8:28 | Romans 8:28-30 | promises-of-god.html
 Teaching | A Living Sacrifice | renew your mind, be transformed, do not be conformed | Romans 12:1-2 | worship.html#overview
-Teaching | The Love Chapter | love is patient love is kind, faith hope and love | 1 Corinthians 13:1-13 |
+Teaching | The Love Chapter | love is patient love is kind, faith hope and love | 1 Corinthians 13:1-13 | fruits-of-the-spirit.html#love
 Teaching | The Body of Christ | many members one body, spiritual gifts | 1 Corinthians 12:1-31 | gifts-of-the-holy-spirit.html
 Teaching | The Resurrection Chapter | O death where is your sting | 1 Corinthians 15:1-58 | heaven-and-the-last-things.html#resurrection-of-the-body
 Teaching | A New Creation | the old has gone the new has come | 2 Corinthians 5:17-21 | identity-and-self-worth.html
@@ -307,10 +307,10 @@ Teaching | Do Not Be Anxious about Anything | peace that passes understanding | 
 Teaching | I Can Do All Things through Christ | contentment, secret of being content | Philippians 4:10-13 | envy-and-comparison.html
 Teaching | The Coming of the Lord | rapture, caught up in the clouds, dead in Christ will rise | 1 Thessalonians 4:13-18 | heaven-and-the-last-things.html#christs-return
 Teaching | All Scripture Is God-Breathed | inspiration of Scripture | 2 Timothy 3:14-17 | spiritual-disciplines.html
-Teaching | The Hall of Faith | faith chapter, faith is the assurance of things hoped for | Hebrews 11:1-40 |
+Teaching | The Hall of Faith | faith chapter, faith is the assurance of things hoped for | Hebrews 11:1-40 | words-of-salvation.html#faith
 Teaching | Run the Race | cloud of witnesses, looking to Jesus | Hebrews 12:1-3 |
 Teaching | Count It All Joy | trials, testing of your faith | James 1:2-18 | suffering.html
-Teaching | Faith without Works Is Dead | faith and works | James 2:14-26 |
+Teaching | Faith without Works Is Dead | faith and works | James 2:14-26 | words-of-salvation.html#faith
 Teaching | Taming the Tongue | the tongue is a fire | James 3:1-12 | anger.html
 Teaching | Always Be Ready to Give an Answer | reason for the hope, sharing your faith, evangelism, witnessing | 1 Peter 3:15 | sharing-your-faith.html
 Teaching | If We Confess Our Sins | he is faithful and just to forgive | 1 John 1:5-10 | unforgiveness-and-bitterness.html
@@ -329,7 +329,7 @@ Teaching | The Suffering Servant | by his wounds we are healed, he was pierced f
 Teaching | Plans to Prosper You | I know the plans I have for you | Jeremiah 29:11-14 | promises-of-god.html
 Teaching | The New Covenant | I will write my law on their hearts | Jeremiah 31:31-34 | covenants.html#new-covenant
 Teaching | His Mercies Are New Every Morning | great is your faithfulness | Lamentations 3:22-24 | grief-and-loss.html
-Teaching | Do Justice, Love Mercy, Walk Humbly | what does the Lord require | Micah 6:8 |
+Teaching | Do Justice, Love Mercy, Walk Humbly | what does the Lord require | Micah 6:8 | the-prophets.html#micah
 Teaching | Born in Bethlehem | ruler from Bethlehem | Micah 5:2 | prophecy-and-fulfillment.html#bethlehem
 Teaching | Bring the Whole Tithe | storehouse, test me in this | Malachi 3:8-12 | greed-and-materialism.html
 Teaching | The Letters to the Seven Churches | Ephesus, Laodicea, lukewarm, first love | Revelation 2:1-3:22 |
