@@ -47,7 +47,7 @@ def main():
               f"(from {data.get('scanned')} scanned; "
               f"{len(data.get('unknown', {}))} undetermined and left alone)")
 
-    total_removed = total_relabelled = tabs_dropped = files = 0
+    total_removed = total_relabelled = tabs_dropped = files = total_groups = 0
     per_channel = {}
 
     for name in sorted(os.listdir(DOCS)):
@@ -71,6 +71,8 @@ def main():
         text, removed, relabelled = vs.apply_filter(
             original, vs.BIBLE_STUDY_ALLOW, drop_ids)
         text, dropped_tab = vs.strip_empty_videos_tab(text)
+        text, groups = vs.strip_empty_video_groups(text)
+        total_groups += groups
 
         o, c = len(re.findall(r"<div\b", text)), len(re.findall(r"</div>", text))
         if o != c:
@@ -90,6 +92,7 @@ def main():
     print(f"  players removed        : {total_removed}")
     print(f"  labels corrected       : {total_relabelled}")
     print(f"  empty Videos tabs tidied: {tabs_dropped}")
+    print(f"  empty Videos groups tidied: {total_groups}")
     print("\n  removed by source:")
     for k, v in sorted(per_channel.items(), key=lambda x: -x[1]):
         print(f"    {k[:54]:56}{v:>5}")
