@@ -152,7 +152,7 @@ Story | Absalom's Rebellion | O Absalom my son | 2 Samuel 15:1-18:33 | kings-of-
 Story | Solomon Asks for Wisdom | wisdom of Solomon | 1 Kings 3:1-15 | prayers-in-the-bible.html#solomon-wisdom
 Story | Solomon and the Two Mothers | cut the baby in half, Solomon's judgment | 1 Kings 3:16-28 | kings-of-israel.html#solomon
 Story | Solomon Dedicates the Temple | building the temple, Solomon's prayer | 1 Kings 8:1-66; 2 Chronicles 7:1-22 | tabernacle-and-temple.html#solomons-temple
-Story | The Queen of Sheba | | 1 Kings 10:1-13 |
+Story | The Queen of Sheba | | 1 Kings 10:1-13 | kings-of-israel.html#solomon
 Story | The Kingdom Divides | Rehoboam and Jeroboam, ten tribes | 1 Kings 12:1-33 | kings-of-israel.html#rehoboam
 Story | Elijah Fed by Ravens | brook Cherith | 1 Kings 17:1-7 | men-of-the-bible.html#elijah
 Story | Elijah and the Widow of Zarephath | flour and oil that did not run out | 1 Kings 17:8-24 | the-prophets.html#elijah
@@ -170,7 +170,7 @@ Story | Hezekiah's Illness | fifteen years added, shadow on the sundial | 2 King
 Story | Josiah Finds the Book of the Law | Josiah's reforms | 2 Kings 22:1-23:30 | kings-of-israel.html#josiah
 Story | The Fall of Jerusalem | exile to Babylon, Nebuchadnezzar destroys the temple | 2 Kings 25:1-30 | the-prophets.html#jeremiah
 Story | The Prayer of Jabez | enlarge my territory | 1 Chronicles 4:9-10 | prayers-in-the-bible.html#jabez
-Story | If My People Who Are Called by My Name | humble themselves and pray | 2 Chronicles 7:14 |
+Story | If My People Who Are Called by My Name | humble themselves and pray | 2 Chronicles 7:14 | prayers-in-the-bible.html#daniel
 Story | Rebuilding the Temple | return from exile, Zerubbabel | Ezra 3:1-13 | tabernacle-and-temple.html#second-temple
 Story | Nehemiah Rebuilds the Wall | walls of Jerusalem | Nehemiah 2:1-6:16 |
 Story | Ezra Reads the Law | the joy of the Lord is your strength | Nehemiah 8:1-18 | gratitude-and-joy.html
@@ -190,7 +190,7 @@ Story | The Valley of Dry Bones | dry bones live | Ezekiel 37:1-14 | the-prophet
 Story | Daniel Refuses the King's Food | vegetables and water, Daniel's diet | Daniel 1:1-21 | men-of-the-bible.html#daniel
 Story | Nebuchadnezzar's Dream of the Statue | statue of gold silver bronze iron and clay | Daniel 2:1-49 | the-prophets.html#daniel
 Story | The Fiery Furnace | Shadrach Meshach and Abednego, fourth man in the fire | Daniel 3:1-30 | courage.html
-Story | Nebuchadnezzar's Madness | king eats grass like an ox | Daniel 4:1-37 |
+Story | Nebuchadnezzar's Madness | king eats grass like an ox | Daniel 4:1-37 | the-prophets.html#daniel
 Story | The Handwriting on the Wall | Belshazzar's feast, mene mene tekel | Daniel 5:1-31 | the-prophets.html#daniel
 Story | Daniel in the Lions' Den | lions den | Daniel 6:1-28 | men-of-the-bible.html#daniel
 Story | Daniel's Seventy Weeks | seventy sevens | Daniel 9:20-27 | prayers-in-the-bible.html#daniel
@@ -272,25 +272,25 @@ Story | The Great Commission | go and make disciples of all nations | Matthew 28
 Story | The Ascension | Jesus taken up into heaven | Acts 1:6-11; Luke 24:50-53 | life-of-jesus.html#ascension
 Story | Pentecost | Holy Spirit comes, tongues of fire, Peter's sermon, 3,000 saved | Acts 2:1-47 | gifts-of-the-holy-spirit.html
 Story | Peter and John Heal the Lame Man | silver and gold have I none, Beautiful Gate | Acts 3:1-26 |
-Story | Ananias and Sapphira | lying to the Holy Spirit | Acts 5:1-11 |
+Story | Ananias and Sapphira | lying to the Holy Spirit | Acts 5:1-11 | the-holy-spirit.html#overview
 Story | The Stoning of Stephen | first martyr | Acts 6:8-7:60 | prayers-in-the-bible.html#stephen
 Story | Philip and the Ethiopian | Ethiopian eunuch | Acts 8:26-40 | leaders-of-the-early-church.html#philip-the-evangelist
 Story | Lydia's Conversion | Lydia, seller of purple, first convert in Europe, the Macedonian call | Acts 16:11-15 | leaders-of-the-early-church.html#lydia
 Story | Priscilla and Aquila Teach Apollos | tentmakers, Apollos, the way of God more accurately | Acts 18:24-28 | leaders-of-the-early-church.html#apollos
 Story | Paul and Barnabas Part Ways | John Mark, sharp disagreement, Barnabas and Mark | Acts 15:36-41 | leaders-of-the-early-church.html#john-mark
 Story | The Conversion of Saul | road to Damascus, Paul's conversion, scales fell from his eyes | Acts 9:1-19 | men-of-the-bible.html#paul
-Story | Peter's Vision and Cornelius | sheet from heaven, unclean animals, gospel to the Gentiles | Acts 10:1-48 |
+Story | Peter's Vision and Cornelius | sheet from heaven, unclean animals, gospel to the Gentiles | Acts 10:1-48 | the-12-apostles.html#simon-peter
 Story | Peter Freed from Prison | angel frees Peter, Rhoda | Acts 12:1-19 | angels-and-demons.html#guardian-angels
 Story | Paul's First Missionary Journey | Paul and Barnabas | Acts 13:1-14:28 | leaders-of-the-early-church.html#barnabas
 Story | The Jerusalem Council | circumcision debate | Acts 15:1-35 | leaders-of-the-early-church.html#james-brother-of-jesus
 Story | Paul and Silas in Prison | Philippian jailer, singing in prison, earthquake, what must I do to be saved | Acts 16:16-40 | leaders-of-the-early-church.html#silas
 Story | Paul at Athens | Mars Hill, to an unknown god, Areopagus | Acts 17:16-34 | sharing-your-faith.html
-Story | Paul's Shipwreck | storm at sea, Malta, snake bite | Acts 27:1-28:10 |
+Story | Paul's Shipwreck | storm at sea, Malta, snake bite | Acts 27:1-28:10 | men-of-the-bible.html#paul
 
 Teaching | The Romans Road | all have sinned, the wages of sin is death, how to be saved | Romans 3:23; Romans 6:23; Romans 5:8; Romans 10:9-10 | the-gospel.html
 Teaching | Justified by Faith | no one is righteous, righteousness of God through faith | Romans 3:21-26; Romans 5:1-11 | the-gospel.html
 Teaching | No Condemnation in Christ | there is therefore now no condemnation, shame and guilt | Romans 8:1-4 | shame-and-guilt.html
-Teaching | Nothing Can Separate Us from God's Love | more than conquerors, if God is for us | Romans 8:31-39 |
+Teaching | Nothing Can Separate Us from God's Love | more than conquerors, if God is for us | Romans 8:31-39 | promises-of-god.html#victory
 Teaching | All Things Work Together for Good | Romans 8:28 | Romans 8:28-30 | promises-of-god.html
 Teaching | A Living Sacrifice | renew your mind, be transformed, do not be conformed | Romans 12:1-2 | worship.html#overview
 Teaching | The Love Chapter | love is patient love is kind, faith hope and love | 1 Corinthians 13:1-13 | fruits-of-the-spirit.html#love

@@ -51,6 +51,18 @@ for ref in re.findall(r"'(/[^']+\.(?:html|css|js|png))'", sw):
     if not os.path.exists(os.path.join(docs, ref.lstrip("/"))):
         problems["service worker caches a missing file"].append(ref)
 
+for p in pages:
+    if "i.ytimg.com/vi/" in open(p, encoding="utf-8").read():
+        problems["video thumbnail loads up front (use data-thumb, see add_video.py)"].append(os.path.basename(p))
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    from build_devotional_parts import stale
+    for name in stale(docs):
+        problems["devotional part out of date (build_devotional_parts.py)"].append(name)
+except FileNotFoundError:
+    pass
+
 print(f"{len(pages)} pages checked in {docs}")
 if problems:
     for k, v in problems.items():
