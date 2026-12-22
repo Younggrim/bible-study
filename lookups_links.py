@@ -15,6 +15,8 @@ PAGES = {
     "prayers-in-the-bible": "Prayers in the Bible", "miracles-of-jesus": "Miracles of Jesus",
     "parables-of-jesus": "Parables of Jesus", "prophecy-and-fulfillment": "Prophecy and Fulfillment",
     "covenants": "Covenants", "the-prophets": "The Prophets",
+    "feasts-of-israel": "Feasts of Israel", "heaven-and-the-last-things": "Heaven, Hell & the Last Things",
+    "leaders-of-the-early-church": "Leaders of the Early Church",
 }
 
 PEOPLE = {
@@ -41,7 +43,7 @@ PEOPLE = {
     "hannah_1400": ["women-of-the-bible#hannah", "prayers-in-the-bible#hannah"],
     "rahab_2388": ["women-of-the-bible#rahab"], "rachab_2385": ["women-of-the-bible#rahab"],
     "mary_1943": ["women-of-the-bible#mary-magdalene"], "abigail_26": ["women-of-the-bible#abigail"],
-    "priscilla_2370": ["women-of-the-bible#priscilla"],
+    "priscilla_2370": ["women-of-the-bible#priscilla", "leaders-of-the-early-church#priscilla-and-aquila"],
     # Kings and judges
     "saul_2478": ["kings-of-israel#saul"], "solomon_2762": ["kings-of-israel#solomon", "prayers-in-the-bible#solomon-wisdom"],
     "rehoboam_2412": ["kings-of-israel#rehoboam"], "jeroboam_872": ["kings-of-israel#jeroboam"],
@@ -53,7 +55,7 @@ PEOPLE = {
     # Types of Christ, prayers, miracles
     "melchisedec_1991": ["types-of-christ#melchizedek"], "isaac_616": ["types-of-christ#isaac"],
     "jonah_1689": ["types-of-christ#jonah", "the-prophets#jonah"], "jabez_675": ["prayers-in-the-bible#jabez"],
-    "stephen_2802": ["prayers-in-the-bible#stephen"], "lazarus_1812": ["miracles-of-jesus#raising-lazarus"],
+    "stephen_2802": ["prayers-in-the-bible#stephen", "leaders-of-the-early-church#stephen"], "lazarus_1812": ["miracles-of-jesus#raising-lazarus"],
     "jairus_711": ["miracles-of-jesus#jairus-daughter"], "noah_2210": ["covenants#noahic-covenant"],
     "adam_78": ["covenants#adamic-covenant"],
     # The Prophets
@@ -62,14 +64,25 @@ PEOPLE = {
     "amos_238": ["the-prophets#amos"], "obadiah_2226": ["the-prophets#obadiah"], "micah_2053": ["the-prophets#micah"],
     "nahum_2145": ["the-prophets#nahum"], "habakkuk_1334": ["the-prophets#habakkuk"], "zephaniah_3040": ["the-prophets#zephaniah"],
     "haggai_1349": ["the-prophets#haggai"], "zechariah_3016": ["the-prophets#zechariah"], "malachi_1899": ["the-prophets#malachi"],
+    # Leaders of the Early Church
+    "barnabas_1722": ["leaders-of-the-early-church#barnabas"], "silas_2740": ["leaders-of-the-early-church#silas"],
+    "timotheus_2863": ["leaders-of-the-early-church#timothy"], "titus_2869": ["leaders-of-the-early-church#titus"],
+    "luke_1836": ["leaders-of-the-early-church#luke"], "mark_1679": ["leaders-of-the-early-church#john-mark"],
+    "aquila_279": ["leaders-of-the-early-church#priscilla-and-aquila"], "apollos_276": ["leaders-of-the-early-church#apollos"],
+    "philip_2347": ["leaders-of-the-early-church#philip-the-evangelist"], "lydia_1837": ["leaders-of-the-early-church#lydia"],
+    "james_719": ["leaders-of-the-early-church#james-brother-of-jesus"],
 }
 
 TERMS = {
-    "apostles": ["the-12-apostles#importance"], "passover": ["types-of-christ#passover-lamb"],
+    "apostles": ["the-12-apostles#importance"], "passover": ["types-of-christ#passover-lamb", "feasts-of-israel#passover"],
     "mustard_seed": ["parables-of-jesus#mustard-seed"], "talent": ["parables-of-jesus#talents"],
     "samaritans": ["parables-of-jesus#good-samaritan"], "tax_collectors": ["parables-of-jesus#pharisee-tax-collector"],
     "pharisees": ["parables-of-jesus#pharisee-tax-collector"], "leprosy": ["miracles-of-jesus#healing-leper"],
-    "crucifixion": ["prophecy-and-fulfillment#crucifixion"], "atonement": ["types-of-christ#scapegoat"],
+    "crucifixion": ["prophecy-and-fulfillment#crucifixion"], "atonement": ["types-of-christ#scapegoat", "feasts-of-israel#day-of-atonement"],
+    "unleavened": ["feasts-of-israel#unleavened-bread"], "firstfruits": ["feasts-of-israel#firstfruits"],
+    "pentecost": ["feasts-of-israel#pentecost"], "tabernacles": ["feasts-of-israel#booths"],
+    "dedication": ["feasts-of-israel#hanukkah"], "sabbath": ["feasts-of-israel#sabbath"],
+    "feast_general": ["feasts-of-israel#overview"],
 }
 
 PLACES = {
@@ -78,6 +91,8 @@ PLACES = {
 
 # OT passage quoted in the NT -> study pages about that prophecy
 QUOTES = {
+    "Isaiah 25:8": ["heaven-and-the-last-things#resurrection-of-the-body"], "Hosea 13:14": ["heaven-and-the-last-things#resurrection-of-the-body"],
+    "Isaiah 66:24": ["heaven-and-the-last-things#hell"], "Daniel 7:13": ["heaven-and-the-last-things#christs-return"],
     "Isaiah 7:14": ["prophecy-and-fulfillment#virgin-birth"], "Micah 5:2": ["prophecy-and-fulfillment#bethlehem", "the-prophets#micah"],
     "Zechariah 9:9": ["prophecy-and-fulfillment#triumphal-entry", "the-prophets#zechariah"], "Psalms 41:9": ["prophecy-and-fulfillment#betrayed"],
     "Zechariah 11:12-13": ["prophecy-and-fulfillment#betrayed"], "Psalms 22:1": ["prophecy-and-fulfillment#crucifixion"],

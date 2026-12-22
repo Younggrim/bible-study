@@ -77,6 +77,12 @@ PAGE_DESCRIPTIONS = {
     "the-trinity.html": "What the Bible teaches about the Trinity: one God in three persons, Father, Son and Holy Spirit.",
     "unforgiveness-and-bitterness.html": "What the Bible says about unforgiveness and bitterness, and how the forgiveness of God makes forgiving others possible.",
     "women-of-the-bible.html": "Studies of women of the Bible, from Sarah, Ruth and Esther to Mary and Priscilla: courage, faith and devotion.",
+    "envy-and-comparison.html": "What the Bible says about envy and comparison: Cain, Saul and David, Asaph in Psalm 73, Jesus' word to Peter, the body of Christ, and the secret of contentment.",
+    "fear-of-man.html": "What the Bible says about the fear of man and people-pleasing: why craving approval is a snare, what Saul and Peter teach us, and how the fear of God sets us free.",
+    "feasts-of-israel.html": "The feasts of Israel: the Sabbath, Passover, Unleavened Bread, Firstfruits, Pentecost, Trumpets, the Day of Atonement and Booths, plus Purim and Hanukkah, and how each points to Christ.",
+    "heaven-and-the-last-things.html": "What the Bible teaches about the last things: death and the intermediate state, the resurrection of the body, Christ's return, the final judgment, heaven and hell, the main views of the millennium, and the new heavens and new earth.",
+    "leaders-of-the-early-church.html": "The leaders of the early church beyond the Twelve: Barnabas, Silas, Timothy, Titus, Luke, John Mark, Priscilla and Aquila, Apollos, Stephen, Philip, Lydia and James the brother of Jesus, and what their lives teach.",
+    "work-rest-and-burnout.html": "What the Bible says about work, rest and burnout: work as a calling from God, the gift of Sabbath rest, Elijah's exhaustion, Martha's distraction, and the rest Jesus offers the weary.",
 }
 
 FENCE = re.compile(r"\n?[ \t]*<!-- seo -->.*?<!-- /seo -->", re.S)
