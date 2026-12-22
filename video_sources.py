@@ -191,6 +191,7 @@ DROP_VIDEO_IDS = {
     "mT7ppmeQ-zc": "The Chosen 'We Need to Talk About Season 6' -- show update, not teaching",
     "eNlgR9RkaGw": "The Chosen 'Christmas Marathon' -- stream, not teaching",
     "1ncCCeYwTYc": "The Chosen 'Three Kings Christmas Episode' behind the scenes -- not teaching",
+    "eSOXprN_OUc": "GotQuestions 'What is general revelation and special revelation?' -- about revelation as a doctrine, not the Book of Revelation (was on revelation1; dropped 2026-12-22)",
 }
 
 FACADE_OPEN = '<div class="yt-facade"'

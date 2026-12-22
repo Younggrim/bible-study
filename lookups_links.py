@@ -20,6 +20,9 @@ PAGES = {
     "holy-week": "Holy Week & the Resurrection", "the-holy-spirit": "The Holy Spirit",
     "angels-and-demons": "Angels, Demons & Spiritual Warfare", "tabernacle-and-temple": "The Tabernacle & Temple",
     "the-church": "The Church & Its Ordinances",
+    "creation-and-the-fall": "Creation & the Fall", "exodus-and-wilderness": "The Exodus & Wilderness",
+    "names-of-jesus": "Names & Titles of Jesus", "sermon-on-the-mount": "The Sermon on the Mount",
+    "kingdom-of-god": "The Kingdom of God", "worship": "Worship",
 }
 
 PEOPLE = {
@@ -33,12 +36,12 @@ PEOPLE = {
     "simon_2746": ["the-12-apostles#simon-the-zealot"], "judas_1760": ["the-12-apostles#judas-iscariot", "holy-week#anointing-at-bethany"],
     # Men and women of the Bible
     "abraham_58": ["men-of-the-bible#abraham", "covenants#abrahamic-covenant"],
-    "moses_2108": ["men-of-the-bible#moses", "types-of-christ#moses", "prayers-in-the-bible#moses-intercession", "covenants#mosaic-covenant"],
+    "moses_2108": ["men-of-the-bible#moses", "types-of-christ#moses", "prayers-in-the-bible#moses-intercession", "covenants#mosaic-covenant", "exodus-and-wilderness#call-of-moses"],
     "david_994": ["men-of-the-bible#david", "kings-of-israel#david", "types-of-christ#david-shepherd-king", "prayers-in-the-bible#david-repentance", "covenants#davidic-covenant"],
     "joseph_1710": ["men-of-the-bible#joseph", "types-of-christ#joseph"],
     "daniel_975": ["men-of-the-bible#daniel", "prayers-in-the-bible#daniel", "the-prophets#daniel"],
     "elijah_1131": ["men-of-the-bible#elijah", "the-prophets#elijah"], "paul_2479": ["men-of-the-bible#paul"],
-    "joshua_1727": ["men-of-the-bible#joshua"],
+    "joshua_1727": ["men-of-the-bible#joshua", "exodus-and-wilderness#spies-and-unbelief"],
     "gideon_1314": ["men-of-the-bible#gideon", "judges-of-israel#gideon"],
     "ruth_2450": ["women-of-the-bible#ruth"], "esther_1343": ["women-of-the-bible#esther"],
     "mary_1938": ["women-of-the-bible#mary-mother"], "sarah_2473": ["women-of-the-bible#sarah"],
@@ -59,8 +62,8 @@ PEOPLE = {
     "melchisedec_1991": ["types-of-christ#melchizedek"], "isaac_616": ["types-of-christ#isaac"],
     "jonah_1689": ["types-of-christ#jonah", "the-prophets#jonah"], "jabez_675": ["prayers-in-the-bible#jabez"],
     "stephen_2802": ["prayers-in-the-bible#stephen", "leaders-of-the-early-church#stephen"], "lazarus_1812": ["miracles-of-jesus#raising-lazarus"],
-    "jairus_711": ["miracles-of-jesus#jairus-daughter"], "noah_2210": ["covenants#noahic-covenant"],
-    "adam_78": ["covenants#adamic-covenant"],
+    "jairus_711": ["miracles-of-jesus#jairus-daughter"], "noah_2210": ["covenants#noahic-covenant", "creation-and-the-fall#cain-to-babel"],
+    "adam_78": ["covenants#adamic-covenant", "creation-and-the-fall#adam-and-christ"],
     # The Prophets
     "elisha_1153": ["the-prophets#elisha"], "isaiah_617": ["the-prophets#isaiah"], "jeremiah_853": ["the-prophets#jeremiah"],
     "ezekiel_1237": ["the-prophets#ezekiel"], "hosea_1555": ["the-prophets#hosea"], "joel_1660": ["the-prophets#joel"],
@@ -82,6 +85,13 @@ PEOPLE = {
     # Angels and the temple
     "michael_2068": ["angels-and-demons#michael-and-gabriel"], "gabriel_1261": ["angels-and-demons#michael-and-gabriel"],
     "satan_2476": ["angels-and-demons#satan"], "zerubbabel_3054": ["tabernacle-and-temple#second-temple"],
+    # Creation and the Exodus
+    "eve_1231": ["creation-and-the-fall#the-temptation"], "cain_533": ["creation-and-the-fall#cain-to-babel"],
+    "abel_13": ["creation-and-the-fall#cain-to-babel"], "enoch_1192": ["creation-and-the-fall#cain-to-babel"],
+    "aaron_1": ["exodus-and-wilderness#golden-calf"], "miriam_2087": ["exodus-and-wilderness#red-sea"],
+    "caleb_537": ["exodus-and-wilderness#spies-and-unbelief"], "pharaoh_2331": ["exodus-and-wilderness#ten-plagues"],
+    "pharaoh_2330": ["exodus-and-wilderness#israel-in-egypt"], "zipporah_3095": ["exodus-and-wilderness#call-of-moses"],
+    "jethro_2431": ["exodus-and-wilderness#call-of-moses"],
 }
 
 TERMS = {
@@ -101,16 +111,28 @@ TERMS = {
 
 PLACES = {
     "bethlehem_218": ["prophecy-and-fulfillment#bethlehem"], "bethlehem_ephrathah_220": ["prophecy-and-fulfillment#bethlehem"],
+    "eden_354": ["creation-and-the-fall#eden-and-work"], "babel_150": ["creation-and-the-fall#cain-to-babel"],
+    "mount_sinai_855": ["exodus-and-wilderness#mount-sinai"], "nebo_883": ["exodus-and-wilderness#edge-of-the-land"],
+    "marah_765": ["exodus-and-wilderness#manna-and-water"], "rephidim_996": ["exodus-and-wilderness#manna-and-water"],
+    "mount_hor_842": ["exodus-and-wilderness#bronze-serpent"],
 }
 
 # OT passage quoted in the NT -> study pages about that prophecy
 QUOTES = {
+    "Genesis 1:27": ["creation-and-the-fall#marriage-at-creation"], "Genesis 2:24": ["creation-and-the-fall#marriage-at-creation"],
+    "Genesis 2:7": ["creation-and-the-fall#adam-and-christ"], "Exodus 3:6": ["exodus-and-wilderness#call-of-moses"],
+    "Deuteronomy 8:3": ["exodus-and-wilderness#manna-and-water"], "Exodus 12:46": ["exodus-and-wilderness#passover"],
+    "Deuteronomy 18:15": ["exodus-and-wilderness#edge-of-the-land", "names-of-jesus#prophet"],
+    "Psalms 110:1": ["names-of-jesus#lord"], "Psalms 2:7": ["names-of-jesus#son-of-god", "kingdom-of-god#the-promised-kingdom"],
+    "Isaiah 53:7": ["names-of-jesus#lamb-of-god"], "Isaiah 29:13": ["worship#worship-and-obedience"],
+    "Exodus 20:13": ["sermon-on-the-mount#anger"], "Exodus 20:14": ["sermon-on-the-mount#lust"],
+    "Deuteronomy 24:1": ["sermon-on-the-mount#divorce"], "Exodus 21:24": ["sermon-on-the-mount#retaliation-and-enemies"],
     "Psalms 118:22-23": ["holy-week#palm-sunday"], "Psalms 118:22": ["holy-week#palm-sunday"],
     "Isaiah 56:7": ["holy-week#cleansing-the-temple"], "Jeremiah 7:11": ["holy-week#cleansing-the-temple"],
     "Zechariah 13:7": ["holy-week#arrest-and-trials"], "Psalms 31:5": ["holy-week#crucifixion"],
     "Isaiah 25:8": ["heaven-and-the-last-things#resurrection-of-the-body"], "Hosea 13:14": ["heaven-and-the-last-things#resurrection-of-the-body"],
-    "Isaiah 66:24": ["heaven-and-the-last-things#hell"], "Daniel 7:13": ["heaven-and-the-last-things#christs-return"],
-    "Isaiah 7:14": ["prophecy-and-fulfillment#virgin-birth"], "Micah 5:2": ["prophecy-and-fulfillment#bethlehem", "the-prophets#micah"],
+    "Isaiah 66:24": ["heaven-and-the-last-things#hell"], "Daniel 7:13": ["heaven-and-the-last-things#christs-return", "names-of-jesus#son-of-man", "kingdom-of-god#the-promised-kingdom"],
+    "Isaiah 7:14": ["prophecy-and-fulfillment#virgin-birth", "names-of-jesus#immanuel"], "Micah 5:2": ["prophecy-and-fulfillment#bethlehem", "the-prophets#micah"],
     "Zechariah 9:9": ["prophecy-and-fulfillment#triumphal-entry", "the-prophets#zechariah", "holy-week#palm-sunday"], "Psalms 41:9": ["prophecy-and-fulfillment#betrayed"],
     "Zechariah 11:12-13": ["prophecy-and-fulfillment#betrayed", "holy-week#anointing-at-bethany"], "Psalms 22:1": ["prophecy-and-fulfillment#crucifixion", "holy-week#crucifixion"],
     "Psalms 22:18": ["prophecy-and-fulfillment#crucifixion"], "Zechariah 12:10": ["prophecy-and-fulfillment#pierced"],
@@ -121,7 +143,7 @@ QUOTES = {
     "Isaiah 42:1-4": ["prophecy-and-fulfillment#light-to-gentiles"], "Jeremiah 31:31-34": ["prophecy-and-fulfillment#new-covenant", "covenants#new-covenant"],
     "Jeremiah 31:33": ["prophecy-and-fulfillment#new-covenant"], "Jeremiah 31:34": ["prophecy-and-fulfillment#new-covenant"],
     "Genesis 12:3": ["covenants#abrahamic-covenant"], "Genesis 22:18": ["covenants#abrahamic-covenant"],
-    "2 Samuel 7:14": ["covenants#davidic-covenant"], "Exodus 12:46": ["types-of-christ#passover-lamb"],
+    "2 Samuel 7:14": ["covenants#davidic-covenant", "names-of-jesus#son-of-david"], "Exodus 12:46": ["types-of-christ#passover-lamb"],
     # The Prophets
     "Isaiah 6:9-10": ["the-prophets#isaiah"], "Isaiah 6:9": ["the-prophets#isaiah"], "Isaiah 40:3": ["the-prophets#isaiah"],
     "Isaiah 40:3-5": ["the-prophets#isaiah"], "Hosea 11:1": ["the-prophets#hosea"], "Hosea 6:6": ["the-prophets#hosea"],
