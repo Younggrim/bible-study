@@ -26,7 +26,7 @@ Parable | The Hidden Treasure | treasure in a field | Matthew 13:44 | parables-o
 Parable | The Pearl of Great Price | pearl of great value, merchant and the pearl | Matthew 13:45-46 | parables-of-jesus.html#pearl
 Parable | The Net | dragnet, fishing net | Matthew 13:47-50 | kingdom-of-god.html#parables-of-the-kingdom
 Parable | The Lost Sheep | ninety-nine sheep, 99 sheep | Luke 15:3-7; Matthew 18:12-14 | parables-of-jesus.html#lost-sheep
-Parable | The Lost Coin | woman and the lost coin | Luke 15:8-10 |
+Parable | The Lost Coin | woman and the lost coin | Luke 15:8-10 | parables-of-jesus.html#lost-coin
 Parable | The Prodigal Son | lost son, two sons, forgiving father, the father who ran | Luke 15:11-32 | parables-of-jesus.html#prodigal-son
 Parable | The Good Samaritan | who is my neighbor, love your neighbor | Luke 10:25-37 | parables-of-jesus.html#good-samaritan
 Parable | The Talents | bags of gold, faithful servants | Matthew 25:14-30 | parables-of-jesus.html#talents
@@ -39,52 +39,52 @@ Parable | The Unforgiving Servant | unmerciful servant, seventy times seven, how
 Parable | The Workers in the Vineyard | laborers in the vineyard, the last will be first | Matthew 20:1-16 | kingdom-of-god.html#parables-of-the-kingdom
 Parable | The Two Sons | two sons in the vineyard | Matthew 21:28-32 | holy-week.html#teaching-in-the-temple
 Parable | The Wicked Tenants | wicked vinedressers, tenants in the vineyard | Matthew 21:33-46; Mark 12:1-12; Luke 20:9-19 | holy-week.html#teaching-in-the-temple
-Parable | The Persistent Widow | unjust judge, pray and not lose heart | Luke 18:1-8 |
-Parable | The Friend at Midnight | persistent friend, bread at midnight | Luke 11:5-8 |
+Parable | The Persistent Widow | unjust judge, pray and not lose heart | Luke 18:1-8 | parables-of-jesus.html#persistent-widow
+Parable | The Friend at Midnight | persistent friend, bread at midnight | Luke 11:5-8 | parables-of-jesus.html#friend-at-midnight
 Parable | The Rich Man and Lazarus | Lazarus and the rich man, Abraham's bosom | Luke 16:19-31 | heaven-and-the-last-things.html#death-and-the-intermediate-state
-Parable | The Shrewd Manager | unjust steward, dishonest manager | Luke 16:1-13 |
-Parable | The Barren Fig Tree | fig tree with no fruit | Luke 13:6-9 |
-Parable | The Growing Seed | seed growing secretly | Mark 4:26-29 |
-Parable | The Two Debtors | moneylender and two debtors | Luke 7:41-43 |
+Parable | The Shrewd Manager | unjust steward, dishonest manager | Luke 16:1-13 | parables-of-jesus.html#shrewd-manager
+Parable | The Barren Fig Tree | fig tree with no fruit | Luke 13:6-9 | parables-of-jesus.html#barren-fig-tree
+Parable | The Growing Seed | seed growing secretly | Mark 4:26-29 | parables-of-jesus.html#growing-seed
+Parable | The Two Debtors | moneylender and two debtors | Luke 7:41-43 | parables-of-jesus.html#two-debtors
 Parable | The Wise and Foolish Builders | house on the rock, house on the sand | Matthew 7:24-27; Luke 6:46-49 | sermon-on-the-mount.html#two-ways
-Parable | New Wine in Old Wineskins | old wineskins, patch on an old garment | Matthew 9:16-17; Mark 2:21-22; Luke 5:36-39 |
-Parable | The Lamp under a Basket | lamp on a stand, let your light shine | Mark 4:21-25; Matthew 5:14-16 |
+Parable | New Wine in Old Wineskins | old wineskins, patch on an old garment | Matthew 9:16-17; Mark 2:21-22; Luke 5:36-39 | parables-of-jesus.html#new-wine
+Parable | The Lamp under a Basket | lamp on a stand, let your light shine | Mark 4:21-25; Matthew 5:14-16 | parables-of-jesus.html#lamp-under-basket
 Parable | The Sheep and the Goats | final judgment, the least of these | Matthew 25:31-46 | heaven-and-the-last-things.html#judgment
-Parable | The Faithful and Wise Servant | faithful servant, wicked servant | Matthew 24:45-51; Luke 12:42-48 |
+Parable | The Faithful and Wise Servant | faithful servant, wicked servant | Matthew 24:45-51; Luke 12:42-48 | parables-of-jesus.html#faithful-servant
 Parable | The Watchful Servants | be ready, thief in the night | Luke 12:35-40 | parables-of-jesus.html#ten-virgins
-Parable | Counting the Cost | tower builder, king going to war | Luke 14:25-33 |
-Parable | The Places at the Table | lowest seat, humble yourself at the feast | Luke 14:7-14 |
-Parable | The Unworthy Servants | we are unworthy servants | Luke 17:7-10 |
+Parable | Counting the Cost | tower builder, king going to war | Luke 14:25-33 | parables-of-jesus.html#counting-the-cost
+Parable | The Places at the Table | lowest seat, humble yourself at the feast | Luke 14:7-14 | parables-of-jesus.html#places-at-the-table
+Parable | The Unworthy Servants | we are unworthy servants | Luke 17:7-10 | parables-of-jesus.html#unworthy-servants
 
 Miracle | Water into Wine | wedding at Cana, first miracle | John 2:1-11 | miracles-of-jesus.html#water-to-wine
-Miracle | Healing the Official's Son | nobleman's son | John 4:46-54 |
+Miracle | Healing the Official's Son | nobleman's son | John 4:46-54 | miracles-of-jesus.html#officials-son
 Miracle | The Great Catch of Fish | miraculous catch, nets breaking, fishers of men | Luke 5:1-11; John 21:1-14 | miracles-of-jesus.html#great-catch
-Miracle | Healing Peter's Mother-in-Law | Peter's mother in law, fever | Mark 1:29-31; Matthew 8:14-15; Luke 4:38-39 |
+Miracle | Healing Peter's Mother-in-Law | Peter's mother in law, fever | Mark 1:29-31; Matthew 8:14-15; Luke 4:38-39 | miracles-of-jesus.html#peters-mother-in-law
 Miracle | Healing the Leper | leper cleansed, if you are willing | Mark 1:40-45; Matthew 8:1-4; Luke 5:12-16 | miracles-of-jesus.html#healing-leper
 Miracle | Healing the Paralytic | paralyzed man through the roof, four friends | Mark 2:1-12; Luke 5:17-26; Matthew 9:1-8 | miracles-of-jesus.html#healing-paralytic
-Miracle | The Centurion's Servant | centurion's faith, just say the word | Matthew 8:5-13; Luke 7:1-10 |
-Miracle | Raising the Widow's Son at Nain | widow of Nain | Luke 7:11-17 |
+Miracle | The Centurion's Servant | centurion's faith, just say the word | Matthew 8:5-13; Luke 7:1-10 | miracles-of-jesus.html#centurions-servant
+Miracle | Raising the Widow's Son at Nain | widow of Nain | Luke 7:11-17 | miracles-of-jesus.html#widow-of-nain
 Miracle | Calming the Storm | Jesus stills the storm, peace be still | Mark 4:35-41; Matthew 8:23-27; Luke 8:22-25 | miracles-of-jesus.html#calming-storm
 Miracle | Casting Out Legion | Gerasene demoniac, Gadarene, demons into pigs, swine | Mark 5:1-20; Luke 8:26-39; Matthew 8:28-34 | miracles-of-jesus.html#casting-out-legion
 Miracle | Raising Jairus' Daughter | Jairus, little girl get up, talitha cumi | Mark 5:21-43; Luke 8:40-56 | miracles-of-jesus.html#jairus-daughter
 Miracle | The Woman with the Issue of Blood | woman who touched his garment, hem of his robe, bleeding woman | Mark 5:25-34; Luke 8:43-48; Matthew 9:20-22 | miracles-of-jesus.html#woman-bleeding
-Miracle | Healing the Man with a Withered Hand | withered hand, healing on the Sabbath | Mark 3:1-6; Matthew 12:9-14; Luke 6:6-11 |
+Miracle | Healing the Man with a Withered Hand | withered hand, healing on the Sabbath | Mark 3:1-6; Matthew 12:9-14; Luke 6:6-11 | miracles-of-jesus.html#withered-hand
 Miracle | Feeding the 5,000 | five loaves and two fish, feeding the five thousand, loaves and fishes | John 6:1-14; Matthew 14:13-21; Mark 6:30-44; Luke 9:10-17 | miracles-of-jesus.html#feeding-5000
 Miracle | Walking on Water | Jesus walks on the sea, Peter walks on water | Matthew 14:22-33; Mark 6:45-52; John 6:16-21 | miracles-of-jesus.html#walking-on-water
-Miracle | The Syrophoenician Woman's Daughter | Canaanite woman, crumbs from the table | Mark 7:24-30; Matthew 15:21-28 |
-Miracle | Healing the Deaf Man | ephphatha, be opened | Mark 7:31-37 |
-Miracle | Feeding the 4,000 | seven loaves, feeding the four thousand | Mark 8:1-10; Matthew 15:32-39 |
-Miracle | Healing the Blind Man at Bethsaida | men like trees walking | Mark 8:22-26 |
+Miracle | The Syrophoenician Woman's Daughter | Canaanite woman, crumbs from the table | Mark 7:24-30; Matthew 15:21-28 | miracles-of-jesus.html#syrophoenician-daughter
+Miracle | Healing the Deaf Man | ephphatha, be opened | Mark 7:31-37 | miracles-of-jesus.html#deaf-man
+Miracle | Feeding the 4,000 | seven loaves, feeding the four thousand | Mark 8:1-10; Matthew 15:32-39 | miracles-of-jesus.html#feeding-4000
+Miracle | Healing the Blind Man at Bethsaida | men like trees walking | Mark 8:22-26 | miracles-of-jesus.html#blind-man-bethsaida
 Miracle | Healing the Boy with a Demon | I believe help my unbelief | Mark 9:14-29; Matthew 17:14-21; Luke 9:37-43 | doubt-and-unbelief.html
-Miracle | The Coin in the Fish's Mouth | temple tax | Matthew 17:24-27 |
+Miracle | The Coin in the Fish's Mouth | temple tax | Matthew 17:24-27 | miracles-of-jesus.html#coin-in-fish
 Miracle | Healing the Man Born Blind | I was blind but now I see, mud on his eyes, pool of Siloam | John 9:1-41 | miracles-of-jesus.html#healing-blind
-Miracle | Healing at the Pool of Bethesda | take up your mat and walk, 38 years | John 5:1-15 |
+Miracle | Healing at the Pool of Bethesda | take up your mat and walk, 38 years | John 5:1-15 | miracles-of-jesus.html#pool-of-bethesda
 Miracle | Healing the Ten Lepers | one came back to give thanks | Luke 17:11-19 | gratitude-and-joy.html
-Miracle | Healing the Crippled Woman | bent over woman, eighteen years | Luke 13:10-17 |
-Miracle | Blind Bartimaeus | son of David have mercy on me | Mark 10:46-52; Luke 18:35-43; Matthew 20:29-34 |
+Miracle | Healing the Crippled Woman | bent over woman, eighteen years | Luke 13:10-17 | miracles-of-jesus.html#crippled-woman
+Miracle | Blind Bartimaeus | son of David have mercy on me | Mark 10:46-52; Luke 18:35-43; Matthew 20:29-34 | miracles-of-jesus.html#bartimaeus
 Miracle | Raising Lazarus | Lazarus come out, Jesus wept, I am the resurrection | John 11:1-44 | miracles-of-jesus.html#raising-lazarus
 Miracle | Cursing the Fig Tree | withered fig tree | Mark 11:12-14; Mark 11:20-25; Matthew 21:18-22 | holy-week.html#cleansing-the-temple
-Miracle | Healing Malchus' Ear | servant's ear cut off | Luke 22:49-51; John 18:10-11 |
+Miracle | Healing Malchus' Ear | servant's ear cut off | Luke 22:49-51; John 18:10-11 | miracles-of-jesus.html#malchus-ear
 
 Story | Creation | in the beginning, six days, God created | Genesis 1:1-2:3 | creation-and-the-fall.html#the-six-days
 Story | Adam and Eve | Garden of Eden, creation of woman, first man | Genesis 2:4-25 | creation-and-the-fall.html#eden-and-work
@@ -95,14 +95,14 @@ Story | The Tower of Babel | confusion of languages | Genesis 11:1-9 | creation-
 Story | The Call of Abram | Abraham leaves Ur, I will make you a great nation | Genesis 12:1-9 | covenants.html#abrahamic-covenant
 Story | God's Covenant with Abraham | stars in the sky, counted as righteousness | Genesis 15:1-21 | covenants.html#abrahamic-covenant
 Story | Hagar and Ishmael | the God who sees me, El Roi | Genesis 16:1-16; Genesis 21:8-21 | names-of-god.html#el-roi
-Story | Sodom and Gomorrah | Lot's wife, pillar of salt, Abraham pleads for Sodom | Genesis 18:16-19:29 |
+Story | Sodom and Gomorrah | Lot's wife, pillar of salt, Abraham pleads for Sodom | Genesis 18:16-19:29 | the-patriarchs.html#abraham-and-lot
 Story | The Binding of Isaac | Abraham sacrifices Isaac, Mount Moriah, God will provide a lamb | Genesis 22:1-19 | types-of-christ.html#isaac
-Story | Isaac and Rebekah | a wife for Isaac, Abraham's servant at the well | Genesis 24:1-67 |
-Story | Esau Sells His Birthright | bowl of stew, Jacob and Esau | Genesis 25:19-34 |
-Story | Jacob Steals the Blessing | Jacob deceives Isaac | Genesis 27:1-45 |
-Story | Jacob's Ladder | stairway to heaven, Bethel dream | Genesis 28:10-22 | worship.html#garden-and-patriarchs
-Story | Jacob Marries Leah and Rachel | Laban, seven years for Rachel | Genesis 29:1-30 |
-Story | Jacob Wrestles with God | Jacob becomes Israel, Peniel | Genesis 32:22-32 |
+Story | Isaac and Rebekah | a wife for Isaac, Abraham's servant at the well | Genesis 24:1-67 | the-patriarchs.html#isaac-and-rebekah
+Story | Esau Sells His Birthright | bowl of stew, Jacob and Esau | Genesis 25:19-34 | the-patriarchs.html#birthright
+Story | Jacob Steals the Blessing | Jacob deceives Isaac | Genesis 27:1-45 | the-patriarchs.html#stolen-blessing
+Story | Jacob's Ladder | stairway to heaven, Bethel dream | Genesis 28:10-22 | the-patriarchs.html#jacobs-ladder
+Story | Jacob Marries Leah and Rachel | Laban, seven years for Rachel | Genesis 29:1-30 | the-patriarchs.html#leah-and-rachel
+Story | Jacob Wrestles with God | Jacob becomes Israel, Peniel | Genesis 32:22-32 | the-patriarchs.html#jacob-wrestles
 Story | Joseph's Coat and His Brothers | coat of many colors, Joseph sold into slavery, Joseph's dreams | Genesis 37:1-36 | men-of-the-bible.html#joseph
 Story | Joseph and Potiphar's Wife | Joseph in prison | Genesis 39:1-23 | men-of-the-bible.html#joseph
 Story | Joseph Interprets Pharaoh's Dreams | seven years of famine, fat and thin cows | Genesis 41:1-57 | men-of-the-bible.html#joseph
@@ -198,21 +198,21 @@ Story | Hosea and Gomer | unfaithful wife, Hosea buys back his wife | Hosea 1:1-
 Story | Jonah and the Big Fish | Jonah and the whale, Jonah runs from God | Jonah 1:1-2:10 | types-of-christ.html#jonah
 Story | Jonah and Nineveh | Jonah's anger, the vine | Jonah 3:1-4:11 | the-prophets.html#jonah
 
-Story | The Genealogy of Jesus | family tree of Jesus | Matthew 1:1-17; Luke 3:23-38 |
+Story | The Genealogy of Jesus | family tree of Jesus | Matthew 1:1-17; Luke 3:23-38 | life-of-jesus.html#genealogies
 Story | The Annunciation | angel Gabriel visits Mary, let it be to me | Luke 1:26-38 | women-of-the-bible.html#mary-mother
 Story | Mary Visits Elizabeth | the Magnificat, my soul magnifies the Lord | Luke 1:39-56 | women-of-the-bible.html#mary-mother
-Story | The Birth of John the Baptist | Zechariah struck mute, Benedictus | Luke 1:5-25; Luke 1:57-80 |
+Story | The Birth of John the Baptist | Zechariah struck mute, Benedictus | Luke 1:5-25; Luke 1:57-80 | life-of-jesus.html#birth-of-jesus
 Story | The Birth of Jesus | Christmas, nativity, no room at the inn, manger, Bethlehem | Luke 2:1-20; Matthew 1:18-25 | prophecy-and-fulfillment.html#bethlehem
-Story | The Shepherds and the Angels | glory to God in the highest, good news of great joy | Luke 2:8-20 |
-Story | The Wise Men | Magi, star of Bethlehem, gold frankincense and myrrh | Matthew 2:1-12 |
-Story | The Flight to Egypt | Herod kills the babies, escape to Egypt | Matthew 2:13-23 |
+Story | The Shepherds and the Angels | glory to God in the highest, good news of great joy | Luke 2:8-20 | life-of-jesus.html#birth-of-jesus
+Story | The Wise Men | Magi, star of Bethlehem, gold frankincense and myrrh | Matthew 2:1-12 | life-of-jesus.html#birth-of-jesus
+Story | The Flight to Egypt | Herod kills the babies, escape to Egypt | Matthew 2:13-23 | life-of-jesus.html#birth-of-jesus
 Story | Jesus Presented at the Temple | Simeon and Anna, Nunc Dimittis | Luke 2:22-40 | aging-and-finishing-well.html
-Story | The Boy Jesus in the Temple | my Father's house, Jesus at twelve | Luke 2:41-52 |
-Story | John the Baptist Prepares the Way | voice crying in the wilderness, brood of vipers, repent | Matthew 3:1-12; Luke 3:1-20 |
+Story | The Boy Jesus in the Temple | my Father's house, Jesus at twelve | Luke 2:41-52 | life-of-jesus.html#childhood
+Story | John the Baptist Prepares the Way | voice crying in the wilderness, brood of vipers, repent | Matthew 3:1-12; Luke 3:1-20 | life-of-jesus.html#john-the-baptist
 Story | The Baptism of Jesus | this is my beloved Son, dove, Jesus baptized | Matthew 3:13-17; Mark 1:9-11; Luke 3:21-22 | the-trinity.html
 Story | The Temptation of Jesus | Jesus tempted in the wilderness, forty days, man shall not live by bread alone | Matthew 4:1-11; Luke 4:1-13 | temptation.html
 Story | Jesus Calls the First Disciples | fishers of men, follow me | Matthew 4:18-22; Mark 1:16-20 | the-12-apostles.html
-Story | Jesus Rejected at Nazareth | the Spirit of the Lord is upon me, a prophet without honor | Luke 4:16-30 |
+Story | Jesus Rejected at Nazareth | the Spirit of the Lord is upon me, a prophet without honor | Luke 4:16-30 | life-of-jesus.html#rejected-at-nazareth
 Story | Jesus Clears the Temple | money changers, den of thieves, cleansing the temple | John 2:13-22; Matthew 21:12-17 | tabernacle-and-temple.html#christ-the-true-temple
 Story | Jesus and Nicodemus | born again, born of water and the Spirit | John 3:1-21 | the-holy-spirit.html#regeneration
 Story | For God So Loved the World | John 3:16 | John 3:16-17 | the-gospel.html
@@ -229,22 +229,22 @@ Story | Ask, Seek, Knock | ask and it will be given | Matthew 7:7-11 | sermon-on
 Story | The Golden Rule | do unto others | Matthew 7:12; Luke 6:31 | sermon-on-the-mount.html#ask-seek-knock
 Story | The Narrow Gate | narrow road, wide gate | Matthew 7:13-14 | sermon-on-the-mount.html#two-ways
 Story | The Calling of Matthew | Levi the tax collector, I came to call sinners | Matthew 9:9-13; Mark 2:13-17; Luke 5:27-32 | the-12-apostles.html#matthew
-Story | Jesus Sends Out the Twelve | the harvest is plentiful, sheep among wolves | Matthew 10:1-42; Matthew 9:35-38 |
+Story | Jesus Sends Out the Twelve | the harvest is plentiful, sheep among wolves | Matthew 10:1-42; Matthew 9:35-38 | life-of-jesus.html#the-twelve
 Story | Come to Me, All Who Are Weary | my yoke is easy, rest for your souls | Matthew 11:28-30 | work-rest-and-burnout.html
-Story | The Sinful Woman Anoints Jesus | woman with the alabaster jar at Simon's house | Luke 7:36-50 |
+Story | The Sinful Woman Anoints Jesus | woman with the alabaster jar at Simon's house | Luke 7:36-50 | life-of-jesus.html#sinful-woman
 Story | Mary and Martha | Martha distracted, the one thing needed | Luke 10:38-42 | work-rest-and-burnout.html
 Teaching | Sabbath Rest | rest from work, the Sabbath was made for man, burnout, weary | Exodus 20:8-11; Mark 2:27; Hebrews 4:9-10 | work-rest-and-burnout.html
 Teaching | The Fear of Man Lays a Snare | people-pleasing, approval of man, whoever trusts in the LORD is safe | Proverbs 29:25; Galatians 1:10 | fear-of-man.html
 Teaching | Envy and the Prosperity of the Wicked | envy, jealousy, comparison, my feet almost slipped | Psalm 73:1-28 | envy-and-comparison.html
 Story | Peter's Confession | you are the Christ, upon this rock, keys of the kingdom | Matthew 16:13-20; Mark 8:27-30 | the-12-apostles.html#simon-peter
-Story | Take Up Your Cross | deny yourself, lose your life to find it | Matthew 16:24-26; Luke 9:23-25; Mark 8:34-38 |
-Story | The Transfiguration | Moses and Elijah on the mountain, Jesus' face shone | Matthew 17:1-13; Mark 9:2-13; Luke 9:28-36 |
-Story | The Woman Caught in Adultery | let him who is without sin cast the first stone, go and sin no more | John 8:1-11 |
+Story | Take Up Your Cross | deny yourself, lose your life to find it | Matthew 16:24-26; Luke 9:23-25; Mark 8:34-38 | life-of-jesus.html#peters-confession
+Story | The Transfiguration | Moses and Elijah on the mountain, Jesus' face shone | Matthew 17:1-13; Mark 9:2-13; Luke 9:28-36 | life-of-jesus.html#transfiguration
+Story | The Woman Caught in Adultery | let him who is without sin cast the first stone, go and sin no more | John 8:1-11 | life-of-jesus.html#woman-caught-in-adultery
 Story | The Good Shepherd | I am the good shepherd, lays down his life for the sheep | John 10:1-18 | i-am-statements.html#good-shepherd
 Story | Let the Little Children Come | Jesus blesses the children | Mark 10:13-16; Matthew 19:13-15 | kingdom-of-god.html#entering-the-kingdom
 Story | The Rich Young Ruler | camel through the eye of a needle | Mark 10:17-31; Matthew 19:16-30; Luke 18:18-30 | greed-and-materialism.html
-Story | Zacchaeus | wee little man, sycamore tree, tax collector | Luke 19:1-10 |
-Story | The Greatest Commandment | love the Lord your God, love your neighbor as yourself | Matthew 22:34-40; Mark 12:28-34 |
+Story | Zacchaeus | wee little man, sycamore tree, tax collector | Luke 19:1-10 | life-of-jesus.html#zacchaeus
+Story | The Greatest Commandment | love the Lord your God, love your neighbor as yourself | Matthew 22:34-40; Mark 12:28-34 | life-of-jesus.html#greatest-commandment
 Story | Render to Caesar | taxes to Caesar | Matthew 22:15-22; Mark 12:13-17 | holy-week.html#teaching-in-the-temple
 Story | The Widow's Offering | widow's mite, two small coins | Mark 12:41-44; Luke 21:1-4 | money-and-generosity.html
 Story | Mary Anoints Jesus at Bethany | perfume, nard | John 12:1-8; Mark 14:3-9 | holy-week.html#anointing-at-bethany
@@ -254,7 +254,7 @@ Story | Jesus Washes the Disciples' Feet | foot washing, servant leadership | Jo
 Story | The Last Supper | Lord's Supper, communion, this is my body, do this in remembrance | Matthew 26:17-30; Luke 22:7-23; Mark 14:12-26; 1 Corinthians 11:23-26 | covenants.html#new-covenant
 Story | The Upper Room Discourse | let not your hearts be troubled, I am the way the truth and the life, the Helper | John 14:1-31 | i-am-statements.html#way-truth-life
 Story | The Vine and the Branches | I am the true vine, abide in me | John 15:1-17 | i-am-statements.html#true-vine
-Story | Jesus' High Priestly Prayer | that they may be one | John 17:1-26 |
+Story | Jesus' High Priestly Prayer | that they may be one | John 17:1-26 | life-of-jesus.html#high-priestly-prayer
 Story | Jesus Prays in Gethsemane | not my will but yours, Garden of Gethsemane | Matthew 26:36-46; Luke 22:39-46; Mark 14:32-42 | prayers-in-the-bible.html#gethsemane
 Story | Judas Betrays Jesus | kiss of Judas, thirty pieces of silver, arrest of Jesus | Matthew 26:14-16; Matthew 26:47-56; John 18:1-11 | the-12-apostles.html#judas-iscariot
 Story | Peter Denies Jesus | rooster crows, three denials | Matthew 26:69-75; Luke 22:54-62; John 18:15-27 | holy-week.html#arrest-and-trials
@@ -269,7 +269,7 @@ Story | The Road to Emmaus | did not our hearts burn | Luke 24:13-35 | holy-week
 Story | Doubting Thomas | my Lord and my God, put your finger here | John 20:24-29 | the-12-apostles.html#thomas
 Story | Jesus Restores Peter | do you love me, feed my sheep, breakfast on the beach | John 21:15-19 | men-of-the-bible.html#peter
 Story | The Great Commission | go and make disciples of all nations | Matthew 28:16-20; Mark 16:15 | the-church.html#great-commission
-Story | The Ascension | Jesus taken up into heaven | Acts 1:6-11; Luke 24:50-53 |
+Story | The Ascension | Jesus taken up into heaven | Acts 1:6-11; Luke 24:50-53 | life-of-jesus.html#ascension
 Story | Pentecost | Holy Spirit comes, tongues of fire, Peter's sermon, 3,000 saved | Acts 2:1-47 | gifts-of-the-holy-spirit.html
 Story | Peter and John Heal the Lame Man | silver and gold have I none, Beautiful Gate | Acts 3:1-26 |
 Story | Ananias and Sapphira | lying to the Holy Spirit | Acts 5:1-11 |

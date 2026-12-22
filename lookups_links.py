@@ -23,11 +23,12 @@ PAGES = {
     "creation-and-the-fall": "Creation & the Fall", "exodus-and-wilderness": "The Exodus & Wilderness",
     "names-of-jesus": "Names & Titles of Jesus", "sermon-on-the-mount": "The Sermon on the Mount",
     "kingdom-of-god": "The Kingdom of God", "worship": "Worship",
+    "life-of-jesus": "The Life of Jesus", "the-patriarchs": "The Patriarchs",
 }
 
 PEOPLE = {
     # The 12 Apostles
-    "peter_2745": ["the-12-apostles#simon-peter", "men-of-the-bible#peter"],
+    "peter_2745": ["the-12-apostles#simon-peter", "men-of-the-bible#peter", "life-of-jesus#peters-confession"],
     "andrew_264": ["the-12-apostles#andrew"], "james_717": ["the-12-apostles#james"],
     "john_1677": ["the-12-apostles#john"], "philip_2344": ["the-12-apostles#philip"],
     "bartholomew_405": ["the-12-apostles#bartholomew"], "nathanael_2158": ["the-12-apostles#bartholomew"],
@@ -35,7 +36,7 @@ PEOPLE = {
     "james_718": ["the-12-apostles#james-son-of-alphaeus"], "lebbaeus_1815": ["the-12-apostles#thaddaeus"],
     "simon_2746": ["the-12-apostles#simon-the-zealot"], "judas_1760": ["the-12-apostles#judas-iscariot", "holy-week#anointing-at-bethany"],
     # Men and women of the Bible
-    "abraham_58": ["men-of-the-bible#abraham", "covenants#abrahamic-covenant"],
+    "abraham_58": ["men-of-the-bible#abraham", "covenants#abrahamic-covenant", "the-patriarchs#call-of-abram"],
     "moses_2108": ["men-of-the-bible#moses", "types-of-christ#moses", "prayers-in-the-bible#moses-intercession", "covenants#mosaic-covenant", "exodus-and-wilderness#call-of-moses"],
     "david_994": ["men-of-the-bible#david", "kings-of-israel#david", "types-of-christ#david-shepherd-king", "prayers-in-the-bible#david-repentance", "covenants#davidic-covenant"],
     "joseph_1710": ["men-of-the-bible#joseph", "types-of-christ#joseph"],
@@ -44,7 +45,7 @@ PEOPLE = {
     "joshua_1727": ["men-of-the-bible#joshua", "exodus-and-wilderness#spies-and-unbelief"],
     "gideon_1314": ["men-of-the-bible#gideon", "judges-of-israel#gideon"],
     "ruth_2450": ["women-of-the-bible#ruth"], "esther_1343": ["women-of-the-bible#esther"],
-    "mary_1938": ["women-of-the-bible#mary-mother"], "sarah_2473": ["women-of-the-bible#sarah"],
+    "mary_1938": ["women-of-the-bible#mary-mother", "life-of-jesus#birth-of-jesus"], "sarah_2473": ["women-of-the-bible#sarah", "the-patriarchs#covenant-and-circumcision"],
     "deborah_997": ["women-of-the-bible#deborah", "judges-of-israel#deborah"],
     "hannah_1400": ["women-of-the-bible#hannah", "prayers-in-the-bible#hannah"],
     "rahab_2388": ["women-of-the-bible#rahab"], "rachab_2385": ["women-of-the-bible#rahab"],
@@ -59,7 +60,7 @@ PEOPLE = {
     "shamgar_2534": ["judges-of-israel#shamgar"], "barak_401": ["judges-of-israel#deborah"],
     "jephthah_839": ["judges-of-israel#jephthah"], "samson_2468": ["judges-of-israel#samson"],
     # Types of Christ, prayers, miracles
-    "melchisedec_1991": ["types-of-christ#melchizedek"], "isaac_616": ["types-of-christ#isaac"],
+    "melchisedec_1991": ["types-of-christ#melchizedek"], "isaac_616": ["types-of-christ#isaac", "the-patriarchs#binding-of-isaac"],
     "jonah_1689": ["types-of-christ#jonah", "the-prophets#jonah"], "jabez_675": ["prayers-in-the-bible#jabez"],
     "stephen_2802": ["prayers-in-the-bible#stephen", "leaders-of-the-early-church#stephen"], "lazarus_1812": ["miracles-of-jesus#raising-lazarus"],
     "jairus_711": ["miracles-of-jesus#jairus-daughter"], "noah_2210": ["covenants#noahic-covenant", "creation-and-the-fall#cain-to-babel"],
@@ -92,6 +93,19 @@ PEOPLE = {
     "caleb_537": ["exodus-and-wilderness#spies-and-unbelief"], "pharaoh_2331": ["exodus-and-wilderness#ten-plagues"],
     "pharaoh_2330": ["exodus-and-wilderness#israel-in-egypt"], "zipporah_3095": ["exodus-and-wilderness#call-of-moses"],
     "jethro_2431": ["exodus-and-wilderness#call-of-moses"],
+    # The Patriarchs (Jacob the patriarch is israel_682; Judah's Tamar is tamar_2821)
+    "israel_682": ["the-patriarchs#jacob-wrestles"], "esau_1216": ["the-patriarchs#birthright"],
+    "rebekah_2401": ["the-patriarchs#isaac-and-rebekah"], "rachel_2386": ["the-patriarchs#leah-and-rachel"],
+    "leah_1813": ["the-patriarchs#leah-and-rachel"], "laban_1803": ["the-patriarchs#leah-and-rachel"],
+    "lot_1830": ["the-patriarchs#abraham-and-lot"], "hagar_1348": ["the-patriarchs#hagar-and-ishmael"],
+    "ishmael_630": ["the-patriarchs#hagar-and-ishmael"], "judah_1751": ["the-patriarchs#judah-and-tamar"],
+    "tamar_2821": ["the-patriarchs#judah-and-tamar"],
+    # Life of Jesus and the miracles
+    "john_1676": ["life-of-jesus#john-the-baptist"], "zacharias_2971": ["life-of-jesus#birth-of-jesus"],
+    "elisabeth_1152": ["life-of-jesus#birth-of-jesus"], "joseph_1715": ["life-of-jesus#birth-of-jesus"],
+    "herod_1504": ["life-of-jesus#birth-of-jesus"], "zacchaeus_2961": ["life-of-jesus#zacchaeus"],
+    "simeon_2742": ["life-of-jesus#birth-of-jesus"], "anna_268": ["life-of-jesus#birth-of-jesus"],
+    "bartimaeus_406": ["miracles-of-jesus#bartimaeus"], "malchus_1916": ["miracles-of-jesus#malchus-ear"],
 }
 
 TERMS = {
@@ -107,14 +121,21 @@ TERMS = {
     "sanhedrin": ["holy-week#arrest-and-trials"], "high_priest": ["tabernacle-and-temple#the-priesthood"],
     "priests": ["tabernacle-and-temple#the-priesthood"], "levites": ["tabernacle-and-temple#the-priesthood"],
     "elders_church": ["the-church#elders-and-pastors"], "deacons": ["the-church#deacons"],
+    "centurion": ["miracles-of-jesus#centurions-servant"],
 }
 
 PLACES = {
-    "bethlehem_218": ["prophecy-and-fulfillment#bethlehem"], "bethlehem_ephrathah_220": ["prophecy-and-fulfillment#bethlehem"],
+    "bethlehem_218": ["prophecy-and-fulfillment#bethlehem", "life-of-jesus#birth-of-jesus"], "bethlehem_ephrathah_220": ["prophecy-and-fulfillment#bethlehem"],
     "eden_354": ["creation-and-the-fall#eden-and-work"], "babel_150": ["creation-and-the-fall#cain-to-babel"],
     "mount_sinai_855": ["exodus-and-wilderness#mount-sinai"], "nebo_883": ["exodus-and-wilderness#edge-of-the-land"],
     "marah_765": ["exodus-and-wilderness#manna-and-water"], "rephidim_996": ["exodus-and-wilderness#manna-and-water"],
     "mount_hor_842": ["exodus-and-wilderness#bronze-serpent"],
+    "bethesda_205": ["miracles-of-jesus#pool-of-bethesda"], "nazareth_878": ["life-of-jesus#rejected-at-nazareth"],
+    "capernaum_274": ["life-of-jesus#galilean-ministry"], "bethel_202": ["the-patriarchs#jacobs-ladder"],
+    "peniel_930": ["the-patriarchs#jacob-wrestles"], "penuel_931": ["the-patriarchs#jacob-wrestles"],
+    "sodom_1107": ["the-patriarchs#abraham-and-lot"], "gomorrah_489": ["the-patriarchs#abraham-and-lot"],
+    "moriah_821": ["the-patriarchs#binding-of-isaac"], "haran_527": ["the-patriarchs#call-of-abram"],
+    "machpelah_748": ["the-patriarchs#isaac-and-rebekah"],
 }
 
 # OT passage quoted in the NT -> study pages about that prophecy
