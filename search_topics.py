@@ -199,14 +199,14 @@ Story | Jonah and the Big Fish | Jonah and the whale, Jonah runs from God | Jona
 Story | Jonah and Nineveh | Jonah's anger, the vine | Jonah 3:1-4:11 | the-prophets.html#jonah
 
 Story | The Genealogy of Jesus | family tree of Jesus | Matthew 1:1-17; Luke 3:23-38 | life-of-jesus.html#genealogies
-Story | The Annunciation | angel Gabriel visits Mary, let it be to me | Luke 1:26-38 | women-of-the-bible.html#mary-mother
+Story | The Annunciation | angel Gabriel visits Mary, let it be to me | Luke 1:26-38 | advent-and-the-incarnation.html#annunciation
 Story | Mary Visits Elizabeth | the Magnificat, my soul magnifies the Lord | Luke 1:39-56 | women-of-the-bible.html#mary-mother
-Story | The Birth of John the Baptist | Zechariah struck mute, Benedictus | Luke 1:5-25; Luke 1:57-80 | life-of-jesus.html#birth-of-jesus
+Story | The Birth of John the Baptist | Zechariah struck mute, Benedictus | Luke 1:5-25; Luke 1:57-80 | advent-and-the-incarnation.html#zechariah-and-elizabeth
 Story | The Birth of Jesus | Christmas, nativity, no room at the inn, manger, Bethlehem | Luke 2:1-20; Matthew 1:18-25 | prophecy-and-fulfillment.html#bethlehem
-Story | The Shepherds and the Angels | glory to God in the highest, good news of great joy | Luke 2:8-20 | life-of-jesus.html#birth-of-jesus
-Story | The Wise Men | Magi, star of Bethlehem, gold frankincense and myrrh | Matthew 2:1-12 | life-of-jesus.html#birth-of-jesus
+Story | The Shepherds and the Angels | glory to God in the highest, good news of great joy | Luke 2:8-20 | advent-and-the-incarnation.html#shepherds-and-angels
+Story | The Wise Men | Magi, star of Bethlehem, gold frankincense and myrrh | Matthew 2:1-12 | advent-and-the-incarnation.html#magi-and-herod
 Story | The Flight to Egypt | Herod kills the babies, escape to Egypt | Matthew 2:13-23 | life-of-jesus.html#birth-of-jesus
-Story | Jesus Presented at the Temple | Simeon and Anna, Nunc Dimittis | Luke 2:22-40 | aging-and-finishing-well.html
+Story | Jesus Presented at the Temple | Simeon and Anna, Nunc Dimittis | Luke 2:22-40 | advent-and-the-incarnation.html#simeon-and-anna
 Story | The Boy Jesus in the Temple | my Father's house, Jesus at twelve | Luke 2:41-52 | life-of-jesus.html#childhood
 Story | John the Baptist Prepares the Way | voice crying in the wilderness, brood of vipers, repent | Matthew 3:1-12; Luke 3:1-20 | life-of-jesus.html#john-the-baptist
 Story | The Baptism of Jesus | this is my beloved Son, dove, Jesus baptized | Matthew 3:13-17; Mark 1:9-11; Luke 3:21-22 | the-trinity.html
@@ -307,7 +307,7 @@ Teaching | Do Not Be Anxious about Anything | peace that passes understanding | 
 Teaching | I Can Do All Things through Christ | contentment, secret of being content | Philippians 4:10-13 | envy-and-comparison.html
 Teaching | The Coming of the Lord | rapture, caught up in the clouds, dead in Christ will rise | 1 Thessalonians 4:13-18 | heaven-and-the-last-things.html#christs-return
 Teaching | All Scripture Is God-Breathed | inspiration of Scripture | 2 Timothy 3:14-17 | spiritual-disciplines.html
-Teaching | The Hall of Faith | faith chapter, faith is the assurance of things hoped for | Hebrews 11:1-40 | words-of-salvation.html#faith
+Teaching | The Hall of Faith | faith chapter, faith is the assurance of things hoped for | Hebrews 11:1-40 | heroes-of-faith.html#overview
 Teaching | Run the Race | cloud of witnesses, looking to Jesus | Hebrews 12:1-3 | aging-and-finishing-well.html#finishing-the-race
 Teaching | Count It All Joy | trials, testing of your faith | James 1:2-18 | suffering.html
 Teaching | Faith without Works Is Dead | faith and works | James 2:14-26 | words-of-salvation.html#faith
@@ -354,7 +354,7 @@ Teaching | The Five Offerings | burnt offering, grain offering, peace offering, 
 Teaching | Adopted as Children of God | Abba Father, spirit of adoption, heirs of God | Galatians 4:4-7; Romans 8:15-17 | words-of-salvation.html#adoption
 Teaching | Christ Our Propitiation | mercy seat, atoning sacrifice, wrath turned away | Romans 3:21-26; 1 John 2:2; 1 John 4:10 | words-of-salvation.html#propitiation
 Teaching | Ambassadors of Reconciliation | be reconciled to God, ministry of reconciliation | 2 Corinthians 5:18-21 | words-of-salvation.html#reconciliation
-Teaching | Work Out Your Salvation | fear and trembling, God who works in you, sanctification | Philippians 2:12-13 | words-of-salvation.html#sanctification
+Teaching | Work Out Your Salvation | fear and trembling, God who works in you, sanctification | Philippians 2:12-13 | holiness-and-sanctification.html#gods-work-and-ours
 Teaching | Church Discipline | if your brother sins against you, tell it to the church, restore him gently, conflict | Matthew 18:15-20; Galatians 6:1 | the-church.html#church-discipline
 Teaching | Qualifications for Elders and Deacons | overseer, bishop, pastor, above reproach, husband of one wife | 1 Timothy 3:1-13; Titus 1:5-9 | the-church.html#elders-and-pastors
 Story | Seven Chosen to Serve | first deacons, widows overlooked, wait on tables, Stephen chosen | Acts 6:1-7 | the-church.html#deacons
@@ -390,4 +390,27 @@ Teaching | Hope as an Anchor for the Soul | sure and steadfast anchor, living ho
 Teaching | Give Thanks in All Circumstances | thankfulness, gratitude, rejoice always, joy | 1 Thessalonians 5:16-18; Philippians 4:4-7 | gratitude-and-joy.html
 Teaching | Be Strong and Courageous | courage, do not be afraid, the LORD your God is with you | Joshua 1:6-9; Deuteronomy 31:6 | courage.html
 Teaching | Teach Us to Number Our Days | aging, old age, gray hair, finishing well, legacy | Psalm 90:12; Psalm 71:17-18; Psalm 92:12-15 | aging-and-finishing-well.html
+Teaching | The Letters of Paul | epistles, Pauline letters, prison letters, pastoral letters | Romans 1:1-7 | the-letters-of-paul.html#overview
+Story | Paul and Onesimus | runaway slave, charge that to my account, Philemon | Philemon 1:8-21 | the-letters-of-paul.html#philemon
+Teaching | What Is Faith? | assurance of things hoped for, without faith it is impossible to please God | Hebrews 11:1; Hebrews 11:6 | heroes-of-faith.html#what-faith-is
+Story | Enoch Walked with God | taken up, did not see death | Genesis 5:21-24; Hebrews 11:5 | heroes-of-faith.html#enoch
+Teaching | Advent | waiting for Christ, first and second coming, Christmas season | Isaiah 9:6-7; Galatians 4:4-5; Titus 2:13 | advent-and-the-incarnation.html#overview
+Story | Joseph's Dream | angel appears to Joseph, Joseph son of David, he will save his people from their sins | Matthew 1:18-25 | advent-and-the-incarnation.html#joseph
+Teaching | Why God Became Man | incarnation, emptied himself, kenosis, made like his brothers | Hebrews 2:14-18; Philippians 2:5-11 | advent-and-the-incarnation.html#why-god-became-man
+Teaching | Law and Grace | not under law but under grace, shall we sin that grace may abound | Romans 6:1-23; Galatians 3:10-24 | law-and-grace.html#overview
+Teaching | Legalism | yoke of slavery, do not handle do not taste, works righteousness | Galatians 5:1-12; Colossians 2:16-23 | law-and-grace.html#legalism
+Teaching | Christ Fulfilled the Law | not to abolish but to fulfill, not an iota not a dot | Matthew 5:17-20 | law-and-grace.html#christ-fulfilled-the-law
+Teaching | Grace Teaches Us | training us to renounce ungodliness, zealous for good works | Titus 2:11-14 | law-and-grace.html#grace-teaches-us
+Teaching | Be Holy, for I Am Holy | holiness, sanctification, called to be holy | 1 Peter 1:15-16; Hebrews 12:14 | holiness-and-sanctification.html#overview
+Teaching | Put Off the Old Self, Put On the New | old man new man, new self | Ephesians 4:22-24; Colossians 3:1-17 | holiness-and-sanctification.html#putting-off-and-putting-on
+Teaching | Dead to Sin, Alive to God | union with Christ, shall we continue in sin | Romans 6:1-14 | holiness-and-sanctification.html#union-with-christ
+Teaching | That You May Know You Have Eternal Life | assurance of salvation, how do I know I'm saved | 1 John 5:11-13 | assurance-of-salvation.html#overview
+Teaching | No One Will Snatch Them Out of My Hand | eternal security, once saved always saved, can I lose my salvation | John 10:27-29; Romans 8:38-39 | assurance-of-salvation.html#the-promises
+Teaching | Lord, Lord, I Never Knew You | false assurance, false converts | Matthew 7:21-23 | assurance-of-salvation.html#false-assurance
+Teaching | Technology and Social Media | screen time, smartphones, phone addiction, internet, video games, social media | Ephesians 5:15-16; 1 Corinthians 6:12; Psalm 101:3 | technology-and-social-media.html
+Teaching | Losing a Job | job loss, laid off, fired, unemployment, looking for work, career change | Matthew 6:25-34; Philippians 4:19; Proverbs 16:9 | job-loss-and-career-change.html
+Teaching | Whatever You Do, Work Heartily | work as for the Lord, calling, vocation | Colossians 3:23-24 | job-loss-and-career-change.html
+Teaching | Honor Your Father and Mother in Old Age | caring for aging parents, elderly parents, caregiving, dementia, nursing home | Exodus 20:12; 1 Timothy 5:4-8; John 19:26-27 | caring-for-aging-parents.html
+Teaching | Infertility and Pregnancy Loss | barren, miscarriage, stillbirth, childless, trying to conceive, empty arms | 1 Samuel 1:10-11; Psalm 139:13-16; 2 Samuel 12:23 | infertility-and-pregnancy-loss.html
+Teaching | The God Who Sees | El Roi, you are a God of seeing, Hagar in the wilderness | Genesis 16:13 | infertility-and-pregnancy-loss.html
 """
