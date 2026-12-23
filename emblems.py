@@ -104,6 +104,16 @@ E = {
     "joshua-and-the-promised-land": '<path d="M4 48C11 43 17 53 24 48S37 43 44 48 53 53 60 48"/><path d="M4 57C11 52 17 62 24 57S37 52 44 57 53 62 60 57"/><circle cx="22" cy="34" r="7"/><circle cx="38" cy="34" r="7"/><circle cx="30" cy="20" r="7"/><circle cx="52" cy="14" r="4"/><path d="M52 4V6"/><path d="M60 14H62"/><path d="M44 14H42"/>',
     "return-from-exile": '<path d="M8 56H56"/><path d="M12 56V30H52V56"/><path d="M12 30V24H20V30"/><path d="M28 30V24H36V30"/><path d="M44 30V24H52V30"/><path d="M26 56V46A6 6 0 0 1 38 46V56"/><path d="M32 6V18"/><path d="M26 12L32 6L38 12"/>',
     "the-book-of-acts": '<path d="M10 42H54L47 54H17Z"/><path d="M32 8V42"/><path d="M32 12L50 36H32"/><path d="M32 16L18 36H32"/><path d="M6 60C10 57 14 57 18 60C22 63 26 63 30 60C34 57 38 57 42 60C46 63 50 63 54 60"/>',
+    "the-letters-of-paul": '<path d="M10 14H42V54H10Z"/><path d="M16 24H36"/><path d="M16 32H36"/><path d="M16 40H30"/><path d="M58 6C48 10 40 22 36 36"/><path d="M58 6C56 18 48 28 38 32"/><path d="M36 36L33 44"/>',
+    "heroes-of-faith": '<path d="M32 6C25 14 23 20 27 26C29 29 35 29 37 26C41 20 39 14 32 6Z"/><path d="M32 16C30 19 29 21 31 24"/><path d="M22 30H42L38 38H26Z"/><path d="M29 38V58H35V38"/><circle cx="10" cy="14" r="1.6"/><circle cx="54" cy="14" r="1.6"/><circle cx="8" cy="30" r="1.6"/><circle cx="56" cy="30" r="1.6"/><circle cx="12" cy="46" r="1.6"/><circle cx="52" cy="46" r="1.6"/>',
+    "advent-and-the-incarnation": '<path d="M32 4L34.4 11.2H42L35.8 15.6L38.2 22.8L32 18.4L25.8 22.8L28.2 15.6L22 11.2H29.6Z"/><path d="M32 26V32"/><path d="M12 36H52L48 46H16Z"/><path d="M16 46L10 58"/><path d="M48 46L54 58"/><path d="M20 46L27 58"/><path d="M44 46L37 58"/>',
+    "law-and-grace": '<path d="M8 56V20A8 8 0 0 1 24 20V56"/><path d="M24 56V20A8 8 0 0 1 40 20V56"/><path d="M12 30H20"/><path d="M12 38H20"/><path d="M28 30H36"/><path d="M28 38H36"/><path d="M50 10V56"/><path d="M43 22H57"/><path d="M4 56H60"/>',
+    "holiness-and-sanctification": '<path d="M32 6C40 18 46 24 46 36A14 14 0 0 1 18 36C18 28 24 24 26 16C30 24 32 26 34 28C36 22 34 14 32 6Z"/><path d="M10 58H54"/><path d="M16 50H48"/>',
+    "assurance-of-salvation": '<circle cx="32" cy="10" r="5"/><path d="M32 15V56"/><path d="M22 24H42"/><path d="M10 40C12 50 22 56 32 56C42 56 52 50 54 40"/><path d="M10 40L6 46"/><path d="M10 40L16 44"/><path d="M54 40L58 46"/><path d="M54 40L48 44"/>',
+    "caring-for-aging-parents": '<path d="M20 56V40C20 34 24 30 30 30H34C40 30 44 34 44 40V56"/><circle cx="32" cy="18" r="8"/><path d="M8 36C12 30 18 30 20 36"/><path d="M44 36C46 30 52 30 56 36"/><path d="M10 56H54"/>',
+    "infertility-and-pregnancy-loss": '<path d="M32 54C16 44 10 35 10 26A11 11 0 0 1 32 21A11 11 0 0 1 54 26C54 35 48 44 32 54Z"/><path d="M32 30V44"/><path d="M26 37H38"/><path d="M46 8L47.2 11.8L51 13L47.2 14.2L46 18L44.8 14.2L41 13L44.8 11.8Z"/>',
+    "job-loss-and-career-change": '<rect x="10" y="22" width="44" height="30" rx="4"/><path d="M24 22V16A4 4 0 0 1 28 12H36A4 4 0 0 1 40 16V22"/><path d="M10 34H54"/><path d="M32 58V46"/><path d="M27 51L32 46L37 51"/>',
+    "technology-and-social-media": '<rect x="18" y="6" width="28" height="52" rx="5"/><path d="M28 12H36"/><circle cx="32" cy="51" r="2"/><path d="M25 24L32 31L25 38"/><path d="M34 38H40"/>',
 }
 
 # Banner emblems for the home page and its three section heroes (same marks
