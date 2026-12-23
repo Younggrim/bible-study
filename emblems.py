@@ -114,6 +114,10 @@ E = {
     "infertility-and-pregnancy-loss": '<path d="M32 54C16 44 10 35 10 26A11 11 0 0 1 32 21A11 11 0 0 1 54 26C54 35 48 44 32 54Z"/><path d="M32 30V44"/><path d="M26 37H38"/><path d="M46 8L47.2 11.8L51 13L47.2 14.2L46 18L44.8 14.2L41 13L44.8 11.8Z"/>',
     "job-loss-and-career-change": '<rect x="10" y="22" width="44" height="30" rx="4"/><path d="M24 22V16A4 4 0 0 1 28 12H36A4 4 0 0 1 40 16V22"/><path d="M10 34H54"/><path d="M32 58V46"/><path d="M27 51L32 46L37 51"/>',
     "technology-and-social-media": '<rect x="18" y="6" width="28" height="52" rx="5"/><path d="M28 12H36"/><circle cx="32" cy="51" r="2"/><path d="M25 24L32 31L25 38"/><path d="M34 38H40"/>',
+    "church-history": '<path d="M32 4V14"/><path d="M28 8H36"/><path d="M20 30L32 16L44 30"/><path d="M22 28V46H42V28"/><path d="M29 46V38A3 3 0 0 1 35 38V46"/><path d="M8 50H56A4 4 0 0 1 56 58H8A4 4 0 0 1 8 50Z"/><path d="M12 54H52"/>',
+    "heroes-of-church-history": '<path d="M26 30H38L35 58H29Z"/><path d="M24 30H40"/><path d="M32 26C24 20 26 12 32 4C38 12 40 20 32 26Z"/><path d="M32 22C29 19 30 15 32 12"/><path d="M14 16L18 18"/><path d="M50 16L46 18"/><path d="M10 28H15"/><path d="M49 28H54"/>',
+    "denominations": '<path d="M32 58V30"/><path d="M32 42C24 40 18 34 14 26"/><path d="M32 42C40 40 46 34 50 26"/><path d="M32 30C28 24 26 16 28 9"/><path d="M32 30C36 24 38 16 36 9"/><circle cx="13" cy="22" r="3.5"/><circle cx="51" cy="22" r="3.5"/><circle cx="28" cy="6" r="2.5"/><circle cx="36" cy="6" r="2.5"/><path d="M22 58H42"/>',
+    "the-crusades": '<path d="M32 6L52 13V30C52 43 43 52 32 58C21 52 12 43 12 30V13Z"/><path d="M32 18V44"/><path d="M23 28H41"/>',
 }
 
 # Banner emblems for the home page and its three section heroes (same marks

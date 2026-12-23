@@ -413,4 +413,24 @@ Teaching | Whatever You Do, Work Heartily | work as for the Lord, calling, vocat
 Teaching | Honor Your Father and Mother in Old Age | caring for aging parents, elderly parents, caregiving, dementia, nursing home | Exodus 20:12; 1 Timothy 5:4-8; John 19:26-27 | caring-for-aging-parents.html
 Teaching | Infertility and Pregnancy Loss | barren, miscarriage, stillbirth, childless, trying to conceive, empty arms | 1 Samuel 1:10-11; Psalm 139:13-16; 2 Samuel 12:23 | infertility-and-pregnancy-loss.html
 Teaching | The God Who Sees | El Roi, you are a God of seeing, Hagar in the wilderness | Genesis 16:13 | infertility-and-pregnancy-loss.html
+Teaching | The Crusades | crusaders, holy war, Urban II, Saladin, Richard the Lionheart, Templars, Deus vult | Matthew 26:52; John 18:36 | the-crusades.html#overview
+Story | The First Crusade | Clermont, Peter the Hermit, siege of Antioch, fall of Jerusalem 1099 | Matthew 26:52 | the-crusades.html#first-crusade
+Story | The Sack of Constantinople | Fourth Crusade, 1204, Venice, Eastern Orthodox | Romans 12:17-21 | the-crusades.html#later-crusades
+Teaching | Were the Crusades Christian? | what about the Crusades, Christendom, just war, indulgences | Matthew 7:21-23; 2 Corinthians 10:3-5 | the-crusades.html#answering-the-objection
+Teaching | Church History | history of the church, early church, church fathers, timeline of Christianity | Matthew 16:18; Hebrews 12:1 | church-history.html#overview
+Teaching | The Council of Nicaea | Nicene Creed, Arius, Athanasius, Constantine, deity of Christ | John 1:1-14 | church-history.html#constantine-and-the-councils
+Teaching | The Early Church Martyrs | persecution, Polycarp, Perpetua, blood of the martyrs | Revelation 2:10; Matthew 5:11-12 | church-history.html#persecution-and-the-martyrs
+Teaching | The Protestant Reformation | Martin Luther, 95 theses, five solas, Calvin, Tyndale, justification by faith | Romans 1:17; Ephesians 2:8-9 | church-history.html#the-reformation
+Teaching | The Great Awakening | revival, Whitefield, Wesley, Jonathan Edwards, Methodists | Habakkuk 2:14 | church-history.html#the-great-awakenings
+Teaching | Christian Denominations | denominations, Protestant Catholic Orthodox differences, which church is right | John 17:20-23; Ephesians 4:3-6 | denominations.html#overview
+Teaching | The Apostles' Creed and the Nicene Creed | creeds, what all Christians believe | 1 Corinthians 15:3-4; Jude 1:3 | denominations.html#what-christians-share
+Teaching | Infant Baptism or Believer's Baptism | paedobaptism, credobaptism, baby baptism | Acts 2:38-41; Romans 6:3-4 | denominations.html#main-differences
+Teaching | Calvinism and Arminianism | predestination, free will, election, TULIP | Ephesians 1:4-5; Romans 8:29-30 | denominations.html#main-differences
+Teaching | How to Choose a Church | finding a church, church shopping, healthy church | Hebrews 10:24-25; Acts 2:42 | denominations.html#choosing-a-church
+Teaching | Heroes of Church History | church history biographies, Christian heroes, famous Christians, missionaries, reformers, martyrs | Hebrews 13:7; Hebrews 12:1 | heroes-of-church-history.html#overview
+Teaching | Remember Your Leaders | imitate their faith, Christian biography, those who spoke the word of God | Hebrews 13:7 | heroes-of-church-history.html#overview
+Story | Martin Luther and the Reformation | 95 Theses, Here I stand, Diet of Worms, justification by faith | Romans 1:16-17 | heroes-of-church-history.html#martin-luther
+Story | William Tyndale and the English Bible | first English New Testament, ploughboy, Bible translation martyr | Psalm 119:105 | heroes-of-church-history.html#william-tyndale
+Story | Missionary Heroes | William Carey, Hudson Taylor, Adoniram Judson, Amy Carmichael, Jim Elliot, Great Commission | Matthew 28:19-20 | heroes-of-church-history.html#william-carey
+Story | Corrie ten Boom and Forgiveness | The Hiding Place, Ravensbrück, forgiving enemies | Matthew 5:44 | heroes-of-church-history.html#corrie-ten-boom
 """
