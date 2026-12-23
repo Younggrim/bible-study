@@ -433,4 +433,6 @@ Story | Martin Luther and the Reformation | 95 Theses, Here I stand, Diet of Wor
 Story | William Tyndale and the English Bible | first English New Testament, ploughboy, Bible translation martyr | Psalm 119:105 | heroes-of-church-history.html#william-tyndale
 Story | Missionary Heroes | William Carey, Hudson Taylor, Adoniram Judson, Amy Carmichael, Jim Elliot, Great Commission | Matthew 28:19-20 | heroes-of-church-history.html#william-carey
 Story | Corrie ten Boom and Forgiveness | The Hiding Place, Ravensbrück, forgiving enemies | Matthew 5:44 | heroes-of-church-history.html#corrie-ten-boom
+Teaching | 2027 Study Path | Bible in a year, reading plan, study plan, what to study this year, chronological Bible | Psalm 119:105; Luke 24:27 | study-path-2027.html#overview
+Teaching | Reading the Bible in a Year | daily Bible reading, through the Bible, Bible reading plan | Psalm 1:2-3; 2 Timothy 3:16-17 | study-path-2027.html#overview
 """
