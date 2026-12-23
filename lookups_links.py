@@ -30,6 +30,8 @@ PAGES = {
     "the-letters-of-paul": "The Letters of Paul", "heroes-of-faith": "Heroes of Faith",
     "advent-and-the-incarnation": "Advent & the Incarnation", "law-and-grace": "Law & Grace",
     "holiness-and-sanctification": "Holiness & Sanctification", "assurance-of-salvation": "Assurance of Salvation",
+    "church-history": "Church History", "heroes-of-church-history": "Heroes of Church History",
+    "denominations": "Denominations", "the-crusades": "The Crusades",
 }
 
 PEOPLE = {
