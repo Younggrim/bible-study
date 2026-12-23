@@ -3,8 +3,8 @@
 > **Dec 2026:** New River now carries bible-study's exact look (palette, fonts,
 > nav, name); it differs only in the video allow list and sermon overlay, its
 > black-and-white app icons and its domain. The palette and branding notes below
-> are history. Current counts: 93 study pages, 3,739 unique videos, 28 allowed
-> video sources upstream and 21 on New River, 9 article sources, 6 audio teachers.
+> are history. Current counts: 93 study pages, 3,739 unique videos, 31 allowed
+> video sources upstream and 24 on New River, 9 article sources, 6 audio teachers.
 
 A one-page map. `WORKFLOW.md`, committed byte-identical in both repos, is the
 authoritative contract; this is the diagram version.
