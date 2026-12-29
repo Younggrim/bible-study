@@ -392,6 +392,18 @@ DROP_ARTICLE_URLS = {
         "product promotion",
     "https://www.crossway.org/articles/watch-four-new-christmas-videos-from-the-biggest-story/":
         "product promotion",
+    "https://www.crossway.org/articles/if-you-want-better-bible-study-habits-start-small/":
+        "overlaps the Dec 2026 quiet-time article; Spiritual Disciplines is already full",
+    "https://www.crossway.org/articles/what-christians-can-do-to-resist-despair-in-a-secular-culture/":
+        "cultural commentary, no passage",
+    "https://www.crossway.org/articles/consider-these-two-new-bible-reading-plans-for-2027/":
+        "product promotion",
+    "https://www.crossway.org/articles/50-off-esv-annual-subscriptions-for-new-subscribers/":
+        "promotion",
+    "https://www.crossway.org/articles/podcast-on-habits-the-best-of-the-crossway-podcast/":
+        "a podcast episode page, not a written article",
+    "https://www.crossway.org/articles/the-most-read-crossway-articles-from-2026/":
+        "year-end roundup",
 }
 
 LINK = ('<a href="{url}" target="_blank" rel="noopener" '
@@ -846,6 +858,11 @@ CHAPTER_ARTICLES = {
          "Why most Bibles mark verses 9-20 as doubtful, and what the "
          "manuscript evidence actually shows."),
     ],
+    ("luke", 2): [
+        ("Crossway", CW + "the-most-important-announcement-ever/",
+         "The angels' news to the shepherds, and why it was the best news "
+         "ever told."),
+    ],
     ("luke", 16): [
         ("GotQuestions.org", GQ + "Luke-16-19-31-parable.html",
          "Whether the rich man and Lazarus is a parable or an account, and "
@@ -998,6 +1015,11 @@ CHAPTER_ARTICLES = {
         ("GotQuestions.org", GQ + "Hebrews-6.html",
          "One of the most argued passages in the New Testament, on whether "
          "someone can fall away."),
+    ],
+    ("hebrews", 8): [
+        ("Crossway", CW + "the-meaning-of-christmas-piper/",
+         "Christ as mediator of the new covenant, and what his blood "
+         "secured."),
     ],
     ("hebrews", 10): [
         ("GotQuestions.org", GQ + "Hebrews-10-26.html",
@@ -1353,6 +1375,9 @@ TOPIC_ARTICLES = {
          "What spiritual warfare is in Scripture, and what it is not."),
         ("Desiring God", "https://www.desiringgod.org/articles/tempted-and-unarmed",
          "Why we need the armor of God, and how it is put on daily by faith in ordinary battles with temptation."),
+        ("Crossway", CW + "how-to-be-strong-in-the-lord/",
+         "What standing firm in the Lord's strength looks like, from the "
+         "opening of the armor passage."),
     ],
     "beatitudes.html": [
         ("GotQuestions.org", GQ + "beatitudes.html",

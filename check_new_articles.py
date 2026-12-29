@@ -41,7 +41,10 @@ import datetime
 import json
 import os
 import re
+import subprocess
+import urllib.error
 import urllib.parse
+import urllib.request
 import sys
 import xml.etree.ElementTree as ET
 
@@ -140,6 +143,40 @@ def parse_rss(body):
     return out
 
 
+TRACKING_REDIRECT = re.compile(r"^https?://rss\.desiringgod\.org/link/")
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def resolve_redirect(url):
+    """Desiring God's feed <link> is a FeedPress tracking redirect, and for an
+    article the real address appears nowhere else in the item, so without this
+    the watcher sees none of their articles. Ask once without following the
+    redirect and read Location. Returns "" on any failure, so the item is just
+    not matched this run rather than recorded under the wrong address."""
+    headers = {"User-Agent": http.USER_AGENT}
+    try:
+        opener = urllib.request.build_opener(
+            _NoRedirect, urllib.request.HTTPSHandler(context=http._ssl_context()))
+        opener.open(urllib.request.Request(url, method="HEAD", headers=headers),
+                    timeout=TIMEOUT)
+        return ""
+    except urllib.error.HTTPError as e:
+        return e.headers.get("Location", "") if 300 <= e.code < 400 else ""
+    except (urllib.error.URLError, OSError, ValueError):
+        pass
+    try:  # same fallback as automation_http when urllib cannot do TLS here
+        r = subprocess.run(["curl", "-sSI", "-o", "/dev/null", "-A", http.USER_AGENT,
+                            "--max-time", str(TIMEOUT), "-w", "%{redirect_url}", url],
+                           capture_output=True, text=True, timeout=TIMEOUT + 15)
+        return r.stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        return ""
+
+
 def parse_sitemap(body):
     """(url, None) for each <loc>. Titles are not in a sitemap, so the issue
     shows the slug instead; that is enough to decide whether to open it."""
@@ -204,6 +241,8 @@ def main():
                 continue
             ok += 1
             for url, title, alts in items:
+                if url and TRACKING_REDIRECT.match(url):
+                    url = resolve_redirect(url)
                 for cand in [url] + list(alts):
                     cand = normalise_url(cand) if cand else ""
                     if cand and asrc.in_scope(source, cand):
