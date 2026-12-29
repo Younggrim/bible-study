@@ -30,15 +30,16 @@ jobs:
           id=$(xcrun simctl list devices available | grep -m1 -E 'iPhone 1[67]' | grep -oE '[0-9A-F-]{36}')
           xcrun simctl boot "$id" && xcrun simctl bootstatus "$id" -b > /dev/null
           xcrun simctl install "$id" build/Build/Products/Debug-iphonesimulator/BibleStudy.app
-          xcrun simctl launch "$id" com.macdwellings.biblestudy
-          sleep 40
+          xcrun simctl launch --console-pty "$id" com.macdwellings.biblestudy > console.txt 2>&1 &
+          sleep 45
           xcrun simctl io "$id" screenshot home.png
-          # Still running after 40 seconds? If not, print why.
-          if ! pgrep -f 'BibleStudy.app/BibleStudy' > /dev/null; then
-            find ~/Library/Logs/DiagnosticReports -name 'BibleStudy*' -exec head -c 6000 {} \;
-            xcrun simctl spawn "$id" log show --last 3m --predicate 'process == "BibleStudy"' --style compact | grep -iE 'error|fault|terminat' | tail -30
-            exit 1
-          fi
+          ps ax -o pid,command | grep '[B]ibleStudy.app' || true
+          echo "--- console"; tail -40 console.txt | cut -c1-600
+          echo "--- crash"; find ~/Library/Logs/DiagnosticReports -name '*BibleStudy*' -exec head -c 9000 {} \; || true
+          sips -s format jpeg -s formatOptions 45 -Z 900 home.png --out small.jpg > /dev/null
+          echo "--- shot"; base64 -b 120 -i small.jpg; echo "--- end"
+          # The app must still be running.
+          ps ax -o command | grep -q '[B]ibleStudy.app/BibleStudy'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
