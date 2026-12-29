@@ -36,8 +36,8 @@ jobs:
           ps ax -o pid,command | grep '[B]ibleStudy.app' || true
           echo "--- console"; tail -40 console.txt | cut -c1-600
           echo "--- crash"; find ~/Library/Logs/DiagnosticReports -name '*BibleStudy*' -exec head -c 9000 {} \; || true
-          sips -s format jpeg -s formatOptions 45 -Z 900 home.png --out small.jpg > /dev/null
-          echo "--- shot"; base64 -b 120 -i small.jpg; echo "--- end"
+          sips -s format jpeg -s formatOptions 40 -Z 700 home.png --out small.jpg > /dev/null
+          echo "--- shot"; base64 -b 120 -i small.jpg; echo "--- end"; sleep 5
           # The app must still be running.
           ps ax -o command | grep -q '[B]ibleStudy.app/BibleStudy'
       - uses: actions/upload-artifact@v4
