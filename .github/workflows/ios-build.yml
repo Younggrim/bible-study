@@ -33,8 +33,14 @@ jobs:
           xcrun simctl launch "$id" com.macdwellings.biblestudy
           sleep 40
           xcrun simctl io "$id" screenshot home.png
-          xcrun simctl spawn "$id" launchctl list | grep com.macdwellings.biblestudy
+          # Still running after 40 seconds? If not, print why.
+          if ! pgrep -f 'BibleStudy.app/BibleStudy' > /dev/null; then
+            find ~/Library/Logs/DiagnosticReports -name 'BibleStudy*' -exec head -c 6000 {} \;
+            xcrun simctl spawn "$id" log show --last 3m --predicate 'process == "BibleStudy"' --style compact | grep -iE 'error|fault|terminat' | tail -30
+            exit 1
+          fi
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: screenshot
           path: home.png
