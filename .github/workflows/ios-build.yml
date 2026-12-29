@@ -1,0 +1,48 @@
+name: Build iPhone app
+
+# Compiles ios/ and takes a simulator screenshot. Never signs or publishes.
+on:
+  push:
+    branches: ["ios-app"]
+    paths: ["ios/**", ".github/workflows/ios-build.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: ios
+      - name: Build
+        run: |
+          xcodebuild -version
+          xcodebuild -project ios/BibleStudy.xcodeproj -scheme BibleStudy -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -40
+        shell: bash -eo pipefail {0}
+      - name: Run in the simulator
+        run: |
+          id=$(xcrun simctl list devices available | grep -m1 -E 'iPhone 1[67]' | grep -oE '[0-9A-F-]{36}')
+          xcrun simctl boot "$id" && xcrun simctl bootstatus "$id" -b > /dev/null
+          xcrun simctl install "$id" build/Build/Products/Debug-iphonesimulator/BibleStudy.app
+          xcrun simctl launch --console-pty "$id" com.macdwellings.biblestudy > console.txt 2>&1 &
+          sleep 45
+          xcrun simctl io "$id" screenshot home.png
+          ps ax -o pid,command | grep '[B]ibleStudy.app' || true
+          echo "--- console"; tail -40 console.txt | cut -c1-600
+          echo "--- crash"; find ~/Library/Logs/DiagnosticReports -name '*BibleStudy*' -exec head -c 9000 {} \; || true
+          sips -s format jpeg -s formatOptions 40 -Z 700 home.png --out small.jpg > /dev/null
+          echo "--- shot"; base64 -b 120 -i small.jpg; echo "--- end"; sleep 5
+          # The app must still be running.
+          ps ax -o command | grep -q '[B]ibleStudy.app/BibleStudy'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshot
+          path: home.png
+          retention-days: 7
