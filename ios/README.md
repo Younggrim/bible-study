@@ -25,5 +25,6 @@ in and press Run again to renew it.
   `WKAppBoundDomains` in `Info.plist`.
 - Audio keeps playing with the screen locked.
 - Push reminders don't work in the app. Keep the Home Screen version for those.
-- `-weak-lswiftWebKit` in the build settings works around a crash at launch: some
-  iOS versions don't include that library, and the app doesn't use it.
+- Don't use WebKit calls whose results come from its Swift library (such as
+  `createPDF` with a `Result`): some iOS versions lack it and the app crashes at
+  launch.
