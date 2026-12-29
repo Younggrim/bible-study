@@ -251,7 +251,7 @@ Story | Mary Anoints Jesus at Bethany | perfume, nard | John 12:1-8; Mark 14:3-9
 Story | The Triumphal Entry | Palm Sunday, hosanna, Jesus rides a donkey | Matthew 21:1-11; Mark 11:1-11; Luke 19:28-44; John 12:12-19 | prophecy-and-fulfillment.html#triumphal-entry
 Story | The Olivet Discourse | signs of the end times, wars and rumors of wars, second coming | Matthew 24:1-51; Mark 13:1-37; Luke 21:5-36 | holy-week.html#teaching-in-the-temple
 Story | Jesus Washes the Disciples' Feet | foot washing, servant leadership | John 13:1-17 | holy-week.html#last-supper
-Story | The Last Supper | Lord's Supper, communion, this is my body, do this in remembrance | Matthew 26:17-30; Luke 22:7-23; Mark 14:12-26; 1 Corinthians 11:23-26 | covenants.html#new-covenant
+Story | The Last Supper | Lord's Supper, communion, this is my body, do this in remembrance | Matthew 26:17-30; Luke 22:7-23; Mark 14:12-26; 1 Corinthians 11:23-26 | baptism-and-the-lords-supper.html#from-passover-to-supper
 Story | The Upper Room Discourse | let not your hearts be troubled, I am the way the truth and the life, the Helper | John 14:1-31 | i-am-statements.html#way-truth-life
 Story | The Vine and the Branches | I am the true vine, abide in me | John 15:1-17 | i-am-statements.html#true-vine
 Story | Jesus' High Priestly Prayer | that they may be one | John 17:1-26 | life-of-jesus.html#high-priestly-prayer
@@ -435,4 +435,14 @@ Story | Missionary Heroes | William Carey, Hudson Taylor, Adoniram Judson, Amy C
 Story | Corrie ten Boom and Forgiveness | The Hiding Place, Ravensbrück, forgiving enemies | Matthew 5:44 | heroes-of-church-history.html#corrie-ten-boom
 Teaching | 2027 Study Path | Bible in a year, reading plan, study plan, what to study this year, chronological Bible | Psalm 119:105; Luke 24:27 | study-path-2027.html#overview
 Teaching | Reading the Bible in a Year | daily Bible reading, through the Bible, Bible reading plan | Psalm 1:2-3; 2 Timothy 3:16-17 | study-path-2027.html#overview
+Teaching | Should I Be Baptized? | getting baptized, what prevents me from being baptized, rebaptism, baptized as a baby | Acts 8:36-38; Acts 16:30-33 | baptism-and-the-lords-supper.html#should-i-be-baptized
+Teaching | Does Baptism Save You? | is baptism necessary for salvation, baptismal regeneration | Ephesians 2:8-9; Acts 2:38; 1 Peter 3:21 | baptism-and-the-lords-supper.html#does-baptism-save
+Teaching | The Meaning of Baptism | buried with him by baptism, immersion | Romans 6:3-5; Colossians 2:12 | baptism-and-the-lords-supper.html#what-baptism-means
+Teaching | How to Take Communion | taking the Lord's Supper unworthily, let a person examine himself, unworthy manner, discerning the body | 1 Corinthians 11:17-34 | baptism-and-the-lords-supper.html#examine-yourself
+Teaching | Reasons to Believe | apologetics, defending the faith, is Christianity true, evidence for Christianity | 1 Peter 3:15-16; Luke 1:1-4 | reasons-to-believe.html#overview
+Teaching | Does God Exist? | evidence for God, creation points to God, atheism, agnostic | Romans 1:19-20; Psalm 19:1-4 | reasons-to-believe.html#the-world-around-us
+Teaching | Can We Trust the Gospels? | contradictions in the Bible, are the Gospels reliable, eyewitnesses | Luke 1:1-4; 2 Peter 1:16 | reasons-to-believe.html#can-we-trust-the-gospels
+Teaching | Is Jesus the Only Way? | other religions, exclusivity of Christ, those who never heard | John 14:6; Acts 4:12 | reasons-to-believe.html#hard-questions
+Teaching | Divorce and Remarriage | grounds for divorce, exception clause, unbelieving spouse leaves, separation, certificate of divorce | Matthew 19:3-9; 1 Corinthians 7:10-16 | divorce-and-separation.html
+Teaching | When Home Is Not Safe | domestic abuse, domestic violence, abusive husband, abusive wife | Psalm 11:5; Proverbs 27:12 | divorce-and-separation.html#safety
 """

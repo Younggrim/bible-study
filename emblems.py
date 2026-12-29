@@ -118,6 +118,9 @@ E = {
     "heroes-of-church-history": '<path d="M26 30H38L35 58H29Z"/><path d="M24 30H40"/><path d="M32 26C24 20 26 12 32 4C38 12 40 20 32 26Z"/><path d="M32 22C29 19 30 15 32 12"/><path d="M14 16L18 18"/><path d="M50 16L46 18"/><path d="M10 28H15"/><path d="M49 28H54"/>',
     "denominations": '<path d="M32 58V30"/><path d="M32 42C24 40 18 34 14 26"/><path d="M32 42C40 40 46 34 50 26"/><path d="M32 30C28 24 26 16 28 9"/><path d="M32 30C36 24 38 16 36 9"/><circle cx="13" cy="22" r="3.5"/><circle cx="51" cy="22" r="3.5"/><circle cx="28" cy="6" r="2.5"/><circle cx="36" cy="6" r="2.5"/><path d="M22 58H42"/>',
     "the-crusades": '<path d="M32 6L52 13V30C52 43 43 52 32 58C21 52 12 43 12 30V13Z"/><path d="M32 18V44"/><path d="M23 28H41"/>',
+    "baptism-and-the-lords-supper": '<path d="M32 6C24 16 20 21 20 27A12 12 0 0 0 44 27C44 21 40 16 32 6Z"/><path d="M8 44C14 40 20 40 26 44C32 48 38 48 44 44C48 41 53 41 56 44"/><path d="M8 54C14 50 20 50 26 54C32 58 38 58 44 54C48 51 53 51 56 54"/><path d="M32 18V32"/><path d="M27 23H37"/>',
+    "reasons-to-believe": '<circle cx="26" cy="26" r="18"/><path d="M39 39L56 56"/><path d="M26 15V37"/><path d="M18 22H34"/>',
+    "divorce-and-separation": '<path d="M32 56C14 42 8 34 8 24A12 12 0 0 1 30 16L34 24L27 32L35 40Z"/><path d="M38 14A12 12 0 0 1 56 24C56 33 51 40 40 50"/>',
     "study-path-2027": '<path d="M10 14H54V56H10Z"/><path d="M10 24H54"/><path d="M20 8V18"/><path d="M44 8V18"/><path d="M32 30V50"/><path d="M24 37H40"/>',
 }
 
