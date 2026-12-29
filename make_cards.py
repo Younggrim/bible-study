@@ -1,10 +1,10 @@
 """Share cards (1200x630 PNG): one per study page plus a default.
 
     python3 make_cards.py bs <bible-study>/docs <out-dir>
-    python3 make_cards.py nr <bible-study>/docs <out-dir> <new-river>/docs
+    python3 make_cards.py nr <bible-study>/docs <out-dir>
 
-Titles and passages are read from the bible-study pages. The palette, brand
-line and domain differ by site; everything else is identical.
+Titles and passages are read from the bible-study pages. Only the domain
+differs by site; everything else is identical.
 
 Needs Playwright and the three fonts, which are not kept in the repo:
 
@@ -19,15 +19,15 @@ from emblems import E, SECTION
 from playwright.sync_api import sync_playwright
 
 site, docs, out = sys.argv[1], sys.argv[2], sys.argv[3]
-nr_docs = os.path.abspath(sys.argv[4]) if len(sys.argv) > 4 else None
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.abspath(os.environ.get("FONT_DIR", "node_modules/@fontsource"))
 
 PAL = {
     "bs": dict(bg="#33241a", gold="#e9c46f", line="rgba(233,196,111,0.34)", ring="rgba(233,196,111,0.55)", soft="#d9c7ae", text="#f5ebe0",
                brand="Bible Study", domain="bible.macdwellings.com"),
-    "nr": dict(bg="#171717", gold="#c9a96e", line="rgba(201,169,110,0.40)", ring="rgba(201,169,110,0.60)", soft="#b9b9b9", text="#f2f2f2",
-               brand="New River Bible Study", domain="bible.nrc.macdwellings.com"),
+    # same look and name as bible-study since Nov 2026; only the domain differs
+    "nr": dict(bg="#33241a", gold="#e9c46f", line="rgba(233,196,111,0.34)", ring="rgba(233,196,111,0.55)", soft="#d9c7ae", text="#f5ebe0",
+               brand="Bible Study", domain="bible.nrc.macdwellings.com"),
 }[site]
 
 BOOK_MARK = ('<svg viewBox="0 0 512 512" width="46" height="46"><rect x="238" y="104" width="36" height="262" rx="5" fill="{g}"/>'
@@ -81,8 +81,7 @@ def pages():
 def card_html(inner, kicker, title, ref):
     n = len(title)
     size = 68 if n <= 32 else 58 if n <= 46 else 50
-    brand_mark = (f'<img src="file://{nr_docs}/site/dove-white.png" style="height:40px;width:auto;display:block">'
-                  if site == "nr" and nr_docs else BOOK_MARK.format(g=PAL["gold"]))
+    brand_mark = BOOK_MARK.format(g=PAL["gold"])
     refline = f'<p class="ref">{html.escape(ref)}</p>' if ref else ""
 
     def ff(fam, w, style, f):
