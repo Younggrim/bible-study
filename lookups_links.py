@@ -32,6 +32,7 @@ PAGES = {
     "holiness-and-sanctification": "Holiness & Sanctification", "assurance-of-salvation": "Assurance of Salvation",
     "church-history": "Church History", "heroes-of-church-history": "Heroes of Church History",
     "denominations": "Denominations", "the-crusades": "The Crusades",
+    "baptism-and-the-lords-supper": "Baptism & the Lord's Supper", "reasons-to-believe": "Reasons to Believe",
 }
 
 PEOPLE = {
