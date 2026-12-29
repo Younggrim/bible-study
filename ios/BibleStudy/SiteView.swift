@@ -217,13 +217,9 @@ final class PopupViewController: UIViewController {
     @objc private func close() { dismiss(animated: true) }
 
     @objc private func share() {
-        webView.createPDF { [weak self] result in
-            guard let self, case .success(let data) = result else { return }
-            let file = FileManager.default.temporaryDirectory.appendingPathComponent("Bible Study.pdf")
-            guard (try? data.write(to: file)) != nil else { return }
-            let sheet = UIActivityViewController(activityItems: [file], applicationActivities: nil)
-            sheet.popoverPresentationController?.barButtonItem = self.navigationItem.rightBarButtonItem
-            self.present(sheet, animated: true)
-        }
+        // The print sheet can save, share or print the page as a PDF.
+        let printer = UIPrintInteractionController.shared
+        printer.printFormatter = webView.viewPrintFormatter()
+        printer.present(from: navigationItem.rightBarButtonItem!, animated: true)
     }
 }
