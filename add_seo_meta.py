@@ -144,6 +144,14 @@ PAGE_DESCRIPTIONS = {
     "job-loss-and-career-change.html": "What the Bible says about losing a job and changing careers: God as provider, identity apart from work, Joseph's and Ruth's seasons of loss, anxiety and waiting, a wise job search, and how to help a friend.",
     "technology-and-social-media.html": "What the Bible says about technology, screens and social media: stewarding time, guarding the heart and eyes, comparison, words online, purity, and wise boundaries for families and kids.",
     "life-of-jesus.html": "The life of Jesus in the Gospels: His genealogy and birth, childhood, baptism and temptation, the Galilean ministry, Peter's confession, the Transfiguration, Zacchaeus, the greatest commandment, the High Priestly Prayer and the Ascension.",
+    "spiritual-dryness.html": "What the Bible says about spiritual dryness: when God feels distant and prayer feels empty, how Psalm 42, Psalm 13 and Elijah point us to God's faithful presence.",
+    "perfectionism.html": "What the Bible says about perfectionism and performance: why we can never earn God's approval, what Jesus meant by be perfect, and how grace frees us to work hard without fear.",
+    "church-hurt.html": "What the Bible says about church hurt: betrayal by fellow believers, God's anger at abusive shepherds, when to forgive and when to seek help or leave, and finding healing in Christ and His church.",
+    "honesty-and-integrity.html": "What the Bible says about honesty and integrity: being the same person in private and public, honest work and honest numbers, and how Christ makes liars truthful.",
+    "seven-sayings-from-the-cross.html": "The seven sayings of Jesus from the cross, one by one: Father, forgive them; today in paradise; behold your son; why have you forsaken me; I thirst; it is finished; into your hands.",
+    "encounters-with-jesus.html": "How Jesus met Nicodemus, the woman at the well, the rich young ruler, Mary and Martha, the Syrophoenician woman, the Emmaus travelers, Thomas and Peter, and brought each to a decision about Himself.",
+    "hard-sayings-of-jesus.html": "Hard sayings of Jesus explained: hating father and mother, letting the dead bury the dead, not peace but a sword, the other cheek, the unforgivable sin, eating His flesh, and this generation.",
+    "the-apostles-creed.html": "The Apostles' Creed line by line: where it came from, what each article confesses, the Scripture behind it, and the debated line about Christ's descent to the dead, explained for Bible study.",
 }
 
 FENCE = re.compile(r"\n?[ \t]*<!-- seo -->.*?<!-- /seo -->", re.S)
