@@ -54,6 +54,10 @@ E = {
     "unforgiveness-and-bitterness": '<circle cx="21" cy="21" r="10"/><circle cx="21" cy="21" r="3"/><path d="M28 28L54 54"/><path d="M43 43L49 37"/><path d="M49 49L54 44"/>',
     "waiting-and-uncertainty": '<path d="M20 8H44"/><path d="M20 56H44"/><path d="M23 8C23 22 41 22 41 32C41 42 23 42 23 56"/><path d="M41 8C41 22 23 22 23 32C23 42 41 42 41 56"/><path d="M28 50H36"/><path d="M32 46V50"/>',
     "work-rest-and-burnout": '<path d="M44 8A12 12 0 1 0 56 22A9 9 0 0 1 44 8Z"/><path d="M8 54H56"/><path d="M14 48L36 42"/><path d="M33 35L43 32L46 42L36 45Z"/>',
+    "spiritual-dryness": '<path d="M32 8C37 15 41 21 41 27A9 9 0 0 1 23 27C23 21 27 15 32 8Z"/><path d="M10 48H54"/><path d="M20 48L23 53L20 57"/><path d="M34 48L31 54L35 58"/><path d="M46 48L49 53"/>',
+    "perfectionism": '<path d="M16 11H48V57H16Z"/><path d="M26 7H38V15H26Z"/><path d="M21 25L24.5 28.5L30 22"/><path d="M34 25H43"/><path d="M21 37L24.5 40.5L30 34"/><path d="M34 37H43"/><circle cx="25" cy="49" r="3.5"/><path d="M34 49H43"/>',
+    "church-hurt": '<path d="M32 4V13"/><path d="M27.5 8H36.5"/><path d="M10 30L32 14L54 30"/><path d="M15 26V56H49V26"/><path d="M33 26L28 35L35 41L30 49"/>',
+    "honesty-and-integrity": '<path d="M32 12V54"/><path d="M22 54H42"/><path d="M14 18H50"/><circle cx="32" cy="9" r="2.5"/><path d="M14 18L7 34M14 18L21 34"/><path d="M5 34H23C22 41 6 41 5 34Z"/><path d="M50 18L43 34M50 18L57 34"/><path d="M41 34H59C58 41 42 41 41 34Z"/>',
     # ---- topical studies ----------------------------------------------------
     "angels-and-demons": '<path d="M32 8V44"/><path d="M24 40H40"/><path d="M32 44V53"/><circle cx="32" cy="56" r="2.5"/><path d="M29 19C22 13 12 13 6 19C12 21 16 25 18 31C21 27 25 25 29 25"/><path d="M35 19C42 13 52 13 58 19C52 21 48 25 46 31C43 27 39 25 35 25"/><path d="M11 19C15 20 18 22 20 26"/><path d="M53 19C49 20 46 22 44 26"/>',
     "armor-of-god": '<path d="M32 7L52 14V30C52 43 43.5 52 32 57C20.5 52 12 43 12 30V14Z"/><path d="M32 19V45"/><path d="M22.5 28.5H41.5"/>',
@@ -122,6 +126,10 @@ E = {
     "reasons-to-believe": '<circle cx="26" cy="26" r="18"/><path d="M39 39L56 56"/><path d="M26 15V37"/><path d="M18 22H34"/>',
     "divorce-and-separation": '<path d="M32 56C14 42 8 34 8 24A12 12 0 0 1 30 16L34 24L27 32L35 40Z"/><path d="M38 14A12 12 0 0 1 56 24C56 33 51 40 40 50"/>',
     "study-path-2027": '<path d="M10 14H54V56H10Z"/><path d="M10 24H54"/><path d="M20 8V18"/><path d="M44 8V18"/><path d="M32 30V50"/><path d="M24 37H40"/>',
+    "seven-sayings-from-the-cross": '<path d="M32 16V58"/><path d="M23 26H41"/><path d="M18 58H46"/><circle cx="8.0" cy="32.0" r="1.6"/><circle cx="11.2" cy="20.0" r="1.6"/><circle cx="20.0" cy="11.2" r="1.6"/><circle cx="32.0" cy="8.0" r="1.6"/><circle cx="44.0" cy="11.2" r="1.6"/><circle cx="52.8" cy="20.0" r="1.6"/><circle cx="56.0" cy="32.0" r="1.6"/>',
+    "encounters-with-jesus": '<circle cx="22" cy="18" r="6"/><path d="M10 50V40A12 12 0 0 1 34 40V50"/><circle cx="44" cy="23" r="5"/><path d="M34 50V44A10 10 0 0 1 54 44V50"/><path d="M8 56H56"/>',
+    "hard-sayings-of-jesus": '<path d="M8 14L16 8"/><path d="M12 11L34 40"/><path d="M22 25L54 31"/><path d="M34 40L46 48H30Z"/><path d="M6 54H58"/><path d="M36 59H58"/>',
+    "the-apostles-creed": '<path d="M20 18V50"/><path d="M44 18V50"/><path d="M20 18A4 4 0 0 1 24 10H48A4 4 0 0 1 48 18H44"/><path d="M44 50A4 4 0 0 1 40 58H16A4 4 0 0 1 16 50H20"/><path d="M32 20V40"/><path d="M26 26H38"/><path d="M26 46H38"/>',
 }
 
 # Banner emblems for the home page and its three section heroes (same marks

@@ -33,15 +33,17 @@ PAGES = {
     "church-history": "Church History", "heroes-of-church-history": "Heroes of Church History",
     "denominations": "Denominations", "the-crusades": "The Crusades",
     "baptism-and-the-lords-supper": "Baptism & the Lord's Supper", "reasons-to-believe": "Reasons to Believe",
+    "seven-sayings-from-the-cross": "The Seven Sayings from the Cross", "encounters-with-jesus": "Encounters with Jesus",
+    "hard-sayings-of-jesus": "Hard Sayings of Jesus", "the-apostles-creed": "The Apostles' Creed",
 }
 
 PEOPLE = {
     # The 12 Apostles
-    "peter_2745": ["the-12-apostles#simon-peter", "men-of-the-bible#peter", "life-of-jesus#peters-confession", "the-book-of-acts#peter-and-cornelius"],
+    "peter_2745": ["the-12-apostles#simon-peter", "men-of-the-bible#peter", "life-of-jesus#peters-confession", "the-book-of-acts#peter-and-cornelius", "encounters-with-jesus#peter-restored"],
     "andrew_264": ["the-12-apostles#andrew"], "james_717": ["the-12-apostles#james"],
-    "john_1677": ["the-12-apostles#john"], "philip_2344": ["the-12-apostles#philip"],
+    "john_1677": ["the-12-apostles#john", "seven-sayings-from-the-cross#behold-your-son"], "philip_2344": ["the-12-apostles#philip"],
     "bartholomew_405": ["the-12-apostles#bartholomew"], "nathanael_2158": ["the-12-apostles#bartholomew"],
-    "matthew_1971": ["the-12-apostles#matthew"], "thomas_2851": ["the-12-apostles#thomas"],
+    "matthew_1971": ["the-12-apostles#matthew"], "thomas_2851": ["the-12-apostles#thomas", "encounters-with-jesus#thomas"],
     "james_718": ["the-12-apostles#james-son-of-alphaeus"], "lebbaeus_1815": ["the-12-apostles#thaddaeus"],
     "simon_2746": ["the-12-apostles#simon-the-zealot"], "judas_1760": ["the-12-apostles#judas-iscariot", "holy-week#anointing-at-bethany"],
     # Men and women of the Bible
@@ -54,7 +56,7 @@ PEOPLE = {
     "joshua_1727": ["men-of-the-bible#joshua", "exodus-and-wilderness#spies-and-unbelief", "joshua-and-the-promised-land#overview"],
     "gideon_1314": ["men-of-the-bible#gideon", "judges-of-israel#gideon", "heroes-of-faith#gideon"],
     "ruth_2450": ["women-of-the-bible#ruth"], "esther_1343": ["women-of-the-bible#esther", "return-from-exile#esther"],
-    "mary_1938": ["women-of-the-bible#mary-mother", "life-of-jesus#birth-of-jesus", "advent-and-the-incarnation#annunciation"], "sarah_2473": ["women-of-the-bible#sarah", "the-patriarchs#covenant-and-circumcision"],
+    "mary_1938": ["women-of-the-bible#mary-mother", "life-of-jesus#birth-of-jesus", "advent-and-the-incarnation#annunciation", "seven-sayings-from-the-cross#behold-your-son", "the-apostles-creed#born-of-the-virgin"], "sarah_2473": ["women-of-the-bible#sarah", "the-patriarchs#covenant-and-circumcision"],
     "deborah_997": ["women-of-the-bible#deborah", "judges-of-israel#deborah"],
     "hannah_1400": ["women-of-the-bible#hannah", "prayers-in-the-bible#hannah", "samuel-saul-and-david#hannahs-prayer"],
     "rahab_2388": ["women-of-the-bible#rahab", "joshua-and-the-promised-land#rahab-and-the-spies", "heroes-of-faith#rahab"], "rachab_2385": ["women-of-the-bible#rahab"],
@@ -88,10 +90,10 @@ PEOPLE = {
     "philip_2347": ["leaders-of-the-early-church#philip-the-evangelist", "the-book-of-acts#philip-and-the-ethiopian"], "lydia_1837": ["leaders-of-the-early-church#lydia", "the-book-of-acts#second-journey"],
     "james_719": ["leaders-of-the-early-church#james-brother-of-jesus"],
     # Holy Week
-    "pilate_2365": ["holy-week#arrest-and-trials"], "caiaphas_532": ["holy-week#arrest-and-trials"],
+    "pilate_2365": ["holy-week#arrest-and-trials", "the-apostles-creed#suffered-under-pilate"], "caiaphas_532": ["holy-week#arrest-and-trials"],
     "annas_269": ["holy-week#arrest-and-trials"], "barabbas_399": ["holy-week#arrest-and-trials"],
     "joseph_1716": ["holy-week#burial"], "simon_2749": ["holy-week#crucifixion"],
-    "mary_1939": ["holy-week#anointing-at-bethany"], "simon_2748": ["holy-week#anointing-at-bethany"],
+    "mary_1939": ["holy-week#anointing-at-bethany", "encounters-with-jesus#mary-and-martha"], "simon_2748": ["holy-week#anointing-at-bethany"],
     # Angels and the temple
     "michael_2068": ["angels-and-demons#michael-and-gabriel"], "gabriel_1261": ["angels-and-demons#michael-and-gabriel", "advent-and-the-incarnation#annunciation"],
     "satan_2476": ["angels-and-demons#satan"], "zerubbabel_3054": ["tabernacle-and-temple#second-temple", "return-from-exile#rebuilding-the-temple"],
@@ -170,14 +172,17 @@ PEOPLE = {
     "epaphras_1195": ["the-letters-of-paul#colossians"],
     "epaphroditus_1196": ["the-letters-of-paul#philippians"],
     "augustus_366": ["advent-and-the-incarnation#birth-in-bethlehem"],
+    "nicodemus_2204": ["encounters-with-jesus#nicodemus"],
+    "martha_1937": ["encounters-with-jesus#mary-and-martha"],
+    "cleophas_950": ["encounters-with-jesus#road-to-emmaus"],
 }
 
 TERMS = {
     "apostles": ["the-12-apostles#importance"], "passover": ["types-of-christ#passover-lamb", "feasts-of-israel#passover", "holy-week#last-supper"],
     "mustard_seed": ["parables-of-jesus#mustard-seed"], "talent": ["parables-of-jesus#talents"],
-    "samaritans": ["parables-of-jesus#good-samaritan"], "tax_collectors": ["parables-of-jesus#pharisee-tax-collector"],
+    "samaritans": ["parables-of-jesus#good-samaritan", "encounters-with-jesus#woman-at-the-well"], "tax_collectors": ["parables-of-jesus#pharisee-tax-collector"],
     "pharisees": ["parables-of-jesus#pharisee-tax-collector"], "leprosy": ["miracles-of-jesus#healing-leper"],
-    "crucifixion": ["prophecy-and-fulfillment#crucifixion", "holy-week#crucifixion"], "atonement": ["types-of-christ#scapegoat", "feasts-of-israel#day-of-atonement"],
+    "crucifixion": ["prophecy-and-fulfillment#crucifixion", "holy-week#crucifixion", "seven-sayings-from-the-cross#overview", "the-apostles-creed#suffered-under-pilate"], "atonement": ["types-of-christ#scapegoat", "feasts-of-israel#day-of-atonement"],
     "unleavened": ["feasts-of-israel#unleavened-bread"], "firstfruits": ["feasts-of-israel#firstfruits"],
     "pentecost": ["feasts-of-israel#pentecost", "the-holy-spirit#pentecost"], "tabernacles": ["feasts-of-israel#booths"],
     "dedication": ["feasts-of-israel#hanukkah"], "sabbath": ["feasts-of-israel#sabbath"],
@@ -245,6 +250,9 @@ PLACES = {
     "caesarea_266": ["the-book-of-acts#peter-and-cornelius"],
     "joppa_652": ["the-book-of-acts#peter-and-cornelius"],
     "damascus_322": ["the-book-of-acts#conversion-of-saul"],
+    "sychar_1119": ["encounters-with-jesus#woman-at-the-well"],
+    "emmaus_382": ["encounters-with-jesus#road-to-emmaus"],
+    "bethany_187": ["encounters-with-jesus#mary-and-martha"],
 }
 
 # OT passage quoted in the NT -> study pages about that prophecy
@@ -253,20 +261,20 @@ QUOTES = {
     "Genesis 2:7": ["creation-and-the-fall#adam-and-christ"], "Exodus 3:6": ["exodus-and-wilderness#call-of-moses"],
     "Deuteronomy 8:3": ["exodus-and-wilderness#manna-and-water"], "Exodus 12:46": ["exodus-and-wilderness#passover"],
     "Deuteronomy 18:15": ["exodus-and-wilderness#edge-of-the-land", "names-of-jesus#prophet"],
-    "Psalms 110:1": ["names-of-jesus#lord"], "Psalms 2:7": ["names-of-jesus#son-of-god", "kingdom-of-god#the-promised-kingdom"],
+    "Psalms 110:1": ["names-of-jesus#lord", "the-apostles-creed#ascended"], "Psalms 2:7": ["names-of-jesus#son-of-god", "kingdom-of-god#the-promised-kingdom"],
     "Isaiah 53:7": ["names-of-jesus#lamb-of-god"], "Isaiah 29:13": ["worship#worship-and-obedience"],
     "Exodus 20:13": ["sermon-on-the-mount#anger"], "Exodus 20:14": ["sermon-on-the-mount#lust"],
-    "Deuteronomy 24:1": ["sermon-on-the-mount#divorce"], "Exodus 21:24": ["sermon-on-the-mount#retaliation-and-enemies"],
+    "Deuteronomy 24:1": ["sermon-on-the-mount#divorce"], "Exodus 21:24": ["sermon-on-the-mount#retaliation-and-enemies", "hard-sayings-of-jesus#turn-the-other-cheek"],
     "Psalms 118:22-23": ["holy-week#palm-sunday"], "Psalms 118:22": ["holy-week#palm-sunday"],
     "Isaiah 56:7": ["holy-week#cleansing-the-temple"], "Jeremiah 7:11": ["holy-week#cleansing-the-temple"],
-    "Zechariah 13:7": ["holy-week#arrest-and-trials"], "Psalms 31:5": ["holy-week#crucifixion"],
+    "Zechariah 13:7": ["holy-week#arrest-and-trials"], "Psalms 31:5": ["holy-week#crucifixion", "seven-sayings-from-the-cross#into-your-hands"],
     "Isaiah 25:8": ["heaven-and-the-last-things#resurrection-of-the-body"], "Hosea 13:14": ["heaven-and-the-last-things#resurrection-of-the-body"],
-    "Isaiah 66:24": ["heaven-and-the-last-things#hell"], "Daniel 7:13": ["heaven-and-the-last-things#christs-return", "names-of-jesus#son-of-man", "kingdom-of-god#the-promised-kingdom"],
-    "Isaiah 7:14": ["prophecy-and-fulfillment#virgin-birth", "names-of-jesus#immanuel"], "Micah 5:2": ["prophecy-and-fulfillment#bethlehem", "the-prophets#micah"],
+    "Isaiah 66:24": ["heaven-and-the-last-things#hell"], "Daniel 7:13": ["heaven-and-the-last-things#christs-return", "names-of-jesus#son-of-man", "kingdom-of-god#the-promised-kingdom", "the-apostles-creed#will-come-to-judge"],
+    "Isaiah 7:14": ["prophecy-and-fulfillment#virgin-birth", "names-of-jesus#immanuel", "the-apostles-creed#born-of-the-virgin"], "Micah 5:2": ["prophecy-and-fulfillment#bethlehem", "the-prophets#micah"],
     "Zechariah 9:9": ["prophecy-and-fulfillment#triumphal-entry", "the-prophets#zechariah", "holy-week#palm-sunday"], "Psalms 41:9": ["prophecy-and-fulfillment#betrayed"],
-    "Zechariah 11:12-13": ["prophecy-and-fulfillment#betrayed", "holy-week#anointing-at-bethany"], "Psalms 22:1": ["prophecy-and-fulfillment#crucifixion", "holy-week#crucifixion"],
+    "Zechariah 11:12-13": ["prophecy-and-fulfillment#betrayed", "holy-week#anointing-at-bethany"], "Psalms 22:1": ["prophecy-and-fulfillment#crucifixion", "holy-week#crucifixion", "seven-sayings-from-the-cross#my-god-my-god"],
     "Psalms 22:18": ["prophecy-and-fulfillment#crucifixion"], "Zechariah 12:10": ["prophecy-and-fulfillment#pierced"],
-    "Psalms 16:10": ["prophecy-and-fulfillment#resurrection"], "Psalms 16:8-11": ["prophecy-and-fulfillment#resurrection"],
+    "Psalms 16:10": ["prophecy-and-fulfillment#resurrection", "the-apostles-creed#descended"], "Psalms 16:8-11": ["prophecy-and-fulfillment#resurrection"],
     "Isaiah 53:1": ["prophecy-and-fulfillment#suffering-servant"], "Isaiah 53:4": ["prophecy-and-fulfillment#suffering-servant"],
     "Isaiah 53:7-8": ["prophecy-and-fulfillment#suffering-servant"], "Isaiah 53:9": ["prophecy-and-fulfillment#suffering-servant"],
     "Isaiah 53:12": ["prophecy-and-fulfillment#suffering-servant"], "Isaiah 49:6": ["prophecy-and-fulfillment#light-to-gentiles"],
@@ -281,6 +289,7 @@ QUOTES = {
     "Joel 2:32": ["the-prophets#joel"], "Amos 9:11-12": ["the-prophets#amos"], "Amos 5:25-27": ["the-prophets#amos"],
     "Habakkuk 2:4": ["the-prophets#habakkuk"], "Habakkuk 2:3-4": ["the-prophets#habakkuk"], "Habakkuk 1:5": ["the-prophets#habakkuk"],
     "Haggai 2:6": ["the-prophets#haggai"], "Malachi 3:1": ["the-prophets#malachi"], "Malachi 1:2-3": ["the-prophets#malachi"],
+    "Micah 7:6": ["hard-sayings-of-jesus#not-peace-but-a-sword"],
 }
 
 

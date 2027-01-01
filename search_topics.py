@@ -214,9 +214,9 @@ Story | The Temptation of Jesus | Jesus tempted in the wilderness, forty days, m
 Story | Jesus Calls the First Disciples | fishers of men, follow me | Matthew 4:18-22; Mark 1:16-20 | the-12-apostles.html
 Story | Jesus Rejected at Nazareth | the Spirit of the Lord is upon me, a prophet without honor | Luke 4:16-30 | life-of-jesus.html#rejected-at-nazareth
 Story | Jesus Clears the Temple | money changers, den of thieves, cleansing the temple | John 2:13-22; Matthew 21:12-17 | tabernacle-and-temple.html#christ-the-true-temple
-Story | Jesus and Nicodemus | born again, born of water and the Spirit | John 3:1-21 | the-holy-spirit.html#regeneration
+Story | Jesus and Nicodemus | born again, born of water and the Spirit | John 3:1-21 | encounters-with-jesus.html#nicodemus
 Story | For God So Loved the World | John 3:16 | John 3:16-17 | the-gospel.html
-Story | The Woman at the Well | Samaritan woman, living water | John 4:1-42 | worship.html#spirit-and-truth
+Story | The Woman at the Well | Samaritan woman, living water | John 4:1-42 | encounters-with-jesus.html#woman-at-the-well
 Story | The Sermon on the Mount | | Matthew 5:1-7:29 | sermon-on-the-mount.html#overview
 Story | The Beatitudes | blessed are the poor in spirit | Matthew 5:3-12; Luke 6:20-23 | beatitudes.html
 Story | Salt and Light | you are the salt of the earth, light of the world, city on a hill | Matthew 5:13-16 | sermon-on-the-mount.html#salt-and-light
@@ -260,14 +260,14 @@ Story | Judas Betrays Jesus | kiss of Judas, thirty pieces of silver, arrest of 
 Story | Peter Denies Jesus | rooster crows, three denials | Matthew 26:69-75; Luke 22:54-62; John 18:15-27 | holy-week.html#arrest-and-trials
 Story | Jesus before Pilate | what is truth, Barabbas, crucify him | John 18:28-19:16; Matthew 27:11-26; Luke 23:1-25 | holy-week.html#arrest-and-trials
 Story | The Crucifixion | Good Friday, Jesus dies on the cross, Golgotha, Calvary | Matthew 27:32-56; Mark 15:21-41; Luke 23:26-49; John 19:16-37 | prophecy-and-fulfillment.html#crucifixion
-Story | It Is Finished | last words of Jesus, my God why have you forsaken me | John 19:28-30; Matthew 27:45-50 | holy-week.html#crucifixion
-Story | The Thief on the Cross | today you will be with me in paradise | Luke 23:39-43 | holy-week.html#crucifixion
+Story | It Is Finished | last words of Jesus, my God why have you forsaken me | John 19:28-30; Matthew 27:45-50 | seven-sayings-from-the-cross.html#it-is-finished
+Story | The Thief on the Cross | today you will be with me in paradise | Luke 23:39-43 | seven-sayings-from-the-cross.html#today-in-paradise
 Story | The Burial of Jesus | Joseph of Arimathea, guards at the tomb | Matthew 27:57-66; John 19:38-42 | holy-week.html#burial
 Story | The Resurrection | Easter, empty tomb, he is risen | Matthew 28:1-10; Mark 16:1-8; Luke 24:1-12; John 20:1-18 | prophecy-and-fulfillment.html#resurrection
 Story | Mary Magdalene at the Tomb | Jesus appears to Mary | John 20:11-18 | women-of-the-bible.html#mary-magdalene
-Story | The Road to Emmaus | did not our hearts burn | Luke 24:13-35 | holy-week.html#resurrection
+Story | The Road to Emmaus | did not our hearts burn | Luke 24:13-35 | encounters-with-jesus.html#road-to-emmaus
 Story | Doubting Thomas | my Lord and my God, put your finger here | John 20:24-29 | the-12-apostles.html#thomas
-Story | Jesus Restores Peter | do you love me, feed my sheep, breakfast on the beach | John 21:15-19 | men-of-the-bible.html#peter
+Story | Jesus Restores Peter | do you love me, feed my sheep, breakfast on the beach | John 21:15-19 | encounters-with-jesus.html#peter-restored
 Story | The Great Commission | go and make disciples of all nations | Matthew 28:16-20; Mark 16:15 | the-church.html#great-commission
 Story | The Ascension | Jesus taken up into heaven | Acts 1:6-11; Luke 24:50-53 | life-of-jesus.html#ascension
 Story | Pentecost | Holy Spirit comes, tongues of fire, Peter's sermon, 3,000 saved | Acts 2:1-47 | gifts-of-the-holy-spirit.html
@@ -340,7 +340,7 @@ Teaching | The Millennium | thousand years, Satan bound | Revelation 20:1-10 | h
 Teaching | The Great White Throne | final judgment, book of life | Revelation 20:11-15 | heaven-and-the-last-things.html#judgment
 Teaching | The New Heaven and New Earth | no more tears, new Jerusalem, streets of gold | Revelation 21:1-22:5 | heaven-and-the-last-things.html#new-heavens-and-new-earth
 Teaching | Holy Week | Passion Week, Holy Week timeline, last week of Jesus, Good Friday, Easter week | Luke 18:31-33; Mark 11:1-11 | holy-week.html#overview
-Teaching | The Seven Sayings from the Cross | seven last words, Father forgive them, it is finished, into your hands I commit my spirit | Luke 23:34; Luke 23:43; John 19:26-27; Matthew 27:46; John 19:28; John 19:30; Luke 23:46 | holy-week.html#crucifixion
+Teaching | The Seven Sayings from the Cross | seven last words, Father forgive them, it is finished, into your hands I commit my spirit | Luke 23:34; Luke 23:43; John 19:26-27; Matthew 27:46; John 19:28; John 19:30; Luke 23:46 | seven-sayings-from-the-cross.html#overview
 Teaching | Evidence for the Resurrection | is the resurrection true, empty tomb evidence, five hundred witnesses | 1 Corinthians 15:3-8 | holy-week.html#evidence-for-the-resurrection
 Teaching | The Promise of the Helper | Comforter, Advocate, Paraclete, Spirit of truth, it is to your advantage that I go away | John 14:15-31; John 16:5-15 | the-holy-spirit.html#the-promise
 Teaching | Be Filled with the Spirit | Spirit-filled, walk by the Spirit, keep in step with the Spirit | Ephesians 5:18-21; Galatians 5:16-25 | the-holy-spirit.html#filling-and-walking
@@ -445,4 +445,40 @@ Teaching | Can We Trust the Gospels? | contradictions in the Bible, are the Gosp
 Teaching | Is Jesus the Only Way? | other religions, exclusivity of Christ, those who never heard | John 14:6; Acts 4:12 | reasons-to-believe.html#hard-questions
 Teaching | Divorce and Remarriage | grounds for divorce, exception clause, unbelieving spouse leaves, separation, certificate of divorce | Matthew 19:3-9; 1 Corinthians 7:10-16 | divorce-and-separation.html
 Teaching | When Home Is Not Safe | domestic abuse, domestic violence, abusive husband, abusive wife | Psalm 11:5; Proverbs 27:12 | divorce-and-separation.html#safety
+Teaching | Father, Forgive Them | first saying from the cross, Jesus prays for his enemies, they know not what they do | Luke 23:34; Acts 7:60 | seven-sayings-from-the-cross.html#father-forgive-them
+Story | Woman, Behold Your Son | behold your mother, Jesus entrusts Mary to John, beloved disciple at the cross | John 19:25-27 | seven-sayings-from-the-cross.html#behold-your-son
+Teaching | My God, My God, Why Have You Forsaken Me | cry of dereliction, Eli Eli lema sabachthani, Eloi Eloi, fourth saying from the cross | Matthew 27:46; Mark 15:34; Psalms 22:1 | seven-sayings-from-the-cross.html#my-god-my-god
+Teaching | I Thirst | fifth saying from the cross, sour wine, hyssop branch | John 19:28-29; Psalms 69:21 | seven-sayings-from-the-cross.html#i-thirst
+Teaching | Into Your Hands I Commit My Spirit | last words of Jesus, Father into your hands, seventh saying from the cross | Luke 23:46; Psalms 31:5 | seven-sayings-from-the-cross.html#into-your-hands
+Teaching | Encounters with Jesus | people who met Jesus, one-on-one conversations with Jesus, personal evangelism | Luke 19:10; John 3:1-21; John 4:1-42 | encounters-with-jesus.html#overview
+Story | Nicodemus Defends Jesus | does our law judge a man, Nicodemus before the council | John 7:50-52 | encounters-with-jesus.html#nicodemus
+Story | Martha's Confession | do you believe this, you are the Christ the Son of God, Martha at Lazarus' tomb | John 11:20-27 | encounters-with-jesus.html#mary-and-martha
+Teaching | Hate Your Father and Mother | hate father and mother, hating your family, loves father or mother more than me | Luke 14:26-27; Matthew 10:37-38 | hard-sayings-of-jesus.html#hate-father-and-mother
+Teaching | Let the Dead Bury Their Own Dead | let the dead bury the dead, hand to the plow, no looking back, let me first bury my father | Luke 9:57-62; Matthew 8:18-22 | hard-sayings-of-jesus.html#let-the-dead-bury
+Teaching | Not Peace but a Sword | I came not to bring peace, division in families, a man's enemies in his own household | Matthew 10:34-39; Luke 12:49-53 | hard-sayings-of-jesus.html#not-peace-but-a-sword
+Teaching | If Your Hand Causes You to Sin | cut off your hand, tear out your eye, pluck out your eye, gouge out your eye | Matthew 5:29-30; Matthew 18:8-9; Mark 9:43-48 | hard-sayings-of-jesus.html#cut-off-your-hand
+Teaching | Eat My Flesh and Drink My Blood | eat the flesh of the Son of Man, this is a hard saying, to whom shall we go, many disciples turned back | John 6:53-69; John 6:47-51 | hard-sayings-of-jesus.html#eat-my-flesh
+Teaching | This Generation Will Not Pass Away | this generation, lesson of the fig tree, no one knows the day or hour | Mark 13:28-32; Matthew 24:32-36; Luke 21:29-33 | hard-sayings-of-jesus.html#this-generation
+Teaching | He Descended into Hell | descent into hell, descended to the dead, harrowing of hell, spirits in prison, where was Jesus on Holy Saturday | 1 Peter 3:18-20; Acts 2:27-31; Ephesians 4:8-10 | the-apostles-creed.html#descended
+Teaching | The Virgin Birth | conceived by the Holy Spirit, born of the virgin Mary, virginal conception | Matthew 1:18-25; Luke 1:26-38 | the-apostles-creed.html#born-of-the-virgin
+Teaching | Seated at the Right Hand of God | right hand of the Father, session of Christ, Christ intercedes for us | Hebrews 1:3; Romans 8:34; Acts 7:55-56 | the-apostles-creed.html#ascended
+Teaching | The Communion of Saints | holy catholic church, universal church, fellowship of believers | Hebrews 12:22-24; 1 John 1:3; Acts 2:42 | the-apostles-creed.html#the-church
+Teaching | The Resurrection of the Body | life everlasting, glorified body, resurrection body | 1 Corinthians 15:42-44; Philippians 3:20-21 | the-apostles-creed.html#resurrection-and-life
+Teaching | As the Deer Pants for Water | as a deer pants for flowing streams, my soul thirsts for God, why are you cast down O my soul, spiritual dryness | Psalm 42:1-11; Psalm 43:1-5 | spiritual-dryness.html
+Teaching | How Long, O LORD? | will you forget me forever, hide your face from me, when God feels distant | Psalm 13:1-6 | spiritual-dryness.html
+Teaching | My Soul Thirsts for You | dry and weary land where there is no water, earnestly I seek you | Psalm 63:1-8 | spiritual-dryness.html
+Teaching | The Dark Night of the Soul | God feels silent, walks in darkness and has no light, John of the Cross | Isaiah 50:10 | spiritual-dryness.html
+Teaching | Perfectionism | never good enough, fear of failure, performance, earning God's approval, drivenness, perfectionist | Philippians 3:12-14; Galatians 3:1-3; 2 Corinthians 12:9-10 | perfectionism.html
+Teaching | Be Perfect as Your Father Is Perfect | teleios, complete, mature, Matthew 5:48 meaning | Matthew 5:43-48; Luke 6:36 | perfectionism.html
+Teaching | Counting Everything as Loss | Paul's resume, rubbish, surpassing worth of knowing Christ, confidence in the flesh | Philippians 3:4-11 | perfectionism.html
+Teaching | Pressing On Toward the Goal | not that I have already obtained, forgetting what lies behind, upward call | Philippians 3:12-14 | perfectionism.html
+Teaching | He Remembers That We Are Dust | as a father shows compassion, he knows our frame | Psalms 103:13-14 | perfectionism.html
+Teaching | Church Hurt | hurt by the church, wounded by Christians, spiritual abuse, disillusioned with church, betrayed by a pastor, church trauma | Psalm 55:12-14; 3 John 1:9-10; 2 Timothy 4:16-17; Ezekiel 34:1-16 | church-hurt.html#understanding
+Story | Diotrephes | who likes to put himself first, put out of the church | 3 John 1:9-10 | church-hurt.html#understanding
+Teaching | False Shepherds | bad shepherds, shepherds who feed themselves, abusive leaders | Ezekiel 34:1-16; 1 Peter 5:2-4 | church-hurt.html#what-scripture-teaches
+Story | Paul Deserted at His First Defense | all deserted me, the Lord stood by me | 2 Timothy 4:16-17 | church-hurt.html#what-scripture-teaches
+Teaching | Who May Dwell on God's Holy Hill | who shall sojourn in your tent, walks blamelessly, speaks truth in his heart, integrity | Psalm 15:1-5 | honesty-and-integrity.html
+Teaching | Walking in Integrity | honesty, false balance, just weight, faithful in a very little, the same in private and public | Proverbs 10:9; Proverbs 11:1; Proverbs 11:3; Luke 16:10 | honesty-and-integrity.html
+Teaching | Put Away Falsehood | do not lie to one another, put off the old self, speak the truth with your neighbor | Ephesians 4:25; Colossians 3:9-10 | honesty-and-integrity.html
+Teaching | The Apostles' Creed | I believe in God the Father almighty, Old Roman Symbol, baptismal creed, creed line by line | 1 Corinthians 15:3-4; Romans 10:9 | the-apostles-creed.html#overview
 """
