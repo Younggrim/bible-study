@@ -164,8 +164,46 @@ def nt_psalms():
     return days
 
 
+def easter_pentecost():
+    """Easter Sunday to Pentecost Sunday, 50 days (in 2027, Mar 28 to May 16).
+    The risen Lord, the promise of the Spirit in the prophets and in John, Acts
+    day by day (saving chapter 2 for the last day), the Spirit in the letters,
+    and on Pentecost the Feast of Weeks with the Spirit poured out."""
+    return [[p] for p in [
+        # The risen Lord
+        "john20", "luke24", "john21", "matthew28", "1corinthians15",
+        # The Spirit promised
+        "joel2", "ezekiel36", "ezekiel37", "isaiah44", "john7", "john14", "john16",
+        # The church's first years
+        "acts1"] + ch("acts", 3, 28) + [
+        # Life in the Spirit
+        "john3", "romans8", "galatians5", "1corinthians2", "1corinthians12", "2corinthians3",
+        "ephesians1", "ephesians4", "ephesians5", "titus3"]] + [
+        ["leviticus23", "acts2"],               # Pentecost Sunday: the Feast of Weeks and the Spirit poured out
+    ]
+
+
+def prayer():
+    """Thirty prayers of the Bible, one chapter a day, from Abraham to James."""
+    return [[p] for p in [
+        # The law and the kings
+        "genesis18", "genesis32", "exodus32", "exodus33", "1samuel1", "2samuel7", "1kings8", "1kings18",
+        "2kings19", "2chronicles20",
+        # Exile and the prophets
+        "ezra9", "nehemiah1", "nehemiah9", "daniel9", "jonah2", "habakkuk3",
+        # The Psalms: lament, confession, longing, praise
+        "psalms13", "psalms51", "psalms63", "psalms145",
+        # Jesus and prayer
+        "matthew6", "luke11", "luke18", "matthew26", "john17",
+        # The church
+        "acts4", "acts12", "ephesians3", "philippians4", "james5"]]
+
+
 PAUL = ["romans", "1corinthians", "2corinthians", "galatians", "ephesians", "philippians", "colossians",
         "1thessalonians", "2thessalonians", "1timothy", "2timothy", "titus", "philemon"]
+MINOR = ["hosea", "joel", "amos", "obadiah", "jonah", "micah", "nahum", "habakkuk", "zephaniah", "haggai",
+         "zechariah", "malachi"]
+GENERAL = ["hebrews", "james", "1peter", "2peter", "1john", "2john", "3john", "jude", "revelation"]
 
 PLANS = [
     ("john-21", "Gospel of John in 21 days", [[p] for p in ch("john")]),
@@ -183,6 +221,11 @@ PLANS = [
     ("holy-week-8", "Easter: Holy Week in 8 days (start Palm Sunday)", holy_week()),
     ("lent-46", "Lent: the road to the cross in 46 days (start Ash Wednesday)", lent()),
     ("nt-psalms-365", "New Testament and Psalms in a year", nt_psalms()),
+    ("easter-pentecost-50", "Easter to Pentecost: the risen Lord and the promised Spirit in 50 days (start Easter Sunday)",
+     easter_pentecost()),
+    ("minor-prophets-30", "The Minor Prophets in 30 days", split([p for b in MINOR for p in ch(b)], 30)),
+    ("hebrews-revelation-28", "Hebrews to Revelation in 28 days", split([p for b in GENERAL for p in ch(b)], 28)),
+    ("prayer-30", "Prayers of the Bible in 30 days", prayer()),
 ]
 
 
@@ -199,6 +242,8 @@ def main():
     days = {p["id"]: len(p["days"]) for p in out}
     assert days["advent-25"] == 25 and days["new-believer-30"] == 30 and days["holy-week-8"] == 8 and days["paul-30"] == 30
     assert days["lent-46"] == 46 and days["nt-psalms-365"] == 365
+    assert days["easter-pentecost-50"] == 50 and days["minor-prophets-30"] == 30
+    assert days["hebrews-revelation-28"] == 28 and days["prayer-30"] == 30
     nps = [p for d in next(p for p in out if p["id"] == "nt-psalms-365")["days"] for p in d]
     assert sorted(nps) == sorted(nt() + ch("psalms")), "nt-psalms-365 must read every NT chapter and psalm once"
     assert len({p["id"] for p in out}) == len(out), "plan ids must be unique"
